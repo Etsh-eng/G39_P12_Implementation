@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="760" height="420"
+viewBox="0 0 760 420">
+
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+<text x="380" y="28"
+text-anchor="middle" font-family="Arial"
+font-size="16" font-weight="bold"
+fill="#0f172a">Solution Quality Q(X) vs. Problem Instance</text>
+
+<line x1="80" y1="350.0" x2="720" y2="350.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="354.0" text-anchor="end" font-size="11" fill="#475569">0.0</text><line x1="80" y1="291.0" x2="720" y2="291.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="295.0" text-anchor="end" font-size="11" fill="#475569">95.6</text><line x1="80" y1="232.0" x2="720" y2="232.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="236.0" text-anchor="end" font-size="11" fill="#475569">191.1</text><line x1="80" y1="173.0" x2="720" y2="173.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="177.0" text-anchor="end" font-size="11" fill="#475569">286.7</text><line x1="80" y1="114.0" x2="720" y2="114.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="118.0" text-anchor="end" font-size="11" fill="#475569">382.3</text><line x1="80" y1="55.0" x2="720" y2="55.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="59.0" text-anchor="end" font-size="11" fill="#475569">477.8</text>
+
+<line x1="80" y1="55"
+x2="80" y2="350"
+stroke="#334155" stroke-width="1.5"/>
+
+<line x1="80" y1="350"
+x2="720" y2="350"
+stroke="#334155" stroke-width="1.5"/>
+
+<text x="80.0" y="372" text-anchor="middle" font-size="11" fill="#1e293b">Socha_Small_100</text><text x="293.3" y="372" text-anchor="middle" font-size="11" fill="#1e293b">BUE_Faculty_120</text><text x="506.7" y="372" text-anchor="middle" font-size="11" fill="#1e293b">Socha_Medium_400</text><text x="720.0" y="372" text-anchor="middle" font-size="11" fill="#1e293b">Socha_Large_400</text>
+
+<text x="20" y="202"
+transform="rotate(-90 20 202)"
+text-anchor="middle" font-family="Arial"
+font-size="12" fill="#334155">Mean Soft Penalty Q(X) - Lower is Better</text>
+
+<polyline fill="none" stroke="#2563eb"
+stroke-width="2.5" points="80.0,278.3 293.3,291.4 506.7,132.0 720.0,93.5"/>
+
+<polyline fill="none" stroke="#dc2626"
+stroke-width="2.5" points="80.0,278.9 293.3,290.5 506.7,124.2 720.0,98.2"/>
+
+<circle cx="80.0" cy="278.3" r="4.5" fill="#2563eb"/><text x="80.0" y="268.3" text-anchor="middle" font-size="10" fill="#1d4ed8">116.21</text><circle cx="293.3" cy="291.4" r="4.5" fill="#2563eb"/><text x="293.3" y="281.4" text-anchor="middle" font-size="10" fill="#1d4ed8">94.96</text><circle cx="506.7" cy="132.0" r="4.5" fill="#2563eb"/><text x="506.7" y="122.0" text-anchor="middle" font-size="10" fill="#1d4ed8">353.11</text><circle cx="720.0" cy="93.5" r="4.5" fill="#2563eb"/><text x="720.0" y="83.5" text-anchor="middle" font-size="10" fill="#1d4ed8">415.51</text>
+<circle cx="80.0" cy="278.9" r="4.5" fill="#dc2626"/><text x="80.0" y="294.9" text-anchor="middle" font-size="10" fill="#b91c1c">115.10</text><circle cx="293.3" cy="290.5" r="4.5" fill="#dc2626"/><text x="293.3" y="306.5" text-anchor="middle" font-size="10" fill="#b91c1c">96.34</text><circle cx="506.7" cy="124.2" r="4.5" fill="#dc2626"/><text x="506.7" y="140.2" text-anchor="middle" font-size="10" fill="#b91c1c">365.75</text><circle cx="720.0" cy="98.2" r="4.5" fill="#dc2626"/><text x="720.0" y="114.2" text-anchor="middle" font-size="10" fill="#b91c1c">407.94</text>
+
+<rect x="590" y="42"
+width="12" height="12" fill="#2563eb"/>
+
+<text x="608" y="52"
+font-family="Arial" font-size="12"
+fill="#1e293b">GA</text>
+
+<rect x="650" y="42"
+width="12" height="12" fill="#dc2626"/>
+
+<text x="668" y="52"
+font-family="Arial" font-size="12"
+fill="#1e293b">MA</text>
+
+</svg>

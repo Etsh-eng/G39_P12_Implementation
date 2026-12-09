@@ -1,0 +1,5 @@
+instance,algorithm,E_max,runs,feasible_count,mean_h,best_h,mean_q,mean_ms,post_repair_feasible,post_repair_mean_q,mean_sessions_moved
+Socha_Small_100,GA,5000,3,0,2.67,2,103.53,10581.0,3,95.76,5.3
+Socha_Small_100,MA,5000,3,3,0,0,86.96,11619.3,3,86.96,0
+BUE_Faculty_120,GA,5000,3,0,6.33,5,84.83,13967.6,3,68.5,11.3
+BUE_Faculty_120,MA,5000,3,3,0,0,85.4,15054.9,3,85.4,0

@@ -1,0 +1,121 @@
+﻿Session_ID,Course_Code,Course_Name,Session_Type,Instructor_ID,Instructor_Name,Group_ID,Group_Name,Timeslot_ID,Day,Period,Timeslot_Label,Room_ID,Room_Name,Room_Type,Hard_Violations_Total,Soft_Penalty_Total
+BUE001,26CSCI100,Logic & AI,Lecture,DR09,Dr. BUE Staff 09,L5A,Level 5 Sec A,27,Thu,4,Thu P4,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE002,26CSCI100,Logic & AI,Tutorial,DR16,Dr. BUE Staff 16,L1B,Level 1 Sec B,13,Tue,2,Tue P2,TR4,Bldg-B Tut-4,Tutorial Room,0,86.2
+BUE003,26CSCI100,Logic & AI,Lab,DR07,Dr. BUE Staff 07,L4B,Level 4 Sec B,24,Thu,1,Thu P1,LAB2,ICS Lab-2,Computer Lab,0,86.2
+BUE004,26CSCI101,Data Structures,Lecture,DR05,Dr. BUE Staff 05,L1A,Level 1 Sec A,13,Tue,2,Tue P2,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE005,26CSCI101,Data Structures,Tutorial,DR01,Dr. BUE Staff 01,L5A,Level 5 Sec A,23,Wed,6,Wed P6,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE006,26CSCI101,Data Structures,Lab,DR18,Dr. BUE Staff 18,L3A,Level 3 Sec A,19,Wed,2,Wed P2,LAB3,ICS Lab-3,Computer Lab,0,86.2
+BUE007,26CSCI102,Algorithms,Lecture,DR06,Dr. BUE Staff 06,L4A,Level 4 Sec A,8,Mon,3,Mon P3,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE008,26CSCI102,Algorithms,Tutorial,DR03,Dr. BUE Staff 03,L4A,Level 4 Sec A,19,Wed,2,Wed P2,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE009,26CSCI102,Algorithms,Lab,DR02,Dr. BUE Staff 02,L5B,Level 5 Sec B,17,Tue,6,Tue P6,LAB4,ICS Lab-4,Computer Lab,0,86.2
+BUE010,26CSCI103,Operating Systems,Lecture,DR10,Dr. BUE Staff 10,L2B,Level 2 Sec B,6,Mon,1,Mon P1,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE011,26CSCI103,Operating Systems,Tutorial,DR05,Dr. BUE Staff 05,L4A,Level 4 Sec A,22,Wed,5,Wed P5,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE012,26CSCI103,Operating Systems,Lab,DR05,Dr. BUE Staff 05,L3B,Level 3 Sec B,6,Mon,1,Mon P1,LAB2,ICS Lab-2,Computer Lab,0,86.2
+BUE013,26CSCI104,Database Systems,Lecture,DR07,Dr. BUE Staff 07,L4B,Level 4 Sec B,9,Mon,4,Mon P4,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE014,26CSCI104,Database Systems,Tutorial,DR19,Dr. BUE Staff 19,L3B,Level 3 Sec B,24,Thu,1,Thu P1,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE015,26CSCI104,Database Systems,Lab,DR12,Dr. BUE Staff 12,L3A,Level 3 Sec A,10,Mon,5,Mon P5,LAB2,ICS Lab-2,Computer Lab,0,86.2
+BUE016,26CSCI105,Computer Networks,Lecture,DR11,Dr. BUE Staff 11,L1B,Level 1 Sec B,12,Tue,1,Tue P1,LH2,Bldg-A LH-2,Lecture Hall,0,86.2
+BUE017,26CSCI105,Computer Networks,Tutorial,DR18,Dr. BUE Staff 18,L2B,Level 2 Sec B,3,Sun,4,Sun P4,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE018,26CSCI105,Computer Networks,Lab,DR18,Dr. BUE Staff 18,L4A,Level 4 Sec A,21,Wed,4,Wed P4,LAB4,ICS Lab-4,Computer Lab,0,86.2
+BUE019,26CSCI106,Software Engineering,Lecture,DR05,Dr. BUE Staff 05,L3B,Level 3 Sec B,21,Wed,4,Wed P4,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE020,26CSCI106,Software Engineering,Tutorial,DR06,Dr. BUE Staff 06,L2A,Level 2 Sec A,22,Wed,5,Wed P5,TR4,Bldg-B Tut-4,Tutorial Room,0,86.2
+BUE021,26CSCI106,Software Engineering,Lab,DR10,Dr. BUE Staff 10,L4A,Level 4 Sec A,25,Thu,2,Thu P2,LAB4,ICS Lab-4,Computer Lab,0,86.2
+BUE022,26CSCI107,Compiler Design,Lecture,DR13,Dr. BUE Staff 13,L1B,Level 1 Sec B,6,Mon,1,Mon P1,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE023,26CSCI107,Compiler Design,Tutorial,DR17,Dr. BUE Staff 17,L1B,Level 1 Sec B,8,Mon,3,Mon P3,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE024,26CSCI107,Compiler Design,Lab,DR12,Dr. BUE Staff 12,L2A,Level 2 Sec A,26,Thu,3,Thu P3,LAB5,ICS Lab-5,Computer Lab,0,86.2
+BUE025,26CSCI108,Discrete Math,Lecture,DR05,Dr. BUE Staff 05,L1A,Level 1 Sec A,19,Wed,2,Wed P2,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE026,26CSCI108,Discrete Math,Tutorial,DR19,Dr. BUE Staff 19,L2A,Level 2 Sec A,15,Tue,4,Tue P4,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE027,26CSCI108,Discrete Math,Lab,DR11,Dr. BUE Staff 11,L4A,Level 4 Sec A,24,Thu,1,Thu P1,LAB1,ICS Lab-1,Computer Lab,0,86.2
+BUE028,26CSCI109,Linear Algebra,Lecture,DR04,Dr. BUE Staff 04,L5B,Level 5 Sec B,13,Tue,2,Tue P2,LH2,Bldg-A LH-2,Lecture Hall,0,86.2
+BUE029,26CSCI109,Linear Algebra,Tutorial,DR17,Dr. BUE Staff 17,L4B,Level 4 Sec B,3,Sun,4,Sun P4,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE030,26CSCI109,Linear Algebra,Lab,DR01,Dr. BUE Staff 01,L1B,Level 1 Sec B,3,Sun,4,Sun P4,LAB1,ICS Lab-1,Computer Lab,0,86.2
+BUE031,26CSCI110,Machine Learning,Lecture,DR17,Dr. BUE Staff 17,L2A,Level 2 Sec A,29,Thu,6,Thu P6,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE032,26CSCI110,Machine Learning,Tutorial,DR12,Dr. BUE Staff 12,L2B,Level 2 Sec B,8,Mon,3,Mon P3,TR4,Bldg-B Tut-4,Tutorial Room,0,86.2
+BUE033,26CSCI110,Machine Learning,Lab,DR06,Dr. BUE Staff 06,L2A,Level 2 Sec A,6,Mon,1,Mon P1,LAB4,ICS Lab-4,Computer Lab,0,86.2
+BUE034,26CSCI111,Computer Vision,Lecture,DR13,Dr. BUE Staff 13,L5B,Level 5 Sec B,12,Tue,1,Tue P1,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE035,26CSCI111,Computer Vision,Tutorial,DR07,Dr. BUE Staff 07,L5A,Level 5 Sec A,26,Thu,3,Thu P3,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE036,26CSCI111,Computer Vision,Lab,DR18,Dr. BUE Staff 18,L1B,Level 1 Sec B,0,Sun,1,Sun P1,LAB1,ICS Lab-1,Computer Lab,0,86.2
+BUE037,26CSCI112,Cyber Security,Lecture,DR06,Dr. BUE Staff 06,L1A,Level 1 Sec A,10,Mon,5,Mon P5,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE038,26CSCI112,Cyber Security,Tutorial,DR20,Dr. BUE Staff 20,L3A,Level 3 Sec A,3,Sun,4,Sun P4,TR4,Bldg-B Tut-4,Tutorial Room,0,86.2
+BUE039,26CSCI112,Cyber Security,Lab,DR04,Dr. BUE Staff 04,L2A,Level 2 Sec A,1,Sun,2,Sun P2,LAB2,ICS Lab-2,Computer Lab,0,86.2
+BUE040,26CSCI113,Web Development,Lecture,DR15,Dr. BUE Staff 15,L1B,Level 1 Sec B,1,Sun,2,Sun P2,LH2,Bldg-A LH-2,Lecture Hall,0,86.2
+BUE041,26CSCI113,Web Development,Tutorial,DR14,Dr. BUE Staff 14,L5B,Level 5 Sec B,23,Wed,6,Wed P6,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE042,26CSCI113,Web Development,Lab,DR05,Dr. BUE Staff 05,L2B,Level 2 Sec B,18,Wed,1,Wed P1,LAB4,ICS Lab-4,Computer Lab,0,86.2
+BUE043,26CSCI114,Cloud Computing,Lecture,DR09,Dr. BUE Staff 09,L1A,Level 1 Sec A,17,Tue,6,Tue P6,LH2,Bldg-A LH-2,Lecture Hall,0,86.2
+BUE044,26CSCI114,Cloud Computing,Tutorial,DR07,Dr. BUE Staff 07,L3B,Level 3 Sec B,1,Sun,2,Sun P2,TR1,Bldg-B Tut-1,Tutorial Room,0,86.2
+BUE045,26CSCI114,Cloud Computing,Lab,DR14,Dr. BUE Staff 14,L1B,Level 1 Sec B,7,Mon,2,Mon P2,LAB5,ICS Lab-5,Computer Lab,0,86.2
+BUE046,26CSCI115,Distributed Systems,Lecture,DR16,Dr. BUE Staff 16,L1B,Level 1 Sec B,19,Wed,2,Wed P2,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE047,26CSCI115,Distributed Systems,Tutorial,DR20,Dr. BUE Staff 20,L5B,Level 5 Sec B,15,Tue,4,Tue P4,TR1,Bldg-B Tut-1,Tutorial Room,0,86.2
+BUE048,26CSCI115,Distributed Systems,Lab,DR11,Dr. BUE Staff 11,L5A,Level 5 Sec A,4,Sun,5,Sun P5,LAB5,ICS Lab-5,Computer Lab,0,86.2
+BUE049,26CSCI116,Human-Computer Interaction,Lecture,DR02,Dr. BUE Staff 02,L5B,Level 5 Sec B,26,Thu,3,Thu P3,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE050,26CSCI116,Human-Computer Interaction,Tutorial,DR02,Dr. BUE Staff 02,L2A,Level 2 Sec A,0,Sun,1,Sun P1,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE051,26CSCI116,Human-Computer Interaction,Lab,DR20,Dr. BUE Staff 20,L1A,Level 1 Sec A,8,Mon,3,Mon P3,LAB3,ICS Lab-3,Computer Lab,0,86.2
+BUE052,26CSCI117,Numerical Methods,Lecture,DR13,Dr. BUE Staff 13,L1A,Level 1 Sec A,15,Tue,4,Tue P4,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE053,26CSCI117,Numerical Methods,Tutorial,DR14,Dr. BUE Staff 14,L5A,Level 5 Sec A,9,Mon,4,Mon P4,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE054,26CSCI117,Numerical Methods,Lab,DR14,Dr. BUE Staff 14,L4A,Level 4 Sec A,12,Tue,1,Tue P1,LAB1,ICS Lab-1,Computer Lab,0,86.2
+BUE055,26CSCI118,Theory of Computation,Lecture,DR17,Dr. BUE Staff 17,L4B,Level 4 Sec B,15,Tue,4,Tue P4,LH5,Bldg-A LH-5,Lecture Hall,0,86.2
+BUE056,26CSCI118,Theory of Computation,Tutorial,DR19,Dr. BUE Staff 19,L1A,Level 1 Sec A,9,Mon,4,Mon P4,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE057,26CSCI118,Theory of Computation,Lab,DR08,Dr. BUE Staff 08,L2B,Level 2 Sec B,19,Wed,2,Wed P2,LAB2,ICS Lab-2,Computer Lab,0,86.2
+BUE058,26CSCI119,Embedded Systems,Lecture,DR12,Dr. BUE Staff 12,L4B,Level 4 Sec B,6,Mon,1,Mon P1,LH5,Bldg-A LH-5,Lecture Hall,0,86.2
+BUE059,26CSCI119,Embedded Systems,Tutorial,DR05,Dr. BUE Staff 05,L2A,Level 2 Sec A,16,Tue,5,Tue P5,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE060,26CSCI119,Embedded Systems,Lab,DR18,Dr. BUE Staff 18,L5B,Level 5 Sec B,25,Thu,2,Thu P2,LAB1,ICS Lab-1,Computer Lab,0,86.2
+BUE061,26CSCI120,Mobile Apps,Lecture,DR01,Dr. BUE Staff 01,L4B,Level 4 Sec B,1,Sun,2,Sun P2,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE062,26CSCI120,Mobile Apps,Tutorial,DR19,Dr. BUE Staff 19,L2A,Level 2 Sec A,21,Wed,4,Wed P4,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE063,26CSCI121,Data Mining,Lecture,DR03,Dr. BUE Staff 03,L1A,Level 1 Sec A,0,Sun,1,Sun P1,LH5,Bldg-A LH-5,Lecture Hall,0,86.2
+BUE064,26CSCI121,Data Mining,Tutorial,DR16,Dr. BUE Staff 16,L5A,Level 5 Sec A,0,Sun,1,Sun P1,TR1,Bldg-B Tut-1,Tutorial Room,0,86.2
+BUE065,26CSCI122,Natural Language Processing,Lecture,DR15,Dr. BUE Staff 15,L2B,Level 2 Sec B,16,Tue,5,Tue P5,LH2,Bldg-A LH-2,Lecture Hall,0,86.2
+BUE066,26CSCI122,Natural Language Processing,Tutorial,DR12,Dr. BUE Staff 12,L4A,Level 4 Sec A,20,Wed,3,Wed P3,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE067,26CSCI123,Parallel Computing,Lecture,DR03,Dr. BUE Staff 03,L5B,Level 5 Sec B,2,Sun,3,Sun P3,LH5,Bldg-A LH-5,Lecture Hall,0,86.2
+BUE068,26CSCI123,Parallel Computing,Tutorial,DR11,Dr. BUE Staff 11,L4A,Level 4 Sec A,1,Sun,2,Sun P2,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE069,26CSCI124,Computer Architecture,Lecture,DR02,Dr. BUE Staff 02,L4A,Level 4 Sec A,27,Thu,4,Thu P4,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE070,26CSCI124,Computer Architecture,Tutorial,DR14,Dr. BUE Staff 14,L3B,Level 3 Sec B,17,Tue,6,Tue P6,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE071,26CSCI125,Digital Logic,Lecture,DR04,Dr. BUE Staff 04,L2B,Level 2 Sec B,27,Thu,4,Thu P4,LH2,Bldg-A LH-2,Lecture Hall,0,86.2
+BUE072,26CSCI125,Digital Logic,Tutorial,DR15,Dr. BUE Staff 15,L5A,Level 5 Sec A,2,Sun,3,Sun P3,TR1,Bldg-B Tut-1,Tutorial Room,0,86.2
+BUE073,26CSCI126,Probability & Stats,Lecture,DR11,Dr. BUE Staff 11,L5A,Level 5 Sec A,17,Tue,6,Tue P6,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE074,26CSCI126,Probability & Stats,Tutorial,DR19,Dr. BUE Staff 19,L4B,Level 4 Sec B,11,Mon,6,Mon P6,TR1,Bldg-B Tut-1,Tutorial Room,0,86.2
+BUE075,26CSCI127,Information Retrieval,Lecture,DR19,Dr. BUE Staff 19,L1A,Level 1 Sec A,2,Sun,3,Sun P3,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE076,26CSCI127,Information Retrieval,Tutorial,DR11,Dr. BUE Staff 11,L5A,Level 5 Sec A,11,Mon,6,Mon P6,TR4,Bldg-B Tut-4,Tutorial Room,0,86.2
+BUE077,26CSCI128,Robotics,Lecture,DR04,Dr. BUE Staff 04,L3B,Level 3 Sec B,25,Thu,2,Thu P2,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE078,26CSCI128,Robotics,Tutorial,DR03,Dr. BUE Staff 03,L5B,Level 5 Sec B,4,Sun,5,Sun P5,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE079,26CSCI129,Ethics in Computing,Lecture,DR09,Dr. BUE Staff 09,L1A,Level 1 Sec A,7,Mon,2,Mon P2,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE080,26CSCI129,Ethics in Computing,Tutorial,DR13,Dr. BUE Staff 13,L4B,Level 4 Sec B,0,Sun,1,Sun P1,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE081,26CSCI130,Big Data Analytics,Lecture,DR07,Dr. BUE Staff 07,L2A,Level 2 Sec A,3,Sun,4,Sun P4,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE082,26CSCI130,Big Data Analytics,Tutorial,DR11,Dr. BUE Staff 11,L5B,Level 5 Sec B,16,Tue,5,Tue P5,TR1,Bldg-B Tut-1,Tutorial Room,0,86.2
+BUE083,26CSCI131,IoT Systems,Lecture,DR09,Dr. BUE Staff 09,L4B,Level 4 Sec B,10,Mon,5,Mon P5,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE084,26CSCI131,IoT Systems,Tutorial,DR19,Dr. BUE Staff 19,L5A,Level 5 Sec A,14,Tue,3,Tue P3,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE085,26CSCI132,Software Testing,Lecture,DR06,Dr. BUE Staff 06,L3A,Level 3 Sec A,0,Sun,1,Sun P1,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE086,26CSCI132,Software Testing,Tutorial,DR10,Dr. BUE Staff 10,L3A,Level 3 Sec A,18,Wed,1,Wed P1,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE087,26CSCI133,Formal Methods,Lecture,DR17,Dr. BUE Staff 17,L2A,Level 2 Sec A,24,Thu,1,Thu P1,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE088,26CSCI133,Formal Methods,Tutorial,DR06,Dr. BUE Staff 06,L5B,Level 5 Sec B,24,Thu,1,Thu P1,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE089,26CSCI134,Game Programming,Lecture,DR10,Dr. BUE Staff 10,L2A,Level 2 Sec A,13,Tue,2,Tue P2,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE090,26CSCI134,Game Programming,Tutorial,DR13,Dr. BUE Staff 13,L2B,Level 2 Sec B,4,Sun,5,Sun P5,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE091,26CSCI135,Bioinformatics,Lecture,DR09,Dr. BUE Staff 09,L5B,Level 5 Sec B,1,Sun,2,Sun P2,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE092,26CSCI135,Bioinformatics,Tutorial,DR15,Dr. BUE Staff 15,L5A,Level 5 Sec A,18,Wed,1,Wed P1,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE093,26CSCI136,Quantum Computing Intro,Lecture,DR19,Dr. BUE Staff 19,L1A,Level 1 Sec A,26,Thu,3,Thu P3,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE094,26CSCI136,Quantum Computing Intro,Tutorial,DR14,Dr. BUE Staff 14,L1B,Level 1 Sec B,21,Wed,4,Wed P4,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE095,26CSCI137,Blockchain Fundamentals,Lecture,DR10,Dr. BUE Staff 10,L3B,Level 3 Sec B,12,Tue,1,Tue P1,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE096,26CSCI137,Blockchain Fundamentals,Tutorial,DR15,Dr. BUE Staff 15,L3B,Level 3 Sec B,7,Mon,2,Mon P2,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE097,26CSCI138,DevOps Engineering,Lecture,DR20,Dr. BUE Staff 20,L4A,Level 4 Sec A,28,Thu,5,Thu P5,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE098,26CSCI138,DevOps Engineering,Tutorial,DR20,Dr. BUE Staff 20,L2A,Level 2 Sec A,27,Thu,4,Thu P4,TR1,Bldg-B Tut-1,Tutorial Room,0,86.2
+BUE099,26CSCI139,Knowledge Representation,Lecture,DR18,Dr. BUE Staff 18,L1B,Level 1 Sec B,10,Mon,5,Mon P5,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE100,26CSCI139,Knowledge Representation,Tutorial,DR10,Dr. BUE Staff 10,L3A,Level 3 Sec A,4,Sun,5,Sun P5,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE101,26CSCI140,Pattern Recognition,Lecture,DR01,Dr. BUE Staff 01,L3B,Level 3 Sec B,11,Mon,6,Mon P6,LH3,Bldg-A LH-3,Lecture Hall,0,86.2
+BUE102,26CSCI140,Pattern Recognition,Tutorial,DR19,Dr. BUE Staff 19,L3A,Level 3 Sec A,25,Thu,2,Thu P2,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE103,26CSCI141,Deep Learning,Lecture,DR18,Dr. BUE Staff 18,L4A,Level 4 Sec A,13,Tue,2,Tue P2,LH5,Bldg-A LH-5,Lecture Hall,0,86.2
+BUE104,26CSCI141,Deep Learning,Tutorial,DR16,Dr. BUE Staff 16,L2B,Level 2 Sec B,21,Wed,4,Wed P4,TR4,Bldg-B Tut-4,Tutorial Room,0,86.2
+BUE105,26CSCI142,Wireless Networks,Lecture,DR01,Dr. BUE Staff 01,L3B,Level 3 Sec B,16,Tue,5,Tue P5,LH5,Bldg-A LH-5,Lecture Hall,0,86.2
+BUE106,26CSCI142,Wireless Networks,Tutorial,DR01,Dr. BUE Staff 01,L2B,Level 2 Sec B,13,Tue,2,Tue P2,TR1,Bldg-B Tut-1,Tutorial Room,0,86.2
+BUE107,26CSCI143,Cryptography,Lecture,DR15,Dr. BUE Staff 15,L1B,Level 1 Sec B,9,Mon,4,Mon P4,LH5,Bldg-A LH-5,Lecture Hall,0,86.2
+BUE108,26CSCI143,Cryptography,Tutorial,DR04,Dr. BUE Staff 04,L4A,Level 4 Sec A,17,Tue,6,Tue P6,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2
+BUE109,26CSCI144,Multimedia Systems,Lecture,DR12,Dr. BUE Staff 12,L1B,Level 1 Sec B,29,Thu,6,Thu P6,LH1,Bldg-A LH-1,Lecture Hall,0,86.2
+BUE110,26CSCI144,Multimedia Systems,Tutorial,DR15,Dr. BUE Staff 15,L1A,Level 1 Sec A,5,Sun,6,Sun P6,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE111,26CSCI145,Enterprise Architecture,Lecture,DR13,Dr. BUE Staff 13,L3A,Level 3 Sec A,11,Mon,6,Mon P6,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE112,26CSCI145,Enterprise Architecture,Tutorial,DR14,Dr. BUE Staff 14,L4A,Level 4 Sec A,26,Thu,3,Thu P3,TR4,Bldg-B Tut-4,Tutorial Room,0,86.2
+BUE113,26CSCI146,IT Project Management,Lecture,DR08,Dr. BUE Staff 08,L1A,Level 1 Sec A,23,Wed,6,Wed P6,LH2,Bldg-A LH-2,Lecture Hall,0,86.2
+BUE114,26CSCI146,IT Project Management,Tutorial,DR06,Dr. BUE Staff 06,L4A,Level 4 Sec A,4,Sun,5,Sun P5,TR4,Bldg-B Tut-4,Tutorial Room,0,86.2
+BUE115,26CSCI147,Virtual Reality,Lecture,DR06,Dr. BUE Staff 06,L5A,Level 5 Sec A,12,Tue,1,Tue P1,LH5,Bldg-A LH-5,Lecture Hall,0,86.2
+BUE116,26CSCI147,Virtual Reality,Tutorial,DR10,Dr. BUE Staff 10,L3A,Level 3 Sec A,21,Wed,4,Wed P4,TR3,Bldg-B Tut-3,Tutorial Room,0,86.2
+BUE117,26CSCI148,Graph Theory,Lecture,DR12,Dr. BUE Staff 12,L5A,Level 5 Sec A,22,Wed,5,Wed P5,LH4,Bldg-A LH-4,Lecture Hall,0,86.2
+BUE118,26CSCI148,Graph Theory,Tutorial,DR02,Dr. BUE Staff 02,L2A,Level 2 Sec A,2,Sun,3,Sun P3,TR2,Bldg-B Tut-2,Tutorial Room,0,86.2
+BUE119,26CSCI149,Optimization Techniques,Lecture,DR04,Dr. BUE Staff 04,L5B,Level 5 Sec B,10,Mon,5,Mon P5,LH5,Bldg-A LH-5,Lecture Hall,0,86.2
+BUE120,26CSCI149,Optimization Techniques,Tutorial,DR13,Dr. BUE Staff 13,L1A,Level 1 Sec A,20,Wed,3,Wed P3,TR5,Bldg-B Tut-5,Tutorial Room,0,86.2

@@ -1,0 +1,2515 @@
+{
+  "instance_name": "Socha_Small_100",
+  "algorithm": "Memetic Algorithm (MA, E_max=5000)",
+  "evaluation": {
+    "hard_violations": 0,
+    "feasible": true,
+    "soft_penalty": 80.16,
+    "student_gap_penalty": 46.0,
+    "workload_variance_penalty": 8.16,
+    "preference_penalty": 26.0,
+    "clash_details": []
+  },
+  "assignments": [
+    {
+      "session_id": "S001",
+      "course_code": "SOCHA101",
+      "course_name": "Course 101 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I4",
+        "name": "Dr. Faculty 4"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 41,
+        "day": "Fri",
+        "period": 6,
+        "label": "Fri P6"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S002",
+      "course_code": "SOCHA101",
+      "course_name": "Course 101 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I1",
+        "name": "Dr. Faculty 1"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 19,
+        "day": "Wed",
+        "period": 2,
+        "label": "Wed P2"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S003",
+      "course_code": "SOCHA102",
+      "course_name": "Course 102 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 18,
+        "day": "Wed",
+        "period": 1,
+        "label": "Wed P1"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S004",
+      "course_code": "SOCHA102",
+      "course_name": "Course 102 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 0,
+        "day": "Mon",
+        "period": 1,
+        "label": "Mon P1"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S005",
+      "course_code": "SOCHA103",
+      "course_name": "Course 103 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 10,
+        "day": "Tue",
+        "period": 2,
+        "label": "Tue P2"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S006",
+      "course_code": "SOCHA103",
+      "course_name": "Course 103 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 10,
+        "day": "Tue",
+        "period": 2,
+        "label": "Tue P2"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S007",
+      "course_code": "SOCHA104",
+      "course_name": "Course 104 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I1",
+        "name": "Dr. Faculty 1"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 14,
+        "day": "Tue",
+        "period": 6,
+        "label": "Tue P6"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S008",
+      "course_code": "SOCHA104",
+      "course_name": "Course 104 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I1",
+        "name": "Dr. Faculty 1"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 4,
+        "day": "Mon",
+        "period": 5,
+        "label": "Mon P5"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S009",
+      "course_code": "SOCHA105",
+      "course_name": "Course 105 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 9,
+        "day": "Tue",
+        "period": 1,
+        "label": "Tue P1"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S010",
+      "course_code": "SOCHA105",
+      "course_name": "Course 105 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 38,
+        "day": "Fri",
+        "period": 3,
+        "label": "Fri P3"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S011",
+      "course_code": "SOCHA106",
+      "course_name": "Course 106 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 28,
+        "day": "Thu",
+        "period": 2,
+        "label": "Thu P2"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S012",
+      "course_code": "SOCHA106",
+      "course_name": "Course 106 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I12",
+        "name": "Dr. Faculty 12"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 6,
+        "day": "Mon",
+        "period": 7,
+        "label": "Mon P7"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S013",
+      "course_code": "SOCHA107",
+      "course_name": "Course 107 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 1,
+        "day": "Mon",
+        "period": 2,
+        "label": "Mon P2"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S014",
+      "course_code": "SOCHA107",
+      "course_name": "Course 107 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 20,
+        "day": "Wed",
+        "period": 3,
+        "label": "Wed P3"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S015",
+      "course_code": "SOCHA108",
+      "course_name": "Course 108 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 21,
+        "day": "Wed",
+        "period": 4,
+        "label": "Wed P4"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S016",
+      "course_code": "SOCHA108",
+      "course_name": "Course 108 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 11,
+        "day": "Tue",
+        "period": 3,
+        "label": "Tue P3"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S017",
+      "course_code": "SOCHA109",
+      "course_name": "Course 109 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 7,
+        "label": "Tue P7"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S018",
+      "course_code": "SOCHA109",
+      "course_name": "Course 109 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I12",
+        "name": "Dr. Faculty 12"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 8,
+        "label": "Tue P8"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S019",
+      "course_code": "SOCHA110",
+      "course_name": "Course 110 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 4,
+        "day": "Mon",
+        "period": 5,
+        "label": "Mon P5"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S020",
+      "course_code": "SOCHA110",
+      "course_name": "Course 110 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I10",
+        "name": "Dr. Faculty 10"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 6,
+        "day": "Mon",
+        "period": 7,
+        "label": "Mon P7"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S021",
+      "course_code": "SOCHA111",
+      "course_name": "Course 111 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 0,
+        "day": "Mon",
+        "period": 1,
+        "label": "Mon P1"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S022",
+      "course_code": "SOCHA111",
+      "course_name": "Course 111 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I10",
+        "name": "Dr. Faculty 10"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 23,
+        "day": "Wed",
+        "period": 6,
+        "label": "Wed P6"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S023",
+      "course_code": "SOCHA112",
+      "course_name": "Course 112 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I7",
+        "name": "Dr. Faculty 7"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 41,
+        "day": "Fri",
+        "period": 6,
+        "label": "Fri P6"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S024",
+      "course_code": "SOCHA112",
+      "course_name": "Course 112 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 24,
+        "day": "Wed",
+        "period": 7,
+        "label": "Wed P7"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S025",
+      "course_code": "SOCHA113",
+      "course_name": "Course 113 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 30,
+        "day": "Thu",
+        "period": 4,
+        "label": "Thu P4"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S026",
+      "course_code": "SOCHA113",
+      "course_name": "Course 113 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I2",
+        "name": "Dr. Faculty 2"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 4,
+        "day": "Mon",
+        "period": 5,
+        "label": "Mon P5"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S027",
+      "course_code": "SOCHA114",
+      "course_name": "Course 114 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 33,
+        "day": "Thu",
+        "period": 7,
+        "label": "Thu P7"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S028",
+      "course_code": "SOCHA114",
+      "course_name": "Course 114 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 8,
+        "label": "Tue P8"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S029",
+      "course_code": "SOCHA115",
+      "course_name": "Course 115 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I2",
+        "name": "Dr. Faculty 2"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 32,
+        "day": "Thu",
+        "period": 6,
+        "label": "Thu P6"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S030",
+      "course_code": "SOCHA115",
+      "course_name": "Course 115 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I10",
+        "name": "Dr. Faculty 10"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 8,
+        "day": "Mon",
+        "period": 9,
+        "label": "Mon P9"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S031",
+      "course_code": "SOCHA116",
+      "course_name": "Course 116 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 34,
+        "day": "Thu",
+        "period": 8,
+        "label": "Thu P8"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S032",
+      "course_code": "SOCHA116",
+      "course_name": "Course 116 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 41,
+        "day": "Fri",
+        "period": 6,
+        "label": "Fri P6"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S033",
+      "course_code": "SOCHA117",
+      "course_name": "Course 117 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 37,
+        "day": "Fri",
+        "period": 2,
+        "label": "Fri P2"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S034",
+      "course_code": "SOCHA117",
+      "course_name": "Course 117 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Mon",
+        "period": 3,
+        "label": "Mon P3"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S035",
+      "course_code": "SOCHA118",
+      "course_name": "Course 118 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 37,
+        "day": "Fri",
+        "period": 2,
+        "label": "Fri P2"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S036",
+      "course_code": "SOCHA118",
+      "course_name": "Course 118 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I1",
+        "name": "Dr. Faculty 1"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 34,
+        "day": "Thu",
+        "period": 8,
+        "label": "Thu P8"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S037",
+      "course_code": "SOCHA119",
+      "course_name": "Course 119 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 43,
+        "day": "Fri",
+        "period": 8,
+        "label": "Fri P8"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S038",
+      "course_code": "SOCHA119",
+      "course_name": "Course 119 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 22,
+        "day": "Wed",
+        "period": 5,
+        "label": "Wed P5"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S039",
+      "course_code": "SOCHA120",
+      "course_name": "Course 120 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I6",
+        "name": "Dr. Faculty 6"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 9,
+        "day": "Tue",
+        "period": 1,
+        "label": "Tue P1"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S040",
+      "course_code": "SOCHA120",
+      "course_name": "Course 120 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I6",
+        "name": "Dr. Faculty 6"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 43,
+        "day": "Fri",
+        "period": 8,
+        "label": "Fri P8"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S041",
+      "course_code": "SOCHA121",
+      "course_name": "Course 121 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 24,
+        "day": "Wed",
+        "period": 7,
+        "label": "Wed P7"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S042",
+      "course_code": "SOCHA121",
+      "course_name": "Course 121 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 28,
+        "day": "Thu",
+        "period": 2,
+        "label": "Thu P2"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S043",
+      "course_code": "SOCHA122",
+      "course_name": "Course 122 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I4",
+        "name": "Dr. Faculty 4"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 11,
+        "day": "Tue",
+        "period": 3,
+        "label": "Tue P3"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S044",
+      "course_code": "SOCHA122",
+      "course_name": "Course 122 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I10",
+        "name": "Dr. Faculty 10"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 9,
+        "day": "Tue",
+        "period": 1,
+        "label": "Tue P1"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S045",
+      "course_code": "SOCHA123",
+      "course_name": "Course 123 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 11,
+        "day": "Tue",
+        "period": 3,
+        "label": "Tue P3"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S046",
+      "course_code": "SOCHA123",
+      "course_name": "Course 123 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 0,
+        "day": "Mon",
+        "period": 1,
+        "label": "Mon P1"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S047",
+      "course_code": "SOCHA124",
+      "course_name": "Course 124 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I12",
+        "name": "Dr. Faculty 12"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 42,
+        "day": "Fri",
+        "period": 7,
+        "label": "Fri P7"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S048",
+      "course_code": "SOCHA124",
+      "course_name": "Course 124 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 3,
+        "day": "Mon",
+        "period": 4,
+        "label": "Mon P4"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S049",
+      "course_code": "SOCHA125",
+      "course_name": "Course 125 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I10",
+        "name": "Dr. Faculty 10"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 30,
+        "day": "Thu",
+        "period": 4,
+        "label": "Thu P4"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S050",
+      "course_code": "SOCHA125",
+      "course_name": "Course 125 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I10",
+        "name": "Dr. Faculty 10"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 7,
+        "label": "Tue P7"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S051",
+      "course_code": "SOCHA126",
+      "course_name": "Course 126 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I4",
+        "name": "Dr. Faculty 4"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 14,
+        "day": "Tue",
+        "period": 6,
+        "label": "Tue P6"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S052",
+      "course_code": "SOCHA126",
+      "course_name": "Course 126 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 23,
+        "day": "Wed",
+        "period": 6,
+        "label": "Wed P6"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S053",
+      "course_code": "SOCHA127",
+      "course_name": "Course 127 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 5,
+        "day": "Mon",
+        "period": 6,
+        "label": "Mon P6"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S054",
+      "course_code": "SOCHA127",
+      "course_name": "Course 127 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 20,
+        "day": "Wed",
+        "period": 3,
+        "label": "Wed P3"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S055",
+      "course_code": "SOCHA128",
+      "course_name": "Course 128 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I6",
+        "name": "Dr. Faculty 6"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 39,
+        "day": "Fri",
+        "period": 4,
+        "label": "Fri P4"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S056",
+      "course_code": "SOCHA128",
+      "course_name": "Course 128 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 42,
+        "day": "Fri",
+        "period": 7,
+        "label": "Fri P7"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S057",
+      "course_code": "SOCHA129",
+      "course_name": "Course 129 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I4",
+        "name": "Dr. Faculty 4"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 6,
+        "day": "Mon",
+        "period": 7,
+        "label": "Mon P7"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S058",
+      "course_code": "SOCHA129",
+      "course_name": "Course 129 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 26,
+        "day": "Wed",
+        "period": 9,
+        "label": "Wed P9"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S059",
+      "course_code": "SOCHA130",
+      "course_name": "Course 130 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I7",
+        "name": "Dr. Faculty 7"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 27,
+        "day": "Thu",
+        "period": 1,
+        "label": "Thu P1"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S060",
+      "course_code": "SOCHA130",
+      "course_name": "Course 130 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I10",
+        "name": "Dr. Faculty 10"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 25,
+        "day": "Wed",
+        "period": 8,
+        "label": "Wed P8"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S061",
+      "course_code": "SOCHA131",
+      "course_name": "Course 131 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I6",
+        "name": "Dr. Faculty 6"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 25,
+        "day": "Wed",
+        "period": 8,
+        "label": "Wed P8"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S062",
+      "course_code": "SOCHA131",
+      "course_name": "Course 131 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I2",
+        "name": "Dr. Faculty 2"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 31,
+        "day": "Thu",
+        "period": 5,
+        "label": "Thu P5"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S063",
+      "course_code": "SOCHA132",
+      "course_name": "Course 132 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 29,
+        "day": "Thu",
+        "period": 3,
+        "label": "Thu P3"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S064",
+      "course_code": "SOCHA132",
+      "course_name": "Course 132 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 29,
+        "day": "Thu",
+        "period": 3,
+        "label": "Thu P3"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S065",
+      "course_code": "SOCHA133",
+      "course_name": "Course 133 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 40,
+        "day": "Fri",
+        "period": 5,
+        "label": "Fri P5"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S066",
+      "course_code": "SOCHA133",
+      "course_name": "Course 133 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I6",
+        "name": "Dr. Faculty 6"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 7,
+        "label": "Tue P7"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S067",
+      "course_code": "SOCHA134",
+      "course_name": "Course 134 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I7",
+        "name": "Dr. Faculty 7"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 7,
+        "day": "Mon",
+        "period": 8,
+        "label": "Mon P8"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S068",
+      "course_code": "SOCHA134",
+      "course_name": "Course 134 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I4",
+        "name": "Dr. Faculty 4"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 21,
+        "day": "Wed",
+        "period": 4,
+        "label": "Wed P4"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S069",
+      "course_code": "SOCHA135",
+      "course_name": "Course 135 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I6",
+        "name": "Dr. Faculty 6"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 0,
+        "day": "Mon",
+        "period": 1,
+        "label": "Mon P1"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S070",
+      "course_code": "SOCHA135",
+      "course_name": "Course 135 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 30,
+        "day": "Thu",
+        "period": 4,
+        "label": "Thu P4"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S071",
+      "course_code": "SOCHA136",
+      "course_name": "Course 136 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 10,
+        "day": "Tue",
+        "period": 2,
+        "label": "Tue P2"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S072",
+      "course_code": "SOCHA136",
+      "course_name": "Course 136 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I8",
+        "name": "Dr. Faculty 8"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Mon",
+        "period": 3,
+        "label": "Mon P3"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S073",
+      "course_code": "SOCHA137",
+      "course_name": "Course 137 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 20,
+        "day": "Wed",
+        "period": 3,
+        "label": "Wed P3"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S074",
+      "course_code": "SOCHA137",
+      "course_name": "Course 137 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G3",
+        "name": "Level 3 - Group 3"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 8,
+        "label": "Tue P8"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S075",
+      "course_code": "SOCHA138",
+      "course_name": "Course 138 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I4",
+        "name": "Dr. Faculty 4"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 42,
+        "day": "Fri",
+        "period": 7,
+        "label": "Fri P7"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S076",
+      "course_code": "SOCHA138",
+      "course_name": "Course 138 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 21,
+        "day": "Wed",
+        "period": 4,
+        "label": "Wed P4"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S077",
+      "course_code": "SOCHA139",
+      "course_name": "Course 139 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I1",
+        "name": "Dr. Faculty 1"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 36,
+        "day": "Fri",
+        "period": 1,
+        "label": "Fri P1"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S078",
+      "course_code": "SOCHA139",
+      "course_name": "Course 139 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I9",
+        "name": "Dr. Faculty 9"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 6,
+        "day": "Mon",
+        "period": 7,
+        "label": "Mon P7"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S079",
+      "course_code": "SOCHA140",
+      "course_name": "Course 140 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I2",
+        "name": "Dr. Faculty 2"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 28,
+        "day": "Thu",
+        "period": 2,
+        "label": "Thu P2"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S080",
+      "course_code": "SOCHA140",
+      "course_name": "Course 140 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I12",
+        "name": "Dr. Faculty 12"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 33,
+        "day": "Thu",
+        "period": 7,
+        "label": "Thu P7"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S081",
+      "course_code": "SOCHA141",
+      "course_name": "Course 141 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I2",
+        "name": "Dr. Faculty 2"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 11,
+        "day": "Tue",
+        "period": 3,
+        "label": "Tue P3"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S082",
+      "course_code": "SOCHA141",
+      "course_name": "Course 141 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I6",
+        "name": "Dr. Faculty 6"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 4,
+        "day": "Mon",
+        "period": 5,
+        "label": "Mon P5"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S083",
+      "course_code": "SOCHA142",
+      "course_name": "Course 142 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 19,
+        "day": "Wed",
+        "period": 2,
+        "label": "Wed P2"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S084",
+      "course_code": "SOCHA142",
+      "course_name": "Course 142 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I4",
+        "name": "Dr. Faculty 4"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 1,
+        "day": "Mon",
+        "period": 2,
+        "label": "Mon P2"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S085",
+      "course_code": "SOCHA143",
+      "course_name": "Course 143 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I2",
+        "name": "Dr. Faculty 2"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Mon",
+        "period": 3,
+        "label": "Mon P3"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S086",
+      "course_code": "SOCHA143",
+      "course_name": "Course 143 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I4",
+        "name": "Dr. Faculty 4"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 35,
+        "day": "Thu",
+        "period": 9,
+        "label": "Thu P9"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S087",
+      "course_code": "SOCHA144",
+      "course_name": "Course 144 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I2",
+        "name": "Dr. Faculty 2"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 23,
+        "day": "Wed",
+        "period": 6,
+        "label": "Wed P6"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S088",
+      "course_code": "SOCHA144",
+      "course_name": "Course 144 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I7",
+        "name": "Dr. Faculty 7"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 26,
+        "day": "Wed",
+        "period": 9,
+        "label": "Wed P9"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S089",
+      "course_code": "SOCHA145",
+      "course_name": "Course 145 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I10",
+        "name": "Dr. Faculty 10"
+      },
+      "group": {
+        "id": "G2",
+        "name": "Level 2 - Group 2"
+      },
+      "timeslot": {
+        "id": 36,
+        "day": "Fri",
+        "period": 1,
+        "label": "Fri P1"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S090",
+      "course_code": "SOCHA145",
+      "course_name": "Course 145 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 6,
+        "day": "Mon",
+        "period": 7,
+        "label": "Mon P7"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S091",
+      "course_code": "SOCHA146",
+      "course_name": "Course 146 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I1",
+        "name": "Dr. Faculty 1"
+      },
+      "group": {
+        "id": "G8",
+        "name": "Level 3 - Group 8"
+      },
+      "timeslot": {
+        "id": 5,
+        "day": "Mon",
+        "period": 6,
+        "label": "Mon P6"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S092",
+      "course_code": "SOCHA146",
+      "course_name": "Course 146 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 1,
+        "day": "Mon",
+        "period": 2,
+        "label": "Mon P2"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S093",
+      "course_code": "SOCHA147",
+      "course_name": "Course 147 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I10",
+        "name": "Dr. Faculty 10"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 32,
+        "day": "Thu",
+        "period": 6,
+        "label": "Thu P6"
+      },
+      "room": {
+        "id": "R1",
+        "name": "LEC-101",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S094",
+      "course_code": "SOCHA147",
+      "course_name": "Course 147 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I3",
+        "name": "Dr. Faculty 3"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 29,
+        "day": "Thu",
+        "period": 3,
+        "label": "Thu P3"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S095",
+      "course_code": "SOCHA148",
+      "course_name": "Course 148 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 22,
+        "day": "Wed",
+        "period": 5,
+        "label": "Wed P5"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S096",
+      "course_code": "SOCHA148",
+      "course_name": "Course 148 (Lab)",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "I4",
+        "name": "Dr. Faculty 4"
+      },
+      "group": {
+        "id": "G5",
+        "name": "Level 5 - Group 5"
+      },
+      "timeslot": {
+        "id": 39,
+        "day": "Fri",
+        "period": 4,
+        "label": "Fri P4"
+      },
+      "room": {
+        "id": "R3",
+        "name": "COM-103",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "S097",
+      "course_code": "SOCHA149",
+      "course_name": "Course 149 (Lecture)",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "I5",
+        "name": "Dr. Faculty 5"
+      },
+      "group": {
+        "id": "G7",
+        "name": "Level 2 - Group 7"
+      },
+      "timeslot": {
+        "id": 1,
+        "day": "Mon",
+        "period": 2,
+        "label": "Mon P2"
+      },
+      "room": {
+        "id": "R4",
+        "name": "LEC-104",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "S098",
+      "course_code": "SOCHA149",
+      "course_name": "Course 149 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I12",
+        "name": "Dr. Faculty 12"
+      },
+      "group": {
+        "id": "G6",
+        "name": "Level 1 - Group 6"
+      },
+      "timeslot": {
+        "id": 20,
+        "day": "Wed",
+        "period": 3,
+        "label": "Wed P3"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S099",
+      "course_code": "SOCHA150",
+      "course_name": "Course 150 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I11",
+        "name": "Dr. Faculty 11"
+      },
+      "group": {
+        "id": "G1",
+        "name": "Level 1 - Group 1"
+      },
+      "timeslot": {
+        "id": 40,
+        "day": "Fri",
+        "period": 5,
+        "label": "Fri P5"
+      },
+      "room": {
+        "id": "R5",
+        "name": "TUT-105",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "S100",
+      "course_code": "SOCHA150",
+      "course_name": "Course 150 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "I1",
+        "name": "Dr. Faculty 1"
+      },
+      "group": {
+        "id": "G4",
+        "name": "Level 4 - Group 4"
+      },
+      "timeslot": {
+        "id": 31,
+        "day": "Thu",
+        "period": 5,
+        "label": "Thu P5"
+      },
+      "room": {
+        "id": "R2",
+        "name": "TUT-102",
+        "type": "Tutorial Room"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="760" height="420"
+viewBox="0 0 760 420">
+
+<rect width="100%" height="100%" fill="#ffffff"/>
+
+<text x="380" y="28"
+text-anchor="middle" font-family="Arial"
+font-size="16" font-weight="bold"
+fill="#0f172a">Feasibility Success Rate vs. Problem Instance</text>
+
+<line x1="80" y1="350.0" x2="720" y2="350.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="354.0" text-anchor="end" font-size="11" fill="#475569">0.0</text><line x1="80" y1="291.0" x2="720" y2="291.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="295.0" text-anchor="end" font-size="11" fill="#475569">0.0</text><line x1="80" y1="232.0" x2="720" y2="232.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="236.0" text-anchor="end" font-size="11" fill="#475569">0.0</text><line x1="80" y1="173.0" x2="720" y2="173.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="177.0" text-anchor="end" font-size="11" fill="#475569">0.0</text><line x1="80" y1="114.0" x2="720" y2="114.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="118.0" text-anchor="end" font-size="11" fill="#475569">0.0</text><line x1="80" y1="55.0" x2="720" y2="55.0" stroke="#e2e8f0" stroke-width="1"/><text x="70" y="59.0" text-anchor="end" font-size="11" fill="#475569">0.0</text>
+
+<line x1="80" y1="55"
+x2="80" y2="350"
+stroke="#334155" stroke-width="1.5"/>
+
+<line x1="80" y1="350"
+x2="720" y2="350"
+stroke="#334155" stroke-width="1.5"/>
+
+<text x="80.0" y="372" text-anchor="middle" font-size="11" fill="#1e293b">Socha_Small_100</text><text x="293.3" y="372" text-anchor="middle" font-size="11" fill="#1e293b">BUE_Faculty_120</text><text x="506.7" y="372" text-anchor="middle" font-size="11" fill="#1e293b">Socha_Medium_400</text><text x="720.0" y="372" text-anchor="middle" font-size="11" fill="#1e293b">Socha_Large_400</text>
+
+<text x="20" y="202"
+transform="rotate(-90 20 202)"
+text-anchor="middle" font-family="Arial"
+font-size="12" fill="#334155">Feasibility Rate (%)</text>
+
+<polyline fill="none" stroke="#2563eb"
+stroke-width="2.5" points="80.0,350.0 293.3,350.0 506.7,350.0 720.0,350.0"/>
+
+<polyline fill="none" stroke="#dc2626"
+stroke-width="2.5" points="80.0,350.0 293.3,350.0 506.7,350.0 720.0,350.0"/>
+
+<circle cx="80.0" cy="350.0" r="4.5" fill="#2563eb"/><text x="80.0" y="340.0" text-anchor="middle" font-size="10" fill="#1d4ed8">0.00</text><circle cx="293.3" cy="350.0" r="4.5" fill="#2563eb"/><text x="293.3" y="340.0" text-anchor="middle" font-size="10" fill="#1d4ed8">0.00</text><circle cx="506.7" cy="350.0" r="4.5" fill="#2563eb"/><text x="506.7" y="340.0" text-anchor="middle" font-size="10" fill="#1d4ed8">0.00</text><circle cx="720.0" cy="350.0" r="4.5" fill="#2563eb"/><text x="720.0" y="340.0" text-anchor="middle" font-size="10" fill="#1d4ed8">0.00</text>
+<circle cx="80.0" cy="350.0" r="4.5" fill="#dc2626"/><text x="80.0" y="366.0" text-anchor="middle" font-size="10" fill="#b91c1c">0.00</text><circle cx="293.3" cy="350.0" r="4.5" fill="#dc2626"/><text x="293.3" y="366.0" text-anchor="middle" font-size="10" fill="#b91c1c">0.00</text><circle cx="506.7" cy="350.0" r="4.5" fill="#dc2626"/><text x="506.7" y="366.0" text-anchor="middle" font-size="10" fill="#b91c1c">0.00</text><circle cx="720.0" cy="350.0" r="4.5" fill="#dc2626"/><text x="720.0" y="366.0" text-anchor="middle" font-size="10" fill="#b91c1c">0.00</text>
+
+<rect x="590" y="42"
+width="12" height="12" fill="#2563eb"/>
+
+<text x="608" y="52"
+font-family="Arial" font-size="12"
+fill="#1e293b">GA</text>
+
+<rect x="650" y="42"
+width="12" height="12" fill="#dc2626"/>
+
+<text x="668" y="52"
+font-family="Arial" font-size="12"
+fill="#1e293b">MA</text>
+
+</svg>

@@ -1,0 +1,3027 @@
+{
+  "instance_name": "BUE_Faculty_120",
+  "algorithm": "GA",
+  "evaluation": {
+    "hard_violations": 13,
+    "feasible": false,
+    "soft_penalty": 87.2,
+    "student_gap_penalty": 33.0,
+    "workload_variance_penalty": 17.2,
+    "preference_penalty": 37.0,
+    "clash_details": [
+      "Room clash in Bldg-B Tut-2 at Tue P3: BUE026, BUE044",
+      "Room clash in Bldg-A LH-3 at Wed P2: BUE071, BUE089",
+      "Instructor clash for Dr. BUE Staff 01 at Wed P2: BUE005, BUE106",
+      "Instructor clash for Dr. BUE Staff 19 at Tue P3: BUE026, BUE102",
+      "Instructor clash for Dr. BUE Staff 18 at Tue P4: BUE036, BUE103",
+      "Instructor clash for Dr. BUE Staff 06 at Sun P3: BUE037, BUE115",
+      "Instructor clash for Dr. BUE Staff 15 at Mon P1: BUE040, BUE092",
+      "Student group clash for Level 4 Sec A at Tue P5: BUE011, BUE027, BUE069",
+      "Student group clash for Level 3 Sec B at Thu P6: BUE012, BUE101",
+      "Student group clash for Level 5 Sec B at Tue P2: BUE028, BUE060",
+      "Student group clash for Level 2 Sec B at Wed P2: BUE071, BUE106"
+    ]
+  },
+  "assignments": [
+    {
+      "session_id": "BUE001",
+      "course_code": "26CSCI100",
+      "course_name": "Logic & AI",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR09",
+        "name": "Dr. BUE Staff 09"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 24,
+        "day": "Thu",
+        "period": 1,
+        "label": "Thu P1"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE002",
+      "course_code": "26CSCI100",
+      "course_name": "Logic & AI",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR16",
+        "name": "Dr. BUE Staff 16"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 22,
+        "day": "Wed",
+        "period": 5,
+        "label": "Wed P5"
+      },
+      "room": {
+        "id": "TR3",
+        "name": "Bldg-B Tut-3",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE003",
+      "course_code": "26CSCI100",
+      "course_name": "Logic & AI",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR07",
+        "name": "Dr. BUE Staff 07"
+      },
+      "group": {
+        "id": "L4B",
+        "name": "Level 4 Sec B"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 4,
+        "label": "Tue P4"
+      },
+      "room": {
+        "id": "LAB4",
+        "name": "ICS Lab-4",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE004",
+      "course_code": "26CSCI101",
+      "course_name": "Data Structures",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR05",
+        "name": "Dr. BUE Staff 05"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 7,
+        "day": "Mon",
+        "period": 2,
+        "label": "Mon P2"
+      },
+      "room": {
+        "id": "LH2",
+        "name": "Bldg-A LH-2",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE005",
+      "course_code": "26CSCI101",
+      "course_name": "Data Structures",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR01",
+        "name": "Dr. BUE Staff 01"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 19,
+        "day": "Wed",
+        "period": 2,
+        "label": "Wed P2"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE006",
+      "course_code": "26CSCI101",
+      "course_name": "Data Structures",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR18",
+        "name": "Dr. BUE Staff 18"
+      },
+      "group": {
+        "id": "L3A",
+        "name": "Level 3 Sec A"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Sun",
+        "period": 3,
+        "label": "Sun P3"
+      },
+      "room": {
+        "id": "LAB5",
+        "name": "ICS Lab-5",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE007",
+      "course_code": "26CSCI102",
+      "course_name": "Algorithms",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR06",
+        "name": "Dr. BUE Staff 06"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 13,
+        "day": "Tue",
+        "period": 2,
+        "label": "Tue P2"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE008",
+      "course_code": "26CSCI102",
+      "course_name": "Algorithms",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR03",
+        "name": "Dr. BUE Staff 03"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 9,
+        "day": "Mon",
+        "period": 4,
+        "label": "Mon P4"
+      },
+      "room": {
+        "id": "TR4",
+        "name": "Bldg-B Tut-4",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE009",
+      "course_code": "26CSCI102",
+      "course_name": "Algorithms",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR02",
+        "name": "Dr. BUE Staff 02"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 9,
+        "day": "Mon",
+        "period": 4,
+        "label": "Mon P4"
+      },
+      "room": {
+        "id": "LAB1",
+        "name": "ICS Lab-1",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE010",
+      "course_code": "26CSCI103",
+      "course_name": "Operating Systems",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR10",
+        "name": "Dr. BUE Staff 10"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Sun",
+        "period": 3,
+        "label": "Sun P3"
+      },
+      "room": {
+        "id": "LH4",
+        "name": "Bldg-A LH-4",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE011",
+      "course_code": "26CSCI103",
+      "course_name": "Operating Systems",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR05",
+        "name": "Dr. BUE Staff 05"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 5,
+        "label": "Tue P5"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE012",
+      "course_code": "26CSCI103",
+      "course_name": "Operating Systems",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR05",
+        "name": "Dr. BUE Staff 05"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 29,
+        "day": "Thu",
+        "period": 6,
+        "label": "Thu P6"
+      },
+      "room": {
+        "id": "LAB5",
+        "name": "ICS Lab-5",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE013",
+      "course_code": "26CSCI104",
+      "course_name": "Database Systems",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR07",
+        "name": "Dr. BUE Staff 07"
+      },
+      "group": {
+        "id": "L4B",
+        "name": "Level 4 Sec B"
+      },
+      "timeslot": {
+        "id": 9,
+        "day": "Mon",
+        "period": 4,
+        "label": "Mon P4"
+      },
+      "room": {
+        "id": "LH4",
+        "name": "Bldg-A LH-4",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE014",
+      "course_code": "26CSCI104",
+      "course_name": "Database Systems",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR19",
+        "name": "Dr. BUE Staff 19"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 17,
+        "day": "Tue",
+        "period": 6,
+        "label": "Tue P6"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE015",
+      "course_code": "26CSCI104",
+      "course_name": "Database Systems",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR12",
+        "name": "Dr. BUE Staff 12"
+      },
+      "group": {
+        "id": "L3A",
+        "name": "Level 3 Sec A"
+      },
+      "timeslot": {
+        "id": 3,
+        "day": "Sun",
+        "period": 4,
+        "label": "Sun P4"
+      },
+      "room": {
+        "id": "LAB1",
+        "name": "ICS Lab-1",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE016",
+      "course_code": "26CSCI105",
+      "course_name": "Computer Networks",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR11",
+        "name": "Dr. BUE Staff 11"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 27,
+        "day": "Thu",
+        "period": 4,
+        "label": "Thu P4"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE017",
+      "course_code": "26CSCI105",
+      "course_name": "Computer Networks",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR18",
+        "name": "Dr. BUE Staff 18"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 20,
+        "day": "Wed",
+        "period": 3,
+        "label": "Wed P3"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE018",
+      "course_code": "26CSCI105",
+      "course_name": "Computer Networks",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR18",
+        "name": "Dr. BUE Staff 18"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 1,
+        "day": "Sun",
+        "period": 2,
+        "label": "Sun P2"
+      },
+      "room": {
+        "id": "LAB1",
+        "name": "ICS Lab-1",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE019",
+      "course_code": "26CSCI106",
+      "course_name": "Software Engineering",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR05",
+        "name": "Dr. BUE Staff 05"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 20,
+        "day": "Wed",
+        "period": 3,
+        "label": "Wed P3"
+      },
+      "room": {
+        "id": "LH2",
+        "name": "Bldg-A LH-2",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE020",
+      "course_code": "26CSCI106",
+      "course_name": "Software Engineering",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR06",
+        "name": "Dr. BUE Staff 06"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 29,
+        "day": "Thu",
+        "period": 6,
+        "label": "Thu P6"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE021",
+      "course_code": "26CSCI106",
+      "course_name": "Software Engineering",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR10",
+        "name": "Dr. BUE Staff 10"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 25,
+        "day": "Thu",
+        "period": 2,
+        "label": "Thu P2"
+      },
+      "room": {
+        "id": "LAB2",
+        "name": "ICS Lab-2",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE022",
+      "course_code": "26CSCI107",
+      "course_name": "Compiler Design",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR13",
+        "name": "Dr. BUE Staff 13"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 7,
+        "day": "Mon",
+        "period": 2,
+        "label": "Mon P2"
+      },
+      "room": {
+        "id": "LH4",
+        "name": "Bldg-A LH-4",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE023",
+      "course_code": "26CSCI107",
+      "course_name": "Compiler Design",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR17",
+        "name": "Dr. BUE Staff 17"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Sun",
+        "period": 3,
+        "label": "Sun P3"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE024",
+      "course_code": "26CSCI107",
+      "course_name": "Compiler Design",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR12",
+        "name": "Dr. BUE Staff 12"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 24,
+        "day": "Thu",
+        "period": 1,
+        "label": "Thu P1"
+      },
+      "room": {
+        "id": "LAB1",
+        "name": "ICS Lab-1",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE025",
+      "course_code": "26CSCI108",
+      "course_name": "Discrete Math",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR05",
+        "name": "Dr. BUE Staff 05"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 5,
+        "day": "Sun",
+        "period": 6,
+        "label": "Sun P6"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE026",
+      "course_code": "26CSCI108",
+      "course_name": "Discrete Math",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR19",
+        "name": "Dr. BUE Staff 19"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 14,
+        "day": "Tue",
+        "period": 3,
+        "label": "Tue P3"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE027",
+      "course_code": "26CSCI108",
+      "course_name": "Discrete Math",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR11",
+        "name": "Dr. BUE Staff 11"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 5,
+        "label": "Tue P5"
+      },
+      "room": {
+        "id": "LAB5",
+        "name": "ICS Lab-5",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE028",
+      "course_code": "26CSCI109",
+      "course_name": "Linear Algebra",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR04",
+        "name": "Dr. BUE Staff 04"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 13,
+        "day": "Tue",
+        "period": 2,
+        "label": "Tue P2"
+      },
+      "room": {
+        "id": "LH4",
+        "name": "Bldg-A LH-4",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE029",
+      "course_code": "26CSCI109",
+      "course_name": "Linear Algebra",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR17",
+        "name": "Dr. BUE Staff 17"
+      },
+      "group": {
+        "id": "L4B",
+        "name": "Level 4 Sec B"
+      },
+      "timeslot": {
+        "id": 20,
+        "day": "Wed",
+        "period": 3,
+        "label": "Wed P3"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE030",
+      "course_code": "26CSCI109",
+      "course_name": "Linear Algebra",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR01",
+        "name": "Dr. BUE Staff 01"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 5,
+        "label": "Tue P5"
+      },
+      "room": {
+        "id": "LAB2",
+        "name": "ICS Lab-2",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE031",
+      "course_code": "26CSCI110",
+      "course_name": "Machine Learning",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR17",
+        "name": "Dr. BUE Staff 17"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 0,
+        "day": "Sun",
+        "period": 1,
+        "label": "Sun P1"
+      },
+      "room": {
+        "id": "LH4",
+        "name": "Bldg-A LH-4",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE032",
+      "course_code": "26CSCI110",
+      "course_name": "Machine Learning",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR12",
+        "name": "Dr. BUE Staff 12"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 5,
+        "day": "Sun",
+        "period": 6,
+        "label": "Sun P6"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE033",
+      "course_code": "26CSCI110",
+      "course_name": "Machine Learning",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR06",
+        "name": "Dr. BUE Staff 06"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 10,
+        "day": "Mon",
+        "period": 5,
+        "label": "Mon P5"
+      },
+      "room": {
+        "id": "LAB4",
+        "name": "ICS Lab-4",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE034",
+      "course_code": "26CSCI111",
+      "course_name": "Computer Vision",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR13",
+        "name": "Dr. BUE Staff 13"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 14,
+        "day": "Tue",
+        "period": 3,
+        "label": "Tue P3"
+      },
+      "room": {
+        "id": "LH5",
+        "name": "Bldg-A LH-5",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE035",
+      "course_code": "26CSCI111",
+      "course_name": "Computer Vision",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR07",
+        "name": "Dr. BUE Staff 07"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 0,
+        "day": "Sun",
+        "period": 1,
+        "label": "Sun P1"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE036",
+      "course_code": "26CSCI111",
+      "course_name": "Computer Vision",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR18",
+        "name": "Dr. BUE Staff 18"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 4,
+        "label": "Tue P4"
+      },
+      "room": {
+        "id": "LAB5",
+        "name": "ICS Lab-5",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE037",
+      "course_code": "26CSCI112",
+      "course_name": "Cyber Security",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR06",
+        "name": "Dr. BUE Staff 06"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Sun",
+        "period": 3,
+        "label": "Sun P3"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE038",
+      "course_code": "26CSCI112",
+      "course_name": "Cyber Security",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR20",
+        "name": "Dr. BUE Staff 20"
+      },
+      "group": {
+        "id": "L3A",
+        "name": "Level 3 Sec A"
+      },
+      "timeslot": {
+        "id": 22,
+        "day": "Wed",
+        "period": 5,
+        "label": "Wed P5"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE039",
+      "course_code": "26CSCI112",
+      "course_name": "Cyber Security",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR04",
+        "name": "Dr. BUE Staff 04"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 4,
+        "label": "Tue P4"
+      },
+      "room": {
+        "id": "LAB2",
+        "name": "ICS Lab-2",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE040",
+      "course_code": "26CSCI113",
+      "course_name": "Web Development",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR15",
+        "name": "Dr. BUE Staff 15"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 6,
+        "day": "Mon",
+        "period": 1,
+        "label": "Mon P1"
+      },
+      "room": {
+        "id": "LH2",
+        "name": "Bldg-A LH-2",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE041",
+      "course_code": "26CSCI113",
+      "course_name": "Web Development",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR14",
+        "name": "Dr. BUE Staff 14"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 7,
+        "day": "Mon",
+        "period": 2,
+        "label": "Mon P2"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE042",
+      "course_code": "26CSCI113",
+      "course_name": "Web Development",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR05",
+        "name": "Dr. BUE Staff 05"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 21,
+        "day": "Wed",
+        "period": 4,
+        "label": "Wed P4"
+      },
+      "room": {
+        "id": "LAB3",
+        "name": "ICS Lab-3",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE043",
+      "course_code": "26CSCI114",
+      "course_name": "Cloud Computing",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR09",
+        "name": "Dr. BUE Staff 09"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 10,
+        "day": "Mon",
+        "period": 5,
+        "label": "Mon P5"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE044",
+      "course_code": "26CSCI114",
+      "course_name": "Cloud Computing",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR07",
+        "name": "Dr. BUE Staff 07"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 14,
+        "day": "Tue",
+        "period": 3,
+        "label": "Tue P3"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE045",
+      "course_code": "26CSCI114",
+      "course_name": "Cloud Computing",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR14",
+        "name": "Dr. BUE Staff 14"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 19,
+        "day": "Wed",
+        "period": 2,
+        "label": "Wed P2"
+      },
+      "room": {
+        "id": "LAB4",
+        "name": "ICS Lab-4",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE046",
+      "course_code": "26CSCI115",
+      "course_name": "Distributed Systems",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR16",
+        "name": "Dr. BUE Staff 16"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 25,
+        "day": "Thu",
+        "period": 2,
+        "label": "Thu P2"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE047",
+      "course_code": "26CSCI115",
+      "course_name": "Distributed Systems",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR20",
+        "name": "Dr. BUE Staff 20"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 29,
+        "day": "Thu",
+        "period": 6,
+        "label": "Thu P6"
+      },
+      "room": {
+        "id": "TR3",
+        "name": "Bldg-B Tut-3",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE048",
+      "course_code": "26CSCI115",
+      "course_name": "Distributed Systems",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR11",
+        "name": "Dr. BUE Staff 11"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 21,
+        "day": "Wed",
+        "period": 4,
+        "label": "Wed P4"
+      },
+      "room": {
+        "id": "LAB2",
+        "name": "ICS Lab-2",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE049",
+      "course_code": "26CSCI116",
+      "course_name": "Human-Computer Interaction",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR02",
+        "name": "Dr. BUE Staff 02"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 6,
+        "day": "Mon",
+        "period": 1,
+        "label": "Mon P1"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE050",
+      "course_code": "26CSCI116",
+      "course_name": "Human-Computer Interaction",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR02",
+        "name": "Dr. BUE Staff 02"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 18,
+        "day": "Wed",
+        "period": 1,
+        "label": "Wed P1"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE051",
+      "course_code": "26CSCI116",
+      "course_name": "Human-Computer Interaction",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR20",
+        "name": "Dr. BUE Staff 20"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 28,
+        "day": "Thu",
+        "period": 5,
+        "label": "Thu P5"
+      },
+      "room": {
+        "id": "LAB3",
+        "name": "ICS Lab-3",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE052",
+      "course_code": "26CSCI117",
+      "course_name": "Numerical Methods",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR13",
+        "name": "Dr. BUE Staff 13"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 0,
+        "day": "Sun",
+        "period": 1,
+        "label": "Sun P1"
+      },
+      "room": {
+        "id": "LH5",
+        "name": "Bldg-A LH-5",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE053",
+      "course_code": "26CSCI117",
+      "course_name": "Numerical Methods",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR14",
+        "name": "Dr. BUE Staff 14"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 3,
+        "day": "Sun",
+        "period": 4,
+        "label": "Sun P4"
+      },
+      "room": {
+        "id": "TR3",
+        "name": "Bldg-B Tut-3",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE054",
+      "course_code": "26CSCI117",
+      "course_name": "Numerical Methods",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR14",
+        "name": "Dr. BUE Staff 14"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Sun",
+        "period": 3,
+        "label": "Sun P3"
+      },
+      "room": {
+        "id": "LAB1",
+        "name": "ICS Lab-1",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE055",
+      "course_code": "26CSCI118",
+      "course_name": "Theory of Computation",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR17",
+        "name": "Dr. BUE Staff 17"
+      },
+      "group": {
+        "id": "L4B",
+        "name": "Level 4 Sec B"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 5,
+        "label": "Tue P5"
+      },
+      "room": {
+        "id": "LH2",
+        "name": "Bldg-A LH-2",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE056",
+      "course_code": "26CSCI118",
+      "course_name": "Theory of Computation",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR19",
+        "name": "Dr. BUE Staff 19"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 1,
+        "day": "Sun",
+        "period": 2,
+        "label": "Sun P2"
+      },
+      "room": {
+        "id": "TR3",
+        "name": "Bldg-B Tut-3",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE057",
+      "course_code": "26CSCI118",
+      "course_name": "Theory of Computation",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR08",
+        "name": "Dr. BUE Staff 08"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 18,
+        "day": "Wed",
+        "period": 1,
+        "label": "Wed P1"
+      },
+      "room": {
+        "id": "LAB2",
+        "name": "ICS Lab-2",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE058",
+      "course_code": "26CSCI119",
+      "course_name": "Embedded Systems",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR12",
+        "name": "Dr. BUE Staff 12"
+      },
+      "group": {
+        "id": "L4B",
+        "name": "Level 4 Sec B"
+      },
+      "timeslot": {
+        "id": 8,
+        "day": "Mon",
+        "period": 3,
+        "label": "Mon P3"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE059",
+      "course_code": "26CSCI119",
+      "course_name": "Embedded Systems",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR05",
+        "name": "Dr. BUE Staff 05"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 11,
+        "day": "Mon",
+        "period": 6,
+        "label": "Mon P6"
+      },
+      "room": {
+        "id": "TR4",
+        "name": "Bldg-B Tut-4",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE060",
+      "course_code": "26CSCI119",
+      "course_name": "Embedded Systems",
+      "session_type": "Lab",
+      "instructor": {
+        "id": "DR18",
+        "name": "Dr. BUE Staff 18"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 13,
+        "day": "Tue",
+        "period": 2,
+        "label": "Tue P2"
+      },
+      "room": {
+        "id": "LAB4",
+        "name": "ICS Lab-4",
+        "type": "Computer Lab"
+      }
+    },
+    {
+      "session_id": "BUE061",
+      "course_code": "26CSCI120",
+      "course_name": "Mobile Apps",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR01",
+        "name": "Dr. BUE Staff 01"
+      },
+      "group": {
+        "id": "L4B",
+        "name": "Level 4 Sec B"
+      },
+      "timeslot": {
+        "id": 1,
+        "day": "Sun",
+        "period": 2,
+        "label": "Sun P2"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE062",
+      "course_code": "26CSCI120",
+      "course_name": "Mobile Apps",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR19",
+        "name": "Dr. BUE Staff 19"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 25,
+        "day": "Thu",
+        "period": 2,
+        "label": "Thu P2"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE063",
+      "course_code": "26CSCI121",
+      "course_name": "Data Mining",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR03",
+        "name": "Dr. BUE Staff 03"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 17,
+        "day": "Tue",
+        "period": 6,
+        "label": "Tue P6"
+      },
+      "room": {
+        "id": "LH2",
+        "name": "Bldg-A LH-2",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE064",
+      "course_code": "26CSCI121",
+      "course_name": "Data Mining",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR16",
+        "name": "Dr. BUE Staff 16"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 5,
+        "day": "Sun",
+        "period": 6,
+        "label": "Sun P6"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE065",
+      "course_code": "26CSCI122",
+      "course_name": "Natural Language Processing",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR15",
+        "name": "Dr. BUE Staff 15"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 9,
+        "day": "Mon",
+        "period": 4,
+        "label": "Mon P4"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE066",
+      "course_code": "26CSCI122",
+      "course_name": "Natural Language Processing",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR12",
+        "name": "Dr. BUE Staff 12"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 26,
+        "day": "Thu",
+        "period": 3,
+        "label": "Thu P3"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE067",
+      "course_code": "26CSCI123",
+      "course_name": "Parallel Computing",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR03",
+        "name": "Dr. BUE Staff 03"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 10,
+        "day": "Mon",
+        "period": 5,
+        "label": "Mon P5"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE068",
+      "course_code": "26CSCI123",
+      "course_name": "Parallel Computing",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR11",
+        "name": "Dr. BUE Staff 11"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 10,
+        "day": "Mon",
+        "period": 5,
+        "label": "Mon P5"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE069",
+      "course_code": "26CSCI124",
+      "course_name": "Computer Architecture",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR02",
+        "name": "Dr. BUE Staff 02"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 5,
+        "label": "Tue P5"
+      },
+      "room": {
+        "id": "LH4",
+        "name": "Bldg-A LH-4",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE070",
+      "course_code": "26CSCI124",
+      "course_name": "Computer Architecture",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR14",
+        "name": "Dr. BUE Staff 14"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 5,
+        "day": "Sun",
+        "period": 6,
+        "label": "Sun P6"
+      },
+      "room": {
+        "id": "TR3",
+        "name": "Bldg-B Tut-3",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE071",
+      "course_code": "26CSCI125",
+      "course_name": "Digital Logic",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR04",
+        "name": "Dr. BUE Staff 04"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 19,
+        "day": "Wed",
+        "period": 2,
+        "label": "Wed P2"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE072",
+      "course_code": "26CSCI125",
+      "course_name": "Digital Logic",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR15",
+        "name": "Dr. BUE Staff 15"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 18,
+        "day": "Wed",
+        "period": 1,
+        "label": "Wed P1"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE073",
+      "course_code": "26CSCI126",
+      "course_name": "Probability & Stats",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR11",
+        "name": "Dr. BUE Staff 11"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 14,
+        "day": "Tue",
+        "period": 3,
+        "label": "Tue P3"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE074",
+      "course_code": "26CSCI126",
+      "course_name": "Probability & Stats",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR19",
+        "name": "Dr. BUE Staff 19"
+      },
+      "group": {
+        "id": "L4B",
+        "name": "Level 4 Sec B"
+      },
+      "timeslot": {
+        "id": 28,
+        "day": "Thu",
+        "period": 5,
+        "label": "Thu P5"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE075",
+      "course_code": "26CSCI127",
+      "course_name": "Information Retrieval",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR19",
+        "name": "Dr. BUE Staff 19"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 26,
+        "day": "Thu",
+        "period": 3,
+        "label": "Thu P3"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE076",
+      "course_code": "26CSCI127",
+      "course_name": "Information Retrieval",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR11",
+        "name": "Dr. BUE Staff 11"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 22,
+        "day": "Wed",
+        "period": 5,
+        "label": "Wed P5"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE077",
+      "course_code": "26CSCI128",
+      "course_name": "Robotics",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR04",
+        "name": "Dr. BUE Staff 04"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 8,
+        "day": "Mon",
+        "period": 3,
+        "label": "Mon P3"
+      },
+      "room": {
+        "id": "LH4",
+        "name": "Bldg-A LH-4",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE078",
+      "course_code": "26CSCI128",
+      "course_name": "Robotics",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR03",
+        "name": "Dr. BUE Staff 03"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Sun",
+        "period": 3,
+        "label": "Sun P3"
+      },
+      "room": {
+        "id": "TR3",
+        "name": "Bldg-B Tut-3",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE079",
+      "course_code": "26CSCI129",
+      "course_name": "Ethics in Computing",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR09",
+        "name": "Dr. BUE Staff 09"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 4,
+        "day": "Sun",
+        "period": 5,
+        "label": "Sun P5"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE080",
+      "course_code": "26CSCI129",
+      "course_name": "Ethics in Computing",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR13",
+        "name": "Dr. BUE Staff 13"
+      },
+      "group": {
+        "id": "L4B",
+        "name": "Level 4 Sec B"
+      },
+      "timeslot": {
+        "id": 12,
+        "day": "Tue",
+        "period": 1,
+        "label": "Tue P1"
+      },
+      "room": {
+        "id": "TR4",
+        "name": "Bldg-B Tut-4",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE081",
+      "course_code": "26CSCI130",
+      "course_name": "Big Data Analytics",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR07",
+        "name": "Dr. BUE Staff 07"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 27,
+        "day": "Thu",
+        "period": 4,
+        "label": "Thu P4"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE082",
+      "course_code": "26CSCI130",
+      "course_name": "Big Data Analytics",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR11",
+        "name": "Dr. BUE Staff 11"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 3,
+        "day": "Sun",
+        "period": 4,
+        "label": "Sun P4"
+      },
+      "room": {
+        "id": "TR4",
+        "name": "Bldg-B Tut-4",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE083",
+      "course_code": "26CSCI131",
+      "course_name": "IoT Systems",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR09",
+        "name": "Dr. BUE Staff 09"
+      },
+      "group": {
+        "id": "L4B",
+        "name": "Level 4 Sec B"
+      },
+      "timeslot": {
+        "id": 3,
+        "day": "Sun",
+        "period": 4,
+        "label": "Sun P4"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE084",
+      "course_code": "26CSCI131",
+      "course_name": "IoT Systems",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR19",
+        "name": "Dr. BUE Staff 19"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 4,
+        "label": "Tue P4"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE085",
+      "course_code": "26CSCI132",
+      "course_name": "Software Testing",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR06",
+        "name": "Dr. BUE Staff 06"
+      },
+      "group": {
+        "id": "L3A",
+        "name": "Level 3 Sec A"
+      },
+      "timeslot": {
+        "id": 4,
+        "day": "Sun",
+        "period": 5,
+        "label": "Sun P5"
+      },
+      "room": {
+        "id": "LH5",
+        "name": "Bldg-A LH-5",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE086",
+      "course_code": "26CSCI132",
+      "course_name": "Software Testing",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR10",
+        "name": "Dr. BUE Staff 10"
+      },
+      "group": {
+        "id": "L3A",
+        "name": "Level 3 Sec A"
+      },
+      "timeslot": {
+        "id": 20,
+        "day": "Wed",
+        "period": 3,
+        "label": "Wed P3"
+      },
+      "room": {
+        "id": "TR3",
+        "name": "Bldg-B Tut-3",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE087",
+      "course_code": "26CSCI133",
+      "course_name": "Formal Methods",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR17",
+        "name": "Dr. BUE Staff 17"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 7,
+        "day": "Mon",
+        "period": 2,
+        "label": "Mon P2"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE088",
+      "course_code": "26CSCI133",
+      "course_name": "Formal Methods",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR06",
+        "name": "Dr. BUE Staff 06"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 27,
+        "day": "Thu",
+        "period": 4,
+        "label": "Thu P4"
+      },
+      "room": {
+        "id": "TR3",
+        "name": "Bldg-B Tut-3",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE089",
+      "course_code": "26CSCI134",
+      "course_name": "Game Programming",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR10",
+        "name": "Dr. BUE Staff 10"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 19,
+        "day": "Wed",
+        "period": 2,
+        "label": "Wed P2"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE090",
+      "course_code": "26CSCI134",
+      "course_name": "Game Programming",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR13",
+        "name": "Dr. BUE Staff 13"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 5,
+        "label": "Tue P5"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE091",
+      "course_code": "26CSCI135",
+      "course_name": "Bioinformatics",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR09",
+        "name": "Dr. BUE Staff 09"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 21,
+        "day": "Wed",
+        "period": 4,
+        "label": "Wed P4"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE092",
+      "course_code": "26CSCI135",
+      "course_name": "Bioinformatics",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR15",
+        "name": "Dr. BUE Staff 15"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 6,
+        "day": "Mon",
+        "period": 1,
+        "label": "Mon P1"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE093",
+      "course_code": "26CSCI136",
+      "course_name": "Quantum Computing Intro",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR19",
+        "name": "Dr. BUE Staff 19"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 21,
+        "day": "Wed",
+        "period": 4,
+        "label": "Wed P4"
+      },
+      "room": {
+        "id": "LH5",
+        "name": "Bldg-A LH-5",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE094",
+      "course_code": "26CSCI136",
+      "course_name": "Quantum Computing Intro",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR14",
+        "name": "Dr. BUE Staff 14"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 20,
+        "day": "Wed",
+        "period": 3,
+        "label": "Wed P3"
+      },
+      "room": {
+        "id": "TR4",
+        "name": "Bldg-B Tut-4",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE095",
+      "course_code": "26CSCI137",
+      "course_name": "Blockchain Fundamentals",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR10",
+        "name": "Dr. BUE Staff 10"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 22,
+        "day": "Wed",
+        "period": 5,
+        "label": "Wed P5"
+      },
+      "room": {
+        "id": "LH2",
+        "name": "Bldg-A LH-2",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE096",
+      "course_code": "26CSCI137",
+      "course_name": "Blockchain Fundamentals",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR15",
+        "name": "Dr. BUE Staff 15"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 4,
+        "label": "Tue P4"
+      },
+      "room": {
+        "id": "TR4",
+        "name": "Bldg-B Tut-4",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE097",
+      "course_code": "26CSCI138",
+      "course_name": "DevOps Engineering",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR20",
+        "name": "Dr. BUE Staff 20"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 17,
+        "day": "Tue",
+        "period": 6,
+        "label": "Tue P6"
+      },
+      "room": {
+        "id": "LH5",
+        "name": "Bldg-A LH-5",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE098",
+      "course_code": "26CSCI138",
+      "course_name": "DevOps Engineering",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR20",
+        "name": "Dr. BUE Staff 20"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 5,
+        "label": "Tue P5"
+      },
+      "room": {
+        "id": "TR3",
+        "name": "Bldg-B Tut-3",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE099",
+      "course_code": "26CSCI139",
+      "course_name": "Knowledge Representation",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR18",
+        "name": "Dr. BUE Staff 18"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 17,
+        "day": "Tue",
+        "period": 6,
+        "label": "Tue P6"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE100",
+      "course_code": "26CSCI139",
+      "course_name": "Knowledge Representation",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR10",
+        "name": "Dr. BUE Staff 10"
+      },
+      "group": {
+        "id": "L3A",
+        "name": "Level 3 Sec A"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 4,
+        "label": "Tue P4"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE101",
+      "course_code": "26CSCI140",
+      "course_name": "Pattern Recognition",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR01",
+        "name": "Dr. BUE Staff 01"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 29,
+        "day": "Thu",
+        "period": 6,
+        "label": "Thu P6"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE102",
+      "course_code": "26CSCI140",
+      "course_name": "Pattern Recognition",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR19",
+        "name": "Dr. BUE Staff 19"
+      },
+      "group": {
+        "id": "L3A",
+        "name": "Level 3 Sec A"
+      },
+      "timeslot": {
+        "id": 14,
+        "day": "Tue",
+        "period": 3,
+        "label": "Tue P3"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE103",
+      "course_code": "26CSCI141",
+      "course_name": "Deep Learning",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR18",
+        "name": "Dr. BUE Staff 18"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 15,
+        "day": "Tue",
+        "period": 4,
+        "label": "Tue P4"
+      },
+      "room": {
+        "id": "LH5",
+        "name": "Bldg-A LH-5",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE104",
+      "course_code": "26CSCI141",
+      "course_name": "Deep Learning",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR16",
+        "name": "Dr. BUE Staff 16"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 7,
+        "day": "Mon",
+        "period": 2,
+        "label": "Mon P2"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE105",
+      "course_code": "26CSCI142",
+      "course_name": "Wireless Networks",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR01",
+        "name": "Dr. BUE Staff 01"
+      },
+      "group": {
+        "id": "L3B",
+        "name": "Level 3 Sec B"
+      },
+      "timeslot": {
+        "id": 25,
+        "day": "Thu",
+        "period": 2,
+        "label": "Thu P2"
+      },
+      "room": {
+        "id": "LH1",
+        "name": "Bldg-A LH-1",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE106",
+      "course_code": "26CSCI142",
+      "course_name": "Wireless Networks",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR01",
+        "name": "Dr. BUE Staff 01"
+      },
+      "group": {
+        "id": "L2B",
+        "name": "Level 2 Sec B"
+      },
+      "timeslot": {
+        "id": 19,
+        "day": "Wed",
+        "period": 2,
+        "label": "Wed P2"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE107",
+      "course_code": "26CSCI143",
+      "course_name": "Cryptography",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR15",
+        "name": "Dr. BUE Staff 15"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 23,
+        "day": "Wed",
+        "period": 6,
+        "label": "Wed P6"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE108",
+      "course_code": "26CSCI143",
+      "course_name": "Cryptography",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR04",
+        "name": "Dr. BUE Staff 04"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 21,
+        "day": "Wed",
+        "period": 4,
+        "label": "Wed P4"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE109",
+      "course_code": "26CSCI144",
+      "course_name": "Multimedia Systems",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR12",
+        "name": "Dr. BUE Staff 12"
+      },
+      "group": {
+        "id": "L1B",
+        "name": "Level 1 Sec B"
+      },
+      "timeslot": {
+        "id": 13,
+        "day": "Tue",
+        "period": 2,
+        "label": "Tue P2"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE110",
+      "course_code": "26CSCI144",
+      "course_name": "Multimedia Systems",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR15",
+        "name": "Dr. BUE Staff 15"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 24,
+        "day": "Thu",
+        "period": 1,
+        "label": "Thu P1"
+      },
+      "room": {
+        "id": "TR4",
+        "name": "Bldg-B Tut-4",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE111",
+      "course_code": "26CSCI145",
+      "course_name": "Enterprise Architecture",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR13",
+        "name": "Dr. BUE Staff 13"
+      },
+      "group": {
+        "id": "L3A",
+        "name": "Level 3 Sec A"
+      },
+      "timeslot": {
+        "id": 23,
+        "day": "Wed",
+        "period": 6,
+        "label": "Wed P6"
+      },
+      "room": {
+        "id": "LH4",
+        "name": "Bldg-A LH-4",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE112",
+      "course_code": "26CSCI145",
+      "course_name": "Enterprise Architecture",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR14",
+        "name": "Dr. BUE Staff 14"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 27,
+        "day": "Thu",
+        "period": 4,
+        "label": "Thu P4"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE113",
+      "course_code": "26CSCI146",
+      "course_name": "IT Project Management",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR08",
+        "name": "Dr. BUE Staff 08"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 16,
+        "day": "Tue",
+        "period": 5,
+        "label": "Tue P5"
+      },
+      "room": {
+        "id": "LH3",
+        "name": "Bldg-A LH-3",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE114",
+      "course_code": "26CSCI146",
+      "course_name": "IT Project Management",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR06",
+        "name": "Dr. BUE Staff 06"
+      },
+      "group": {
+        "id": "L4A",
+        "name": "Level 4 Sec A"
+      },
+      "timeslot": {
+        "id": 6,
+        "day": "Mon",
+        "period": 1,
+        "label": "Mon P1"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE115",
+      "course_code": "26CSCI147",
+      "course_name": "Virtual Reality",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR06",
+        "name": "Dr. BUE Staff 06"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 2,
+        "day": "Sun",
+        "period": 3,
+        "label": "Sun P3"
+      },
+      "room": {
+        "id": "LH5",
+        "name": "Bldg-A LH-5",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE116",
+      "course_code": "26CSCI147",
+      "course_name": "Virtual Reality",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR10",
+        "name": "Dr. BUE Staff 10"
+      },
+      "group": {
+        "id": "L3A",
+        "name": "Level 3 Sec A"
+      },
+      "timeslot": {
+        "id": 21,
+        "day": "Wed",
+        "period": 4,
+        "label": "Wed P4"
+      },
+      "room": {
+        "id": "TR2",
+        "name": "Bldg-B Tut-2",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE117",
+      "course_code": "26CSCI148",
+      "course_name": "Graph Theory",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR12",
+        "name": "Dr. BUE Staff 12"
+      },
+      "group": {
+        "id": "L5A",
+        "name": "Level 5 Sec A"
+      },
+      "timeslot": {
+        "id": 28,
+        "day": "Thu",
+        "period": 5,
+        "label": "Thu P5"
+      },
+      "room": {
+        "id": "LH5",
+        "name": "Bldg-A LH-5",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE118",
+      "course_code": "26CSCI148",
+      "course_name": "Graph Theory",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR02",
+        "name": "Dr. BUE Staff 02"
+      },
+      "group": {
+        "id": "L2A",
+        "name": "Level 2 Sec A"
+      },
+      "timeslot": {
+        "id": 8,
+        "day": "Mon",
+        "period": 3,
+        "label": "Mon P3"
+      },
+      "room": {
+        "id": "TR5",
+        "name": "Bldg-B Tut-5",
+        "type": "Tutorial Room"
+      }
+    },
+    {
+      "session_id": "BUE119",
+      "course_code": "26CSCI149",
+      "course_name": "Optimization Techniques",
+      "session_type": "Lecture",
+      "instructor": {
+        "id": "DR04",
+        "name": "Dr. BUE Staff 04"
+      },
+      "group": {
+        "id": "L5B",
+        "name": "Level 5 Sec B"
+      },
+      "timeslot": {
+        "id": 26,
+        "day": "Thu",
+        "period": 3,
+        "label": "Thu P3"
+      },
+      "room": {
+        "id": "LH2",
+        "name": "Bldg-A LH-2",
+        "type": "Lecture Hall"
+      }
+    },
+    {
+      "session_id": "BUE120",
+      "course_code": "26CSCI149",
+      "course_name": "Optimization Techniques",
+      "session_type": "Tutorial",
+      "instructor": {
+        "id": "DR13",
+        "name": "Dr. BUE Staff 13"
+      },
+      "group": {
+        "id": "L1A",
+        "name": "Level 1 Sec A"
+      },
+      "timeslot": {
+        "id": 22,
+        "day": "Wed",
+        "period": 5,
+        "label": "Wed P5"
+      },
+      "room": {
+        "id": "TR1",
+        "name": "Bldg-B Tut-1",
+        "type": "Tutorial Room"
+      }
+    }
+  ]
+}

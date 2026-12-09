@@ -1,0 +1,6 @@
+# Core application (GUI, GA, MA, evaluator, SQLite persistence, datasets, exporters)
+# requires only the Python 3.10+ standard library (tkinter, sqlite3, json, csv,
+# tracemalloc, statistics, threading, unittest).
+#
+# Statistical significance pipeline (src/statistical_analysis.py) requires:
+scipy>=1.11.0

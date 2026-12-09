@@ -1,0 +1,2356 @@
+{
+  "name": "BUE_Faculty_120",
+  "days": [
+    "Sun",
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu"
+  ],
+  "periods_per_day": 6,
+  "timeslots": [
+    {
+      "id": 0,
+      "day": "Sun",
+      "period": 1,
+      "label": "Sun P1"
+    },
+    {
+      "id": 1,
+      "day": "Sun",
+      "period": 2,
+      "label": "Sun P2"
+    },
+    {
+      "id": 2,
+      "day": "Sun",
+      "period": 3,
+      "label": "Sun P3"
+    },
+    {
+      "id": 3,
+      "day": "Sun",
+      "period": 4,
+      "label": "Sun P4"
+    },
+    {
+      "id": 4,
+      "day": "Sun",
+      "period": 5,
+      "label": "Sun P5"
+    },
+    {
+      "id": 5,
+      "day": "Sun",
+      "period": 6,
+      "label": "Sun P6"
+    },
+    {
+      "id": 6,
+      "day": "Mon",
+      "period": 1,
+      "label": "Mon P1"
+    },
+    {
+      "id": 7,
+      "day": "Mon",
+      "period": 2,
+      "label": "Mon P2"
+    },
+    {
+      "id": 8,
+      "day": "Mon",
+      "period": 3,
+      "label": "Mon P3"
+    },
+    {
+      "id": 9,
+      "day": "Mon",
+      "period": 4,
+      "label": "Mon P4"
+    },
+    {
+      "id": 10,
+      "day": "Mon",
+      "period": 5,
+      "label": "Mon P5"
+    },
+    {
+      "id": 11,
+      "day": "Mon",
+      "period": 6,
+      "label": "Mon P6"
+    },
+    {
+      "id": 12,
+      "day": "Tue",
+      "period": 1,
+      "label": "Tue P1"
+    },
+    {
+      "id": 13,
+      "day": "Tue",
+      "period": 2,
+      "label": "Tue P2"
+    },
+    {
+      "id": 14,
+      "day": "Tue",
+      "period": 3,
+      "label": "Tue P3"
+    },
+    {
+      "id": 15,
+      "day": "Tue",
+      "period": 4,
+      "label": "Tue P4"
+    },
+    {
+      "id": 16,
+      "day": "Tue",
+      "period": 5,
+      "label": "Tue P5"
+    },
+    {
+      "id": 17,
+      "day": "Tue",
+      "period": 6,
+      "label": "Tue P6"
+    },
+    {
+      "id": 18,
+      "day": "Wed",
+      "period": 1,
+      "label": "Wed P1"
+    },
+    {
+      "id": 19,
+      "day": "Wed",
+      "period": 2,
+      "label": "Wed P2"
+    },
+    {
+      "id": 20,
+      "day": "Wed",
+      "period": 3,
+      "label": "Wed P3"
+    },
+    {
+      "id": 21,
+      "day": "Wed",
+      "period": 4,
+      "label": "Wed P4"
+    },
+    {
+      "id": 22,
+      "day": "Wed",
+      "period": 5,
+      "label": "Wed P5"
+    },
+    {
+      "id": 23,
+      "day": "Wed",
+      "period": 6,
+      "label": "Wed P6"
+    },
+    {
+      "id": 24,
+      "day": "Thu",
+      "period": 1,
+      "label": "Thu P1"
+    },
+    {
+      "id": 25,
+      "day": "Thu",
+      "period": 2,
+      "label": "Thu P2"
+    },
+    {
+      "id": 26,
+      "day": "Thu",
+      "period": 3,
+      "label": "Thu P3"
+    },
+    {
+      "id": 27,
+      "day": "Thu",
+      "period": 4,
+      "label": "Thu P4"
+    },
+    {
+      "id": 28,
+      "day": "Thu",
+      "period": 5,
+      "label": "Thu P5"
+    },
+    {
+      "id": 29,
+      "day": "Thu",
+      "period": 6,
+      "label": "Thu P6"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "LH1",
+      "name": "Bldg-A LH-1",
+      "capacity": 60,
+      "room_type": "Lecture Hall",
+      "equipment": [
+        "Projector",
+        "AudioSystem",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "LH2",
+      "name": "Bldg-A LH-2",
+      "capacity": 60,
+      "room_type": "Lecture Hall",
+      "equipment": [
+        "Projector",
+        "AudioSystem",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "LH3",
+      "name": "Bldg-A LH-3",
+      "capacity": 60,
+      "room_type": "Lecture Hall",
+      "equipment": [
+        "Projector",
+        "AudioSystem",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "LH4",
+      "name": "Bldg-A LH-4",
+      "capacity": 45,
+      "room_type": "Lecture Hall",
+      "equipment": [
+        "Projector",
+        "AudioSystem",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "LH5",
+      "name": "Bldg-A LH-5",
+      "capacity": 45,
+      "room_type": "Lecture Hall",
+      "equipment": [
+        "Projector",
+        "AudioSystem",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "TR1",
+      "name": "Bldg-B Tut-1",
+      "capacity": 40,
+      "room_type": "Tutorial Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "TR2",
+      "name": "Bldg-B Tut-2",
+      "capacity": 40,
+      "room_type": "Tutorial Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "TR3",
+      "name": "Bldg-B Tut-3",
+      "capacity": 40,
+      "room_type": "Tutorial Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "TR4",
+      "name": "Bldg-B Tut-4",
+      "capacity": 40,
+      "room_type": "Tutorial Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "TR5",
+      "name": "Bldg-B Tut-5",
+      "capacity": 40,
+      "room_type": "Tutorial Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "LAB1",
+      "name": "ICS Lab-1",
+      "capacity": 38,
+      "room_type": "Computer Lab",
+      "equipment": [
+        "Projector",
+        "LabPCs",
+        "LinuxWorkstations",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "LAB2",
+      "name": "ICS Lab-2",
+      "capacity": 38,
+      "room_type": "Computer Lab",
+      "equipment": [
+        "Projector",
+        "LabPCs",
+        "LinuxWorkstations",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "LAB3",
+      "name": "ICS Lab-3",
+      "capacity": 38,
+      "room_type": "Computer Lab",
+      "equipment": [
+        "Projector",
+        "LabPCs",
+        "LinuxWorkstations",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "LAB4",
+      "name": "ICS Lab-4",
+      "capacity": 38,
+      "room_type": "Computer Lab",
+      "equipment": [
+        "Projector",
+        "LabPCs",
+        "LinuxWorkstations",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "LAB5",
+      "name": "ICS Lab-5",
+      "capacity": 38,
+      "room_type": "Computer Lab",
+      "equipment": [
+        "Projector",
+        "LabPCs",
+        "LinuxWorkstations",
+        "Whiteboard"
+      ]
+    }
+  ],
+  "instructors": [
+    {
+      "id": "DR01",
+      "name": "Dr. BUE Staff 01",
+      "unavailable_slots": [
+        12,
+        15,
+        20,
+        24
+      ],
+      "preferred_slots": [
+        1,
+        3,
+        6,
+        10,
+        13,
+        14,
+        16,
+        21,
+        23,
+        25,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "DR02",
+      "name": "Dr. BUE Staff 02",
+      "unavailable_slots": [
+        7,
+        15,
+        19,
+        20
+      ],
+      "preferred_slots": [
+        1,
+        4,
+        6,
+        9,
+        11,
+        13,
+        14,
+        16,
+        17,
+        18,
+        24,
+        28
+      ]
+    },
+    {
+      "id": "DR03",
+      "name": "Dr. BUE Staff 03",
+      "unavailable_slots": [
+        7,
+        8,
+        14,
+        24
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        10,
+        15,
+        18,
+        23,
+        26,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "DR04",
+      "name": "Dr. BUE Staff 04",
+      "unavailable_slots": [
+        3,
+        6,
+        11,
+        29
+      ],
+      "preferred_slots": [
+        5,
+        8,
+        9,
+        12,
+        14,
+        16,
+        21,
+        23,
+        24,
+        25,
+        27,
+        28
+      ]
+    },
+    {
+      "id": "DR05",
+      "name": "Dr. BUE Staff 05",
+      "unavailable_slots": [
+        10,
+        14,
+        24,
+        27
+      ],
+      "preferred_slots": [
+        1,
+        2,
+        6,
+        7,
+        12,
+        13,
+        15,
+        18,
+        19,
+        21,
+        22,
+        28
+      ]
+    },
+    {
+      "id": "DR06",
+      "name": "Dr. BUE Staff 06",
+      "unavailable_slots": [
+        7,
+        11,
+        17,
+        28
+      ],
+      "preferred_slots": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        12,
+        13,
+        14,
+        19,
+        21,
+        24,
+        27
+      ]
+    },
+    {
+      "id": "DR07",
+      "name": "Dr. BUE Staff 07",
+      "unavailable_slots": [
+        5,
+        8,
+        23,
+        29
+      ],
+      "preferred_slots": [
+        4,
+        6,
+        9,
+        11,
+        16,
+        17,
+        19,
+        21,
+        22,
+        24,
+        25,
+        28
+      ]
+    },
+    {
+      "id": "DR08",
+      "name": "Dr. BUE Staff 08",
+      "unavailable_slots": [
+        0,
+        1,
+        5,
+        28
+      ],
+      "preferred_slots": [
+        2,
+        6,
+        7,
+        9,
+        12,
+        14,
+        17,
+        18,
+        22,
+        23,
+        25,
+        26
+      ]
+    },
+    {
+      "id": "DR09",
+      "name": "Dr. BUE Staff 09",
+      "unavailable_slots": [
+        0,
+        5,
+        20,
+        25
+      ],
+      "preferred_slots": [
+        1,
+        2,
+        3,
+        8,
+        13,
+        14,
+        17,
+        18,
+        21,
+        23,
+        26,
+        27
+      ]
+    },
+    {
+      "id": "DR10",
+      "name": "Dr. BUE Staff 10",
+      "unavailable_slots": [
+        1,
+        14,
+        17,
+        29
+      ],
+      "preferred_slots": [
+        3,
+        6,
+        8,
+        9,
+        15,
+        18,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27
+      ]
+    },
+    {
+      "id": "DR11",
+      "name": "Dr. BUE Staff 11",
+      "unavailable_slots": [
+        7,
+        15,
+        19,
+        25
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        2,
+        6,
+        11,
+        13,
+        14,
+        16,
+        18,
+        20,
+        24,
+        28
+      ]
+    },
+    {
+      "id": "DR12",
+      "name": "Dr. BUE Staff 12",
+      "unavailable_slots": [
+        12,
+        15,
+        18,
+        27
+      ],
+      "preferred_slots": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        11,
+        16,
+        17,
+        20,
+        21,
+        22,
+        24
+      ]
+    },
+    {
+      "id": "DR13",
+      "name": "Dr. BUE Staff 13",
+      "unavailable_slots": [
+        3,
+        8,
+        17,
+        26
+      ],
+      "preferred_slots": [
+        4,
+        9,
+        10,
+        11,
+        13,
+        15,
+        18,
+        20,
+        23,
+        24,
+        27,
+        29
+      ]
+    },
+    {
+      "id": "DR14",
+      "name": "Dr. BUE Staff 14",
+      "unavailable_slots": [
+        1,
+        4,
+        14,
+        18
+      ],
+      "preferred_slots": [
+        3,
+        8,
+        9,
+        12,
+        17,
+        19,
+        21,
+        22,
+        23,
+        25,
+        27,
+        28
+      ]
+    },
+    {
+      "id": "DR15",
+      "name": "Dr. BUE Staff 15",
+      "unavailable_slots": [
+        8,
+        11,
+        20,
+        21
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        10,
+        12,
+        16,
+        19,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "id": "DR16",
+      "name": "Dr. BUE Staff 16",
+      "unavailable_slots": [
+        4,
+        23,
+        27,
+        29
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        11,
+        13,
+        20,
+        21,
+        24,
+        26,
+        28
+      ]
+    },
+    {
+      "id": "DR17",
+      "name": "Dr. BUE Staff 17",
+      "unavailable_slots": [
+        11,
+        14,
+        18,
+        21
+      ],
+      "preferred_slots": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        15,
+        20,
+        22,
+        24,
+        25,
+        27
+      ]
+    },
+    {
+      "id": "DR18",
+      "name": "Dr. BUE Staff 18",
+      "unavailable_slots": [
+        11,
+        14,
+        22,
+        27
+      ],
+      "preferred_slots": [
+        0,
+        5,
+        6,
+        7,
+        9,
+        16,
+        18,
+        19,
+        23,
+        24,
+        26,
+        29
+      ]
+    },
+    {
+      "id": "DR19",
+      "name": "Dr. BUE Staff 19",
+      "unavailable_slots": [
+        6,
+        10,
+        23,
+        29
+      ],
+      "preferred_slots": [
+        2,
+        7,
+        8,
+        11,
+        12,
+        13,
+        18,
+        20,
+        21,
+        24,
+        25,
+        28
+      ]
+    },
+    {
+      "id": "DR20",
+      "name": "Dr. BUE Staff 20",
+      "unavailable_slots": [
+        14,
+        18,
+        24,
+        25
+      ],
+      "preferred_slots": [
+        2,
+        6,
+        8,
+        11,
+        12,
+        13,
+        19,
+        20,
+        22,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "L1A",
+      "name": "Level 1 Sec A",
+      "size": 35,
+      "level": 1
+    },
+    {
+      "id": "L1B",
+      "name": "Level 1 Sec B",
+      "size": 35,
+      "level": 1
+    },
+    {
+      "id": "L2A",
+      "name": "Level 2 Sec A",
+      "size": 35,
+      "level": 2
+    },
+    {
+      "id": "L2B",
+      "name": "Level 2 Sec B",
+      "size": 35,
+      "level": 2
+    },
+    {
+      "id": "L3A",
+      "name": "Level 3 Sec A",
+      "size": 28,
+      "level": 3
+    },
+    {
+      "id": "L3B",
+      "name": "Level 3 Sec B",
+      "size": 28,
+      "level": 3
+    },
+    {
+      "id": "L4A",
+      "name": "Level 4 Sec A",
+      "size": 28,
+      "level": 4
+    },
+    {
+      "id": "L4B",
+      "name": "Level 4 Sec B",
+      "size": 28,
+      "level": 4
+    },
+    {
+      "id": "L5A",
+      "name": "Level 5 Sec A",
+      "size": 28,
+      "level": 5
+    },
+    {
+      "id": "L5B",
+      "name": "Level 5 Sec B",
+      "size": 28,
+      "level": 5
+    }
+  ],
+  "sessions": [
+    {
+      "id": "BUE001",
+      "course_code": "26CSCI100",
+      "course_name": "Logic & AI",
+      "session_type": "Lecture",
+      "instructor_id": "DR09",
+      "group_id": "L5A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE002",
+      "course_code": "26CSCI100",
+      "course_name": "Logic & AI",
+      "session_type": "Tutorial",
+      "instructor_id": "DR16",
+      "group_id": "L1B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE003",
+      "course_code": "26CSCI100",
+      "course_name": "Logic & AI",
+      "session_type": "Lab",
+      "instructor_id": "DR07",
+      "group_id": "L4B",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE004",
+      "course_code": "26CSCI101",
+      "course_name": "Data Structures",
+      "session_type": "Lecture",
+      "instructor_id": "DR05",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE005",
+      "course_code": "26CSCI101",
+      "course_name": "Data Structures",
+      "session_type": "Tutorial",
+      "instructor_id": "DR01",
+      "group_id": "L5A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE006",
+      "course_code": "26CSCI101",
+      "course_name": "Data Structures",
+      "session_type": "Lab",
+      "instructor_id": "DR18",
+      "group_id": "L3A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE007",
+      "course_code": "26CSCI102",
+      "course_name": "Algorithms",
+      "session_type": "Lecture",
+      "instructor_id": "DR06",
+      "group_id": "L4A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE008",
+      "course_code": "26CSCI102",
+      "course_name": "Algorithms",
+      "session_type": "Tutorial",
+      "instructor_id": "DR03",
+      "group_id": "L4A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE009",
+      "course_code": "26CSCI102",
+      "course_name": "Algorithms",
+      "session_type": "Lab",
+      "instructor_id": "DR02",
+      "group_id": "L5B",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE010",
+      "course_code": "26CSCI103",
+      "course_name": "Operating Systems",
+      "session_type": "Lecture",
+      "instructor_id": "DR10",
+      "group_id": "L2B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE011",
+      "course_code": "26CSCI103",
+      "course_name": "Operating Systems",
+      "session_type": "Tutorial",
+      "instructor_id": "DR05",
+      "group_id": "L4A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE012",
+      "course_code": "26CSCI103",
+      "course_name": "Operating Systems",
+      "session_type": "Lab",
+      "instructor_id": "DR05",
+      "group_id": "L3B",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE013",
+      "course_code": "26CSCI104",
+      "course_name": "Database Systems",
+      "session_type": "Lecture",
+      "instructor_id": "DR07",
+      "group_id": "L4B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE014",
+      "course_code": "26CSCI104",
+      "course_name": "Database Systems",
+      "session_type": "Tutorial",
+      "instructor_id": "DR19",
+      "group_id": "L3B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE015",
+      "course_code": "26CSCI104",
+      "course_name": "Database Systems",
+      "session_type": "Lab",
+      "instructor_id": "DR12",
+      "group_id": "L3A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE016",
+      "course_code": "26CSCI105",
+      "course_name": "Computer Networks",
+      "session_type": "Lecture",
+      "instructor_id": "DR11",
+      "group_id": "L1B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE017",
+      "course_code": "26CSCI105",
+      "course_name": "Computer Networks",
+      "session_type": "Tutorial",
+      "instructor_id": "DR18",
+      "group_id": "L2B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE018",
+      "course_code": "26CSCI105",
+      "course_name": "Computer Networks",
+      "session_type": "Lab",
+      "instructor_id": "DR18",
+      "group_id": "L4A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE019",
+      "course_code": "26CSCI106",
+      "course_name": "Software Engineering",
+      "session_type": "Lecture",
+      "instructor_id": "DR05",
+      "group_id": "L3B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE020",
+      "course_code": "26CSCI106",
+      "course_name": "Software Engineering",
+      "session_type": "Tutorial",
+      "instructor_id": "DR06",
+      "group_id": "L2A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE021",
+      "course_code": "26CSCI106",
+      "course_name": "Software Engineering",
+      "session_type": "Lab",
+      "instructor_id": "DR10",
+      "group_id": "L4A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE022",
+      "course_code": "26CSCI107",
+      "course_name": "Compiler Design",
+      "session_type": "Lecture",
+      "instructor_id": "DR13",
+      "group_id": "L1B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE023",
+      "course_code": "26CSCI107",
+      "course_name": "Compiler Design",
+      "session_type": "Tutorial",
+      "instructor_id": "DR17",
+      "group_id": "L1B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE024",
+      "course_code": "26CSCI107",
+      "course_name": "Compiler Design",
+      "session_type": "Lab",
+      "instructor_id": "DR12",
+      "group_id": "L2A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE025",
+      "course_code": "26CSCI108",
+      "course_name": "Discrete Math",
+      "session_type": "Lecture",
+      "instructor_id": "DR05",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE026",
+      "course_code": "26CSCI108",
+      "course_name": "Discrete Math",
+      "session_type": "Tutorial",
+      "instructor_id": "DR19",
+      "group_id": "L2A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE027",
+      "course_code": "26CSCI108",
+      "course_name": "Discrete Math",
+      "session_type": "Lab",
+      "instructor_id": "DR11",
+      "group_id": "L4A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE028",
+      "course_code": "26CSCI109",
+      "course_name": "Linear Algebra",
+      "session_type": "Lecture",
+      "instructor_id": "DR04",
+      "group_id": "L5B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE029",
+      "course_code": "26CSCI109",
+      "course_name": "Linear Algebra",
+      "session_type": "Tutorial",
+      "instructor_id": "DR17",
+      "group_id": "L4B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE030",
+      "course_code": "26CSCI109",
+      "course_name": "Linear Algebra",
+      "session_type": "Lab",
+      "instructor_id": "DR01",
+      "group_id": "L1B",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE031",
+      "course_code": "26CSCI110",
+      "course_name": "Machine Learning",
+      "session_type": "Lecture",
+      "instructor_id": "DR17",
+      "group_id": "L2A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE032",
+      "course_code": "26CSCI110",
+      "course_name": "Machine Learning",
+      "session_type": "Tutorial",
+      "instructor_id": "DR12",
+      "group_id": "L2B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE033",
+      "course_code": "26CSCI110",
+      "course_name": "Machine Learning",
+      "session_type": "Lab",
+      "instructor_id": "DR06",
+      "group_id": "L2A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE034",
+      "course_code": "26CSCI111",
+      "course_name": "Computer Vision",
+      "session_type": "Lecture",
+      "instructor_id": "DR13",
+      "group_id": "L5B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE035",
+      "course_code": "26CSCI111",
+      "course_name": "Computer Vision",
+      "session_type": "Tutorial",
+      "instructor_id": "DR07",
+      "group_id": "L5A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE036",
+      "course_code": "26CSCI111",
+      "course_name": "Computer Vision",
+      "session_type": "Lab",
+      "instructor_id": "DR18",
+      "group_id": "L1B",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE037",
+      "course_code": "26CSCI112",
+      "course_name": "Cyber Security",
+      "session_type": "Lecture",
+      "instructor_id": "DR06",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE038",
+      "course_code": "26CSCI112",
+      "course_name": "Cyber Security",
+      "session_type": "Tutorial",
+      "instructor_id": "DR20",
+      "group_id": "L3A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE039",
+      "course_code": "26CSCI112",
+      "course_name": "Cyber Security",
+      "session_type": "Lab",
+      "instructor_id": "DR04",
+      "group_id": "L2A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE040",
+      "course_code": "26CSCI113",
+      "course_name": "Web Development",
+      "session_type": "Lecture",
+      "instructor_id": "DR15",
+      "group_id": "L1B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE041",
+      "course_code": "26CSCI113",
+      "course_name": "Web Development",
+      "session_type": "Tutorial",
+      "instructor_id": "DR14",
+      "group_id": "L5B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE042",
+      "course_code": "26CSCI113",
+      "course_name": "Web Development",
+      "session_type": "Lab",
+      "instructor_id": "DR05",
+      "group_id": "L2B",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE043",
+      "course_code": "26CSCI114",
+      "course_name": "Cloud Computing",
+      "session_type": "Lecture",
+      "instructor_id": "DR09",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE044",
+      "course_code": "26CSCI114",
+      "course_name": "Cloud Computing",
+      "session_type": "Tutorial",
+      "instructor_id": "DR07",
+      "group_id": "L3B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE045",
+      "course_code": "26CSCI114",
+      "course_name": "Cloud Computing",
+      "session_type": "Lab",
+      "instructor_id": "DR14",
+      "group_id": "L1B",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE046",
+      "course_code": "26CSCI115",
+      "course_name": "Distributed Systems",
+      "session_type": "Lecture",
+      "instructor_id": "DR16",
+      "group_id": "L1B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE047",
+      "course_code": "26CSCI115",
+      "course_name": "Distributed Systems",
+      "session_type": "Tutorial",
+      "instructor_id": "DR20",
+      "group_id": "L5B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE048",
+      "course_code": "26CSCI115",
+      "course_name": "Distributed Systems",
+      "session_type": "Lab",
+      "instructor_id": "DR11",
+      "group_id": "L5A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE049",
+      "course_code": "26CSCI116",
+      "course_name": "Human-Computer Interaction",
+      "session_type": "Lecture",
+      "instructor_id": "DR02",
+      "group_id": "L5B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE050",
+      "course_code": "26CSCI116",
+      "course_name": "Human-Computer Interaction",
+      "session_type": "Tutorial",
+      "instructor_id": "DR02",
+      "group_id": "L2A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE051",
+      "course_code": "26CSCI116",
+      "course_name": "Human-Computer Interaction",
+      "session_type": "Lab",
+      "instructor_id": "DR20",
+      "group_id": "L1A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE052",
+      "course_code": "26CSCI117",
+      "course_name": "Numerical Methods",
+      "session_type": "Lecture",
+      "instructor_id": "DR13",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE053",
+      "course_code": "26CSCI117",
+      "course_name": "Numerical Methods",
+      "session_type": "Tutorial",
+      "instructor_id": "DR14",
+      "group_id": "L5A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE054",
+      "course_code": "26CSCI117",
+      "course_name": "Numerical Methods",
+      "session_type": "Lab",
+      "instructor_id": "DR14",
+      "group_id": "L4A",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE055",
+      "course_code": "26CSCI118",
+      "course_name": "Theory of Computation",
+      "session_type": "Lecture",
+      "instructor_id": "DR17",
+      "group_id": "L4B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE056",
+      "course_code": "26CSCI118",
+      "course_name": "Theory of Computation",
+      "session_type": "Tutorial",
+      "instructor_id": "DR19",
+      "group_id": "L1A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE057",
+      "course_code": "26CSCI118",
+      "course_name": "Theory of Computation",
+      "session_type": "Lab",
+      "instructor_id": "DR08",
+      "group_id": "L2B",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE058",
+      "course_code": "26CSCI119",
+      "course_name": "Embedded Systems",
+      "session_type": "Lecture",
+      "instructor_id": "DR12",
+      "group_id": "L4B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE059",
+      "course_code": "26CSCI119",
+      "course_name": "Embedded Systems",
+      "session_type": "Tutorial",
+      "instructor_id": "DR05",
+      "group_id": "L2A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE060",
+      "course_code": "26CSCI119",
+      "course_name": "Embedded Systems",
+      "session_type": "Lab",
+      "instructor_id": "DR18",
+      "group_id": "L5B",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "BUE061",
+      "course_code": "26CSCI120",
+      "course_name": "Mobile Apps",
+      "session_type": "Lecture",
+      "instructor_id": "DR01",
+      "group_id": "L4B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE062",
+      "course_code": "26CSCI120",
+      "course_name": "Mobile Apps",
+      "session_type": "Tutorial",
+      "instructor_id": "DR19",
+      "group_id": "L2A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE063",
+      "course_code": "26CSCI121",
+      "course_name": "Data Mining",
+      "session_type": "Lecture",
+      "instructor_id": "DR03",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE064",
+      "course_code": "26CSCI121",
+      "course_name": "Data Mining",
+      "session_type": "Tutorial",
+      "instructor_id": "DR16",
+      "group_id": "L5A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE065",
+      "course_code": "26CSCI122",
+      "course_name": "Natural Language Processing",
+      "session_type": "Lecture",
+      "instructor_id": "DR15",
+      "group_id": "L2B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE066",
+      "course_code": "26CSCI122",
+      "course_name": "Natural Language Processing",
+      "session_type": "Tutorial",
+      "instructor_id": "DR12",
+      "group_id": "L4A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE067",
+      "course_code": "26CSCI123",
+      "course_name": "Parallel Computing",
+      "session_type": "Lecture",
+      "instructor_id": "DR03",
+      "group_id": "L5B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE068",
+      "course_code": "26CSCI123",
+      "course_name": "Parallel Computing",
+      "session_type": "Tutorial",
+      "instructor_id": "DR11",
+      "group_id": "L4A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE069",
+      "course_code": "26CSCI124",
+      "course_name": "Computer Architecture",
+      "session_type": "Lecture",
+      "instructor_id": "DR02",
+      "group_id": "L4A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE070",
+      "course_code": "26CSCI124",
+      "course_name": "Computer Architecture",
+      "session_type": "Tutorial",
+      "instructor_id": "DR14",
+      "group_id": "L3B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE071",
+      "course_code": "26CSCI125",
+      "course_name": "Digital Logic",
+      "session_type": "Lecture",
+      "instructor_id": "DR04",
+      "group_id": "L2B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE072",
+      "course_code": "26CSCI125",
+      "course_name": "Digital Logic",
+      "session_type": "Tutorial",
+      "instructor_id": "DR15",
+      "group_id": "L5A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE073",
+      "course_code": "26CSCI126",
+      "course_name": "Probability & Stats",
+      "session_type": "Lecture",
+      "instructor_id": "DR11",
+      "group_id": "L5A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE074",
+      "course_code": "26CSCI126",
+      "course_name": "Probability & Stats",
+      "session_type": "Tutorial",
+      "instructor_id": "DR19",
+      "group_id": "L4B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE075",
+      "course_code": "26CSCI127",
+      "course_name": "Information Retrieval",
+      "session_type": "Lecture",
+      "instructor_id": "DR19",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE076",
+      "course_code": "26CSCI127",
+      "course_name": "Information Retrieval",
+      "session_type": "Tutorial",
+      "instructor_id": "DR11",
+      "group_id": "L5A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE077",
+      "course_code": "26CSCI128",
+      "course_name": "Robotics",
+      "session_type": "Lecture",
+      "instructor_id": "DR04",
+      "group_id": "L3B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE078",
+      "course_code": "26CSCI128",
+      "course_name": "Robotics",
+      "session_type": "Tutorial",
+      "instructor_id": "DR03",
+      "group_id": "L5B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE079",
+      "course_code": "26CSCI129",
+      "course_name": "Ethics in Computing",
+      "session_type": "Lecture",
+      "instructor_id": "DR09",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE080",
+      "course_code": "26CSCI129",
+      "course_name": "Ethics in Computing",
+      "session_type": "Tutorial",
+      "instructor_id": "DR13",
+      "group_id": "L4B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE081",
+      "course_code": "26CSCI130",
+      "course_name": "Big Data Analytics",
+      "session_type": "Lecture",
+      "instructor_id": "DR07",
+      "group_id": "L2A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE082",
+      "course_code": "26CSCI130",
+      "course_name": "Big Data Analytics",
+      "session_type": "Tutorial",
+      "instructor_id": "DR11",
+      "group_id": "L5B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE083",
+      "course_code": "26CSCI131",
+      "course_name": "IoT Systems",
+      "session_type": "Lecture",
+      "instructor_id": "DR09",
+      "group_id": "L4B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE084",
+      "course_code": "26CSCI131",
+      "course_name": "IoT Systems",
+      "session_type": "Tutorial",
+      "instructor_id": "DR19",
+      "group_id": "L5A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE085",
+      "course_code": "26CSCI132",
+      "course_name": "Software Testing",
+      "session_type": "Lecture",
+      "instructor_id": "DR06",
+      "group_id": "L3A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE086",
+      "course_code": "26CSCI132",
+      "course_name": "Software Testing",
+      "session_type": "Tutorial",
+      "instructor_id": "DR10",
+      "group_id": "L3A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE087",
+      "course_code": "26CSCI133",
+      "course_name": "Formal Methods",
+      "session_type": "Lecture",
+      "instructor_id": "DR17",
+      "group_id": "L2A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE088",
+      "course_code": "26CSCI133",
+      "course_name": "Formal Methods",
+      "session_type": "Tutorial",
+      "instructor_id": "DR06",
+      "group_id": "L5B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE089",
+      "course_code": "26CSCI134",
+      "course_name": "Game Programming",
+      "session_type": "Lecture",
+      "instructor_id": "DR10",
+      "group_id": "L2A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE090",
+      "course_code": "26CSCI134",
+      "course_name": "Game Programming",
+      "session_type": "Tutorial",
+      "instructor_id": "DR13",
+      "group_id": "L2B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE091",
+      "course_code": "26CSCI135",
+      "course_name": "Bioinformatics",
+      "session_type": "Lecture",
+      "instructor_id": "DR09",
+      "group_id": "L5B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE092",
+      "course_code": "26CSCI135",
+      "course_name": "Bioinformatics",
+      "session_type": "Tutorial",
+      "instructor_id": "DR15",
+      "group_id": "L5A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE093",
+      "course_code": "26CSCI136",
+      "course_name": "Quantum Computing Intro",
+      "session_type": "Lecture",
+      "instructor_id": "DR19",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE094",
+      "course_code": "26CSCI136",
+      "course_name": "Quantum Computing Intro",
+      "session_type": "Tutorial",
+      "instructor_id": "DR14",
+      "group_id": "L1B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE095",
+      "course_code": "26CSCI137",
+      "course_name": "Blockchain Fundamentals",
+      "session_type": "Lecture",
+      "instructor_id": "DR10",
+      "group_id": "L3B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE096",
+      "course_code": "26CSCI137",
+      "course_name": "Blockchain Fundamentals",
+      "session_type": "Tutorial",
+      "instructor_id": "DR15",
+      "group_id": "L3B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE097",
+      "course_code": "26CSCI138",
+      "course_name": "DevOps Engineering",
+      "session_type": "Lecture",
+      "instructor_id": "DR20",
+      "group_id": "L4A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE098",
+      "course_code": "26CSCI138",
+      "course_name": "DevOps Engineering",
+      "session_type": "Tutorial",
+      "instructor_id": "DR20",
+      "group_id": "L2A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE099",
+      "course_code": "26CSCI139",
+      "course_name": "Knowledge Representation",
+      "session_type": "Lecture",
+      "instructor_id": "DR18",
+      "group_id": "L1B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE100",
+      "course_code": "26CSCI139",
+      "course_name": "Knowledge Representation",
+      "session_type": "Tutorial",
+      "instructor_id": "DR10",
+      "group_id": "L3A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE101",
+      "course_code": "26CSCI140",
+      "course_name": "Pattern Recognition",
+      "session_type": "Lecture",
+      "instructor_id": "DR01",
+      "group_id": "L3B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE102",
+      "course_code": "26CSCI140",
+      "course_name": "Pattern Recognition",
+      "session_type": "Tutorial",
+      "instructor_id": "DR19",
+      "group_id": "L3A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE103",
+      "course_code": "26CSCI141",
+      "course_name": "Deep Learning",
+      "session_type": "Lecture",
+      "instructor_id": "DR18",
+      "group_id": "L4A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE104",
+      "course_code": "26CSCI141",
+      "course_name": "Deep Learning",
+      "session_type": "Tutorial",
+      "instructor_id": "DR16",
+      "group_id": "L2B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE105",
+      "course_code": "26CSCI142",
+      "course_name": "Wireless Networks",
+      "session_type": "Lecture",
+      "instructor_id": "DR01",
+      "group_id": "L3B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE106",
+      "course_code": "26CSCI142",
+      "course_name": "Wireless Networks",
+      "session_type": "Tutorial",
+      "instructor_id": "DR01",
+      "group_id": "L2B",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE107",
+      "course_code": "26CSCI143",
+      "course_name": "Cryptography",
+      "session_type": "Lecture",
+      "instructor_id": "DR15",
+      "group_id": "L1B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE108",
+      "course_code": "26CSCI143",
+      "course_name": "Cryptography",
+      "session_type": "Tutorial",
+      "instructor_id": "DR04",
+      "group_id": "L4A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE109",
+      "course_code": "26CSCI144",
+      "course_name": "Multimedia Systems",
+      "session_type": "Lecture",
+      "instructor_id": "DR12",
+      "group_id": "L1B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE110",
+      "course_code": "26CSCI144",
+      "course_name": "Multimedia Systems",
+      "session_type": "Tutorial",
+      "instructor_id": "DR15",
+      "group_id": "L1A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE111",
+      "course_code": "26CSCI145",
+      "course_name": "Enterprise Architecture",
+      "session_type": "Lecture",
+      "instructor_id": "DR13",
+      "group_id": "L3A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE112",
+      "course_code": "26CSCI145",
+      "course_name": "Enterprise Architecture",
+      "session_type": "Tutorial",
+      "instructor_id": "DR14",
+      "group_id": "L4A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE113",
+      "course_code": "26CSCI146",
+      "course_name": "IT Project Management",
+      "session_type": "Lecture",
+      "instructor_id": "DR08",
+      "group_id": "L1A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE114",
+      "course_code": "26CSCI146",
+      "course_name": "IT Project Management",
+      "session_type": "Tutorial",
+      "instructor_id": "DR06",
+      "group_id": "L4A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE115",
+      "course_code": "26CSCI147",
+      "course_name": "Virtual Reality",
+      "session_type": "Lecture",
+      "instructor_id": "DR06",
+      "group_id": "L5A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE116",
+      "course_code": "26CSCI147",
+      "course_name": "Virtual Reality",
+      "session_type": "Tutorial",
+      "instructor_id": "DR10",
+      "group_id": "L3A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE117",
+      "course_code": "26CSCI148",
+      "course_name": "Graph Theory",
+      "session_type": "Lecture",
+      "instructor_id": "DR12",
+      "group_id": "L5A",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE118",
+      "course_code": "26CSCI148",
+      "course_name": "Graph Theory",
+      "session_type": "Tutorial",
+      "instructor_id": "DR02",
+      "group_id": "L2A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "BUE119",
+      "course_code": "26CSCI149",
+      "course_name": "Optimization Techniques",
+      "session_type": "Lecture",
+      "instructor_id": "DR04",
+      "group_id": "L5B",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "BUE120",
+      "course_code": "26CSCI149",
+      "course_name": "Optimization Techniques",
+      "session_type": "Tutorial",
+      "instructor_id": "DR13",
+      "group_id": "L1A",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    }
+  ],
+  "weights": {
+    "student_gap_weight": 1.0,
+    "workload_variance_weight": 1.0,
+    "preference_penalty_weight": 0.5
+  }
+}

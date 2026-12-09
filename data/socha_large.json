@@ -1,0 +1,6156 @@
+{
+  "name": "Socha_Large_400",
+  "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "periods_per_day": 9,
+  "timeslots": [
+    {
+      "id": 0,
+      "day": "Mon",
+      "period": 1,
+      "label": "Mon P1"
+    },
+    {
+      "id": 1,
+      "day": "Mon",
+      "period": 2,
+      "label": "Mon P2"
+    },
+    {
+      "id": 2,
+      "day": "Mon",
+      "period": 3,
+      "label": "Mon P3"
+    },
+    {
+      "id": 3,
+      "day": "Mon",
+      "period": 4,
+      "label": "Mon P4"
+    },
+    {
+      "id": 4,
+      "day": "Mon",
+      "period": 5,
+      "label": "Mon P5"
+    },
+    {
+      "id": 5,
+      "day": "Mon",
+      "period": 6,
+      "label": "Mon P6"
+    },
+    {
+      "id": 6,
+      "day": "Mon",
+      "period": 7,
+      "label": "Mon P7"
+    },
+    {
+      "id": 7,
+      "day": "Mon",
+      "period": 8,
+      "label": "Mon P8"
+    },
+    {
+      "id": 8,
+      "day": "Mon",
+      "period": 9,
+      "label": "Mon P9"
+    },
+    {
+      "id": 9,
+      "day": "Tue",
+      "period": 1,
+      "label": "Tue P1"
+    },
+    {
+      "id": 10,
+      "day": "Tue",
+      "period": 2,
+      "label": "Tue P2"
+    },
+    {
+      "id": 11,
+      "day": "Tue",
+      "period": 3,
+      "label": "Tue P3"
+    },
+    {
+      "id": 12,
+      "day": "Tue",
+      "period": 4,
+      "label": "Tue P4"
+    },
+    {
+      "id": 13,
+      "day": "Tue",
+      "period": 5,
+      "label": "Tue P5"
+    },
+    {
+      "id": 14,
+      "day": "Tue",
+      "period": 6,
+      "label": "Tue P6"
+    },
+    {
+      "id": 15,
+      "day": "Tue",
+      "period": 7,
+      "label": "Tue P7"
+    },
+    {
+      "id": 16,
+      "day": "Tue",
+      "period": 8,
+      "label": "Tue P8"
+    },
+    {
+      "id": 17,
+      "day": "Tue",
+      "period": 9,
+      "label": "Tue P9"
+    },
+    {
+      "id": 18,
+      "day": "Wed",
+      "period": 1,
+      "label": "Wed P1"
+    },
+    {
+      "id": 19,
+      "day": "Wed",
+      "period": 2,
+      "label": "Wed P2"
+    },
+    {
+      "id": 20,
+      "day": "Wed",
+      "period": 3,
+      "label": "Wed P3"
+    },
+    {
+      "id": 21,
+      "day": "Wed",
+      "period": 4,
+      "label": "Wed P4"
+    },
+    {
+      "id": 22,
+      "day": "Wed",
+      "period": 5,
+      "label": "Wed P5"
+    },
+    {
+      "id": 23,
+      "day": "Wed",
+      "period": 6,
+      "label": "Wed P6"
+    },
+    {
+      "id": 24,
+      "day": "Wed",
+      "period": 7,
+      "label": "Wed P7"
+    },
+    {
+      "id": 25,
+      "day": "Wed",
+      "period": 8,
+      "label": "Wed P8"
+    },
+    {
+      "id": 26,
+      "day": "Wed",
+      "period": 9,
+      "label": "Wed P9"
+    },
+    {
+      "id": 27,
+      "day": "Thu",
+      "period": 1,
+      "label": "Thu P1"
+    },
+    {
+      "id": 28,
+      "day": "Thu",
+      "period": 2,
+      "label": "Thu P2"
+    },
+    {
+      "id": 29,
+      "day": "Thu",
+      "period": 3,
+      "label": "Thu P3"
+    },
+    {
+      "id": 30,
+      "day": "Thu",
+      "period": 4,
+      "label": "Thu P4"
+    },
+    {
+      "id": 31,
+      "day": "Thu",
+      "period": 5,
+      "label": "Thu P5"
+    },
+    {
+      "id": 32,
+      "day": "Thu",
+      "period": 6,
+      "label": "Thu P6"
+    },
+    {
+      "id": 33,
+      "day": "Thu",
+      "period": 7,
+      "label": "Thu P7"
+    },
+    {
+      "id": 34,
+      "day": "Thu",
+      "period": 8,
+      "label": "Thu P8"
+    },
+    {
+      "id": 35,
+      "day": "Thu",
+      "period": 9,
+      "label": "Thu P9"
+    },
+    {
+      "id": 36,
+      "day": "Fri",
+      "period": 1,
+      "label": "Fri P1"
+    },
+    {
+      "id": 37,
+      "day": "Fri",
+      "period": 2,
+      "label": "Fri P2"
+    },
+    {
+      "id": 38,
+      "day": "Fri",
+      "period": 3,
+      "label": "Fri P3"
+    },
+    {
+      "id": 39,
+      "day": "Fri",
+      "period": 4,
+      "label": "Fri P4"
+    },
+    {
+      "id": 40,
+      "day": "Fri",
+      "period": 5,
+      "label": "Fri P5"
+    },
+    {
+      "id": 41,
+      "day": "Fri",
+      "period": 6,
+      "label": "Fri P6"
+    },
+    {
+      "id": 42,
+      "day": "Fri",
+      "period": 7,
+      "label": "Fri P7"
+    },
+    {
+      "id": 43,
+      "day": "Fri",
+      "period": 8,
+      "label": "Fri P8"
+    },
+    {
+      "id": 44,
+      "day": "Fri",
+      "period": 9,
+      "label": "Fri P9"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R1",
+      "name": "LEC-101",
+      "capacity": 69,
+      "room_type": "Lecture Hall",
+      "equipment": [
+        "AudioSystem",
+        "LabPCs",
+        "LinuxWorkstations",
+        "SmartBoard",
+        "VideoConferencing",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "R2",
+      "name": "TUT-102",
+      "capacity": 51,
+      "room_type": "Tutorial Room",
+      "equipment": [
+        "LabPCs",
+        "Projector",
+        "RoboticsKit",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "R3",
+      "name": "COM-103",
+      "capacity": 53,
+      "room_type": "Computer Lab",
+      "equipment": [
+        "AudioSystem",
+        "LabPCs",
+        "Projector",
+        "SmartBoard",
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "R4",
+      "name": "LEC-104",
+      "capacity": 38,
+      "room_type": "Lecture Hall",
+      "equipment": [
+        "ElectronicsBench",
+        "LabPCs",
+        "NetworkingRack",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "R5",
+      "name": "TUT-105",
+      "capacity": 56,
+      "room_type": "Tutorial Room",
+      "equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "R6",
+      "name": "COM-106",
+      "capacity": 45,
+      "room_type": "Computer Lab",
+      "equipment": [
+        "ElectronicsBench",
+        "LabPCs",
+        "LinuxWorkstations",
+        "NetworkingRack",
+        "Projector",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "R7",
+      "name": "LEC-107",
+      "capacity": 44,
+      "room_type": "Lecture Hall",
+      "equipment": [
+        "AudioSystem",
+        "ElectronicsBench",
+        "RoboticsKit",
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "R8",
+      "name": "TUT-108",
+      "capacity": 48,
+      "room_type": "Tutorial Room",
+      "equipment": [
+        "AudioSystem",
+        "RoboticsKit",
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "R9",
+      "name": "COM-109",
+      "capacity": 65,
+      "room_type": "Computer Lab",
+      "equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "R10",
+      "name": "LEC-110",
+      "capacity": 54,
+      "room_type": "Lecture Hall",
+      "equipment": [
+        "ElectronicsBench"
+      ]
+    }
+  ],
+  "instructors": [
+    {
+      "id": "I1",
+      "name": "Dr. Faculty 1",
+      "unavailable_slots": [
+        0,
+        6,
+        7,
+        27,
+        30,
+        32
+      ],
+      "preferred_slots": [
+        1,
+        3,
+        8,
+        11,
+        15,
+        17,
+        20,
+        21,
+        22,
+        24,
+        25,
+        28,
+        33,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "I2",
+      "name": "Dr. Faculty 2",
+      "unavailable_slots": [
+        6,
+        7,
+        8,
+        16,
+        26,
+        27
+      ],
+      "preferred_slots": [
+        2,
+        3,
+        4,
+        13,
+        15,
+        17,
+        18,
+        20,
+        22,
+        28,
+        30,
+        32,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        42
+      ]
+    },
+    {
+      "id": "I3",
+      "name": "Dr. Faculty 3",
+      "unavailable_slots": [
+        7,
+        29,
+        32,
+        36,
+        43,
+        44
+      ],
+      "preferred_slots": [
+        1,
+        2,
+        3,
+        9,
+        12,
+        14,
+        15,
+        17,
+        25,
+        28,
+        30,
+        31,
+        33,
+        34,
+        37,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "id": "I4",
+      "name": "Dr. Faculty 4",
+      "unavailable_slots": [
+        2,
+        9,
+        23,
+        27,
+        32,
+        37
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        8,
+        12,
+        14,
+        18,
+        20,
+        21,
+        22,
+        28,
+        33,
+        36,
+        38,
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "id": "I5",
+      "name": "Dr. Faculty 5",
+      "unavailable_slots": [
+        2,
+        7,
+        27,
+        31,
+        40,
+        41
+      ],
+      "preferred_slots": [
+        0,
+        5,
+        10,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        28,
+        33,
+        34,
+        35,
+        37,
+        38,
+        39,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "I6",
+      "name": "Dr. Faculty 6",
+      "unavailable_slots": [
+        5,
+        16,
+        28,
+        34,
+        36,
+        44
+      ],
+      "preferred_slots": [
+        1,
+        4,
+        6,
+        11,
+        12,
+        14,
+        15,
+        21,
+        23,
+        24,
+        25,
+        26,
+        29,
+        30,
+        33,
+        37,
+        39,
+        41,
+        43
+      ]
+    },
+    {
+      "id": "I7",
+      "name": "Dr. Faculty 7",
+      "unavailable_slots": [
+        10,
+        26,
+        29,
+        31,
+        37,
+        44
+      ],
+      "preferred_slots": [
+        0,
+        4,
+        5,
+        6,
+        8,
+        9,
+        15,
+        16,
+        18,
+        20,
+        22,
+        27,
+        28,
+        30,
+        35,
+        40,
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "id": "I8",
+      "name": "Dr. Faculty 8",
+      "unavailable_slots": [
+        0,
+        8,
+        15,
+        31,
+        32,
+        39
+      ],
+      "preferred_slots": [
+        1,
+        7,
+        11,
+        13,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24,
+        25,
+        28,
+        29,
+        33,
+        34,
+        36,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "id": "I9",
+      "name": "Dr. Faculty 9",
+      "unavailable_slots": [
+        7,
+        13,
+        21,
+        31,
+        34,
+        44
+      ],
+      "preferred_slots": [
+        2,
+        3,
+        4,
+        8,
+        10,
+        11,
+        17,
+        19,
+        20,
+        22,
+        23,
+        27,
+        28,
+        29,
+        30,
+        36,
+        40,
+        41,
+        43
+      ]
+    },
+    {
+      "id": "I10",
+      "name": "Dr. Faculty 10",
+      "unavailable_slots": [
+        6,
+        9,
+        10,
+        24,
+        25,
+        41
+      ],
+      "preferred_slots": [
+        7,
+        8,
+        11,
+        12,
+        13,
+        19,
+        21,
+        26,
+        28,
+        31,
+        32,
+        33,
+        36,
+        37,
+        38,
+        40,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "I11",
+      "name": "Dr. Faculty 11",
+      "unavailable_slots": [
+        0,
+        10,
+        13,
+        24,
+        31,
+        41
+      ],
+      "preferred_slots": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        14,
+        15,
+        16,
+        20,
+        22,
+        23,
+        25,
+        26,
+        29,
+        33,
+        37,
+        39,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "I12",
+      "name": "Dr. Faculty 12",
+      "unavailable_slots": [
+        8,
+        23,
+        28,
+        35,
+        37,
+        43
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        2,
+        5,
+        7,
+        10,
+        14,
+        16,
+        18,
+        20,
+        21,
+        24,
+        26,
+        29,
+        32,
+        34,
+        39,
+        40,
+        42
+      ]
+    },
+    {
+      "id": "I13",
+      "name": "Dr. Faculty 13",
+      "unavailable_slots": [
+        5,
+        21,
+        23,
+        27,
+        35,
+        39
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8,
+        9,
+        13,
+        15,
+        17,
+        20,
+        22,
+        28,
+        30,
+        33,
+        34,
+        38,
+        40,
+        41
+      ]
+    },
+    {
+      "id": "I14",
+      "name": "Dr. Faculty 14",
+      "unavailable_slots": [
+        6,
+        18,
+        21,
+        24,
+        28,
+        30
+      ],
+      "preferred_slots": [
+        1,
+        5,
+        7,
+        11,
+        12,
+        13,
+        14,
+        16,
+        20,
+        22,
+        23,
+        27,
+        32,
+        34,
+        35,
+        37,
+        38,
+        40,
+        44
+      ]
+    },
+    {
+      "id": "I15",
+      "name": "Dr. Faculty 15",
+      "unavailable_slots": [
+        7,
+        10,
+        12,
+        26,
+        29,
+        44
+      ],
+      "preferred_slots": [
+        0,
+        3,
+        4,
+        9,
+        11,
+        16,
+        17,
+        18,
+        21,
+        22,
+        27,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        41
+      ]
+    },
+    {
+      "id": "I16",
+      "name": "Dr. Faculty 16",
+      "unavailable_slots": [
+        2,
+        26,
+        29,
+        32,
+        35,
+        39
+      ],
+      "preferred_slots": [
+        0,
+        5,
+        11,
+        12,
+        13,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24,
+        30,
+        31,
+        33,
+        34,
+        38,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "I17",
+      "name": "Dr. Faculty 17",
+      "unavailable_slots": [
+        4,
+        8,
+        11,
+        17,
+        21,
+        29
+      ],
+      "preferred_slots": [
+        3,
+        6,
+        7,
+        9,
+        10,
+        14,
+        19,
+        22,
+        24,
+        25,
+        28,
+        33,
+        35,
+        36,
+        38,
+        40,
+        41,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "I18",
+      "name": "Dr. Faculty 18",
+      "unavailable_slots": [
+        5,
+        19,
+        31,
+        32,
+        39,
+        43
+      ],
+      "preferred_slots": [
+        2,
+        6,
+        7,
+        8,
+        11,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        34,
+        35,
+        36,
+        38,
+        40,
+        44
+      ]
+    },
+    {
+      "id": "I19",
+      "name": "Dr. Faculty 19",
+      "unavailable_slots": [
+        7,
+        8,
+        15,
+        21,
+        31,
+        32
+      ],
+      "preferred_slots": [
+        1,
+        2,
+        9,
+        10,
+        12,
+        13,
+        17,
+        20,
+        25,
+        29,
+        33,
+        34,
+        36,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "I20",
+      "name": "Dr. Faculty 20",
+      "unavailable_slots": [
+        9,
+        11,
+        13,
+        21,
+        39,
+        44
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        14,
+        15,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24,
+        27,
+        28,
+        32,
+        36
+      ]
+    },
+    {
+      "id": "I21",
+      "name": "Dr. Faculty 21",
+      "unavailable_slots": [
+        4,
+        9,
+        11,
+        13,
+        27,
+        28
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        10,
+        14,
+        18,
+        19,
+        21,
+        23,
+        26,
+        30,
+        31,
+        38,
+        41,
+        44
+      ]
+    },
+    {
+      "id": "I22",
+      "name": "Dr. Faculty 22",
+      "unavailable_slots": [
+        1,
+        5,
+        12,
+        14,
+        28,
+        36
+      ],
+      "preferred_slots": [
+        0,
+        3,
+        4,
+        6,
+        7,
+        11,
+        15,
+        17,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        31,
+        35,
+        39,
+        41,
+        42
+      ]
+    },
+    {
+      "id": "I23",
+      "name": "Dr. Faculty 23",
+      "unavailable_slots": [
+        11,
+        19,
+        22,
+        27,
+        35,
+        37
+      ],
+      "preferred_slots": [
+        0,
+        3,
+        7,
+        8,
+        10,
+        14,
+        18,
+        21,
+        23,
+        24,
+        25,
+        28,
+        29,
+        30,
+        33,
+        34,
+        36,
+        39,
+        41
+      ]
+    },
+    {
+      "id": "I24",
+      "name": "Dr. Faculty 24",
+      "unavailable_slots": [
+        8,
+        10,
+        32,
+        36,
+        40,
+        44
+      ],
+      "preferred_slots": [
+        0,
+        3,
+        9,
+        12,
+        14,
+        15,
+        16,
+        17,
+        20,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28,
+        30,
+        34,
+        37,
+        38
+      ]
+    },
+    {
+      "id": "I25",
+      "name": "Dr. Faculty 25",
+      "unavailable_slots": [
+        7,
+        11,
+        15,
+        17,
+        25,
+        27
+      ],
+      "preferred_slots": [
+        0,
+        1,
+        2,
+        3,
+        12,
+        13,
+        18,
+        22,
+        29,
+        30,
+        31,
+        33,
+        35,
+        36,
+        37,
+        40,
+        42,
+        43,
+        44
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "G1",
+      "name": "Level 1 - Group 1",
+      "size": 20,
+      "level": 1
+    },
+    {
+      "id": "G2",
+      "name": "Level 2 - Group 2",
+      "size": 30,
+      "level": 2
+    },
+    {
+      "id": "G3",
+      "name": "Level 3 - Group 3",
+      "size": 18,
+      "level": 3
+    },
+    {
+      "id": "G4",
+      "name": "Level 4 - Group 4",
+      "size": 34,
+      "level": 4
+    },
+    {
+      "id": "G5",
+      "name": "Level 5 - Group 5",
+      "size": 20,
+      "level": 5
+    },
+    {
+      "id": "G6",
+      "name": "Level 1 - Group 6",
+      "size": 39,
+      "level": 1
+    },
+    {
+      "id": "G7",
+      "name": "Level 2 - Group 7",
+      "size": 37,
+      "level": 2
+    },
+    {
+      "id": "G8",
+      "name": "Level 3 - Group 8",
+      "size": 21,
+      "level": 3
+    },
+    {
+      "id": "G9",
+      "name": "Level 4 - Group 9",
+      "size": 28,
+      "level": 4
+    },
+    {
+      "id": "G10",
+      "name": "Level 5 - Group 10",
+      "size": 22,
+      "level": 5
+    },
+    {
+      "id": "G11",
+      "name": "Level 1 - Group 11",
+      "size": 30,
+      "level": 1
+    },
+    {
+      "id": "G12",
+      "name": "Level 2 - Group 12",
+      "size": 21,
+      "level": 2
+    },
+    {
+      "id": "G13",
+      "name": "Level 3 - Group 13",
+      "size": 18,
+      "level": 3
+    },
+    {
+      "id": "G14",
+      "name": "Level 4 - Group 14",
+      "size": 38,
+      "level": 4
+    },
+    {
+      "id": "G15",
+      "name": "Level 5 - Group 15",
+      "size": 39,
+      "level": 5
+    },
+    {
+      "id": "G16",
+      "name": "Level 1 - Group 16",
+      "size": 33,
+      "level": 1
+    },
+    {
+      "id": "G17",
+      "name": "Level 2 - Group 17",
+      "size": 20,
+      "level": 2
+    },
+    {
+      "id": "G18",
+      "name": "Level 3 - Group 18",
+      "size": 35,
+      "level": 3
+    },
+    {
+      "id": "G19",
+      "name": "Level 4 - Group 19",
+      "size": 18,
+      "level": 4
+    },
+    {
+      "id": "G20",
+      "name": "Level 5 - Group 20",
+      "size": 23,
+      "level": 5
+    }
+  ],
+  "sessions": [
+    {
+      "id": "S001",
+      "course_code": "LRG101",
+      "course_name": "Course 101 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I8",
+      "group_id": "G20",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S002",
+      "course_code": "LRG101",
+      "course_name": "Course 101 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I23",
+      "group_id": "G1",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S003",
+      "course_code": "LRG102",
+      "course_name": "Course 102 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S004",
+      "course_code": "LRG102",
+      "course_name": "Course 102 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I15",
+      "group_id": "G13",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S005",
+      "course_code": "LRG103",
+      "course_name": "Course 103 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I7",
+      "group_id": "G2",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S006",
+      "course_code": "LRG103",
+      "course_name": "Course 103 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I25",
+      "group_id": "G13",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S007",
+      "course_code": "LRG104",
+      "course_name": "Course 104 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I13",
+      "group_id": "G13",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S008",
+      "course_code": "LRG104",
+      "course_name": "Course 104 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I2",
+      "group_id": "G8",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S009",
+      "course_code": "LRG105",
+      "course_name": "Course 105 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I1",
+      "group_id": "G14",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S010",
+      "course_code": "LRG105",
+      "course_name": "Course 105 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I17",
+      "group_id": "G8",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S011",
+      "course_code": "LRG106",
+      "course_name": "Course 106 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I22",
+      "group_id": "G4",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S012",
+      "course_code": "LRG106",
+      "course_name": "Course 106 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I11",
+      "group_id": "G18",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S013",
+      "course_code": "LRG107",
+      "course_name": "Course 107 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S014",
+      "course_code": "LRG107",
+      "course_name": "Course 107 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I3",
+      "group_id": "G14",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S015",
+      "course_code": "LRG108",
+      "course_name": "Course 108 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I12",
+      "group_id": "G19",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S016",
+      "course_code": "LRG108",
+      "course_name": "Course 108 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I25",
+      "group_id": "G18",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S017",
+      "course_code": "LRG109",
+      "course_name": "Course 109 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I14",
+      "group_id": "G10",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S018",
+      "course_code": "LRG109",
+      "course_name": "Course 109 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I14",
+      "group_id": "G4",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S019",
+      "course_code": "LRG110",
+      "course_name": "Course 110 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I14",
+      "group_id": "G3",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S020",
+      "course_code": "LRG110",
+      "course_name": "Course 110 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I21",
+      "group_id": "G2",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S021",
+      "course_code": "LRG111",
+      "course_name": "Course 111 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I25",
+      "group_id": "G14",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S022",
+      "course_code": "LRG111",
+      "course_name": "Course 111 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I13",
+      "group_id": "G4",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S023",
+      "course_code": "LRG112",
+      "course_name": "Course 112 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I22",
+      "group_id": "G20",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S024",
+      "course_code": "LRG112",
+      "course_name": "Course 112 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I5",
+      "group_id": "G20",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S025",
+      "course_code": "LRG113",
+      "course_name": "Course 113 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I21",
+      "group_id": "G2",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S026",
+      "course_code": "LRG113",
+      "course_name": "Course 113 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I18",
+      "group_id": "G11",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S027",
+      "course_code": "LRG114",
+      "course_name": "Course 114 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G1",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S028",
+      "course_code": "LRG114",
+      "course_name": "Course 114 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I19",
+      "group_id": "G6",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S029",
+      "course_code": "LRG115",
+      "course_name": "Course 115 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I9",
+      "group_id": "G17",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S030",
+      "course_code": "LRG115",
+      "course_name": "Course 115 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I18",
+      "group_id": "G8",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S031",
+      "course_code": "LRG116",
+      "course_name": "Course 116 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I23",
+      "group_id": "G5",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S032",
+      "course_code": "LRG116",
+      "course_name": "Course 116 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I12",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S033",
+      "course_code": "LRG117",
+      "course_name": "Course 117 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I9",
+      "group_id": "G13",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S034",
+      "course_code": "LRG117",
+      "course_name": "Course 117 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I18",
+      "group_id": "G9",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S035",
+      "course_code": "LRG118",
+      "course_name": "Course 118 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I7",
+      "group_id": "G14",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S036",
+      "course_code": "LRG118",
+      "course_name": "Course 118 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G17",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S037",
+      "course_code": "LRG119",
+      "course_name": "Course 119 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I11",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S038",
+      "course_code": "LRG119",
+      "course_name": "Course 119 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I2",
+      "group_id": "G1",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S039",
+      "course_code": "LRG120",
+      "course_name": "Course 120 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I11",
+      "group_id": "G6",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S040",
+      "course_code": "LRG120",
+      "course_name": "Course 120 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I25",
+      "group_id": "G19",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S041",
+      "course_code": "LRG121",
+      "course_name": "Course 121 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I23",
+      "group_id": "G5",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S042",
+      "course_code": "LRG121",
+      "course_name": "Course 121 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I10",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S043",
+      "course_code": "LRG122",
+      "course_name": "Course 122 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I18",
+      "group_id": "G4",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S044",
+      "course_code": "LRG122",
+      "course_name": "Course 122 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I19",
+      "group_id": "G10",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S045",
+      "course_code": "LRG123",
+      "course_name": "Course 123 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I5",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S046",
+      "course_code": "LRG123",
+      "course_name": "Course 123 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I11",
+      "group_id": "G7",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S047",
+      "course_code": "LRG124",
+      "course_name": "Course 124 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I25",
+      "group_id": "G20",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S048",
+      "course_code": "LRG124",
+      "course_name": "Course 124 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I23",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S049",
+      "course_code": "LRG125",
+      "course_name": "Course 125 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I17",
+      "group_id": "G10",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S050",
+      "course_code": "LRG125",
+      "course_name": "Course 125 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I11",
+      "group_id": "G18",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S051",
+      "course_code": "LRG126",
+      "course_name": "Course 126 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I14",
+      "group_id": "G2",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S052",
+      "course_code": "LRG126",
+      "course_name": "Course 126 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I19",
+      "group_id": "G18",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S053",
+      "course_code": "LRG127",
+      "course_name": "Course 127 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I7",
+      "group_id": "G2",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S054",
+      "course_code": "LRG127",
+      "course_name": "Course 127 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I12",
+      "group_id": "G8",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S055",
+      "course_code": "LRG128",
+      "course_name": "Course 128 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S056",
+      "course_code": "LRG128",
+      "course_name": "Course 128 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I18",
+      "group_id": "G20",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S057",
+      "course_code": "LRG129",
+      "course_name": "Course 129 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I10",
+      "group_id": "G20",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S058",
+      "course_code": "LRG129",
+      "course_name": "Course 129 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I16",
+      "group_id": "G6",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S059",
+      "course_code": "LRG130",
+      "course_name": "Course 130 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I1",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S060",
+      "course_code": "LRG130",
+      "course_name": "Course 130 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I16",
+      "group_id": "G5",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S061",
+      "course_code": "LRG131",
+      "course_name": "Course 131 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I15",
+      "group_id": "G19",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S062",
+      "course_code": "LRG131",
+      "course_name": "Course 131 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I18",
+      "group_id": "G5",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S063",
+      "course_code": "LRG132",
+      "course_name": "Course 132 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I14",
+      "group_id": "G13",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S064",
+      "course_code": "LRG132",
+      "course_name": "Course 132 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I9",
+      "group_id": "G8",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S065",
+      "course_code": "LRG133",
+      "course_name": "Course 133 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I21",
+      "group_id": "G13",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S066",
+      "course_code": "LRG133",
+      "course_name": "Course 133 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I4",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S067",
+      "course_code": "LRG134",
+      "course_name": "Course 134 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S068",
+      "course_code": "LRG134",
+      "course_name": "Course 134 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I9",
+      "group_id": "G14",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S069",
+      "course_code": "LRG135",
+      "course_name": "Course 135 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I25",
+      "group_id": "G3",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S070",
+      "course_code": "LRG135",
+      "course_name": "Course 135 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I6",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S071",
+      "course_code": "LRG136",
+      "course_name": "Course 136 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S072",
+      "course_code": "LRG136",
+      "course_name": "Course 136 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I3",
+      "group_id": "G16",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S073",
+      "course_code": "LRG137",
+      "course_name": "Course 137 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I2",
+      "group_id": "G2",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S074",
+      "course_code": "LRG137",
+      "course_name": "Course 137 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I25",
+      "group_id": "G7",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S075",
+      "course_code": "LRG138",
+      "course_name": "Course 138 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I17",
+      "group_id": "G20",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S076",
+      "course_code": "LRG138",
+      "course_name": "Course 138 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I3",
+      "group_id": "G9",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S077",
+      "course_code": "LRG139",
+      "course_name": "Course 139 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I20",
+      "group_id": "G5",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S078",
+      "course_code": "LRG139",
+      "course_name": "Course 139 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I10",
+      "group_id": "G14",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S079",
+      "course_code": "LRG140",
+      "course_name": "Course 140 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G19",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S080",
+      "course_code": "LRG140",
+      "course_name": "Course 140 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I10",
+      "group_id": "G10",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S081",
+      "course_code": "LRG141",
+      "course_name": "Course 141 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I22",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S082",
+      "course_code": "LRG141",
+      "course_name": "Course 141 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I19",
+      "group_id": "G11",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S083",
+      "course_code": "LRG142",
+      "course_name": "Course 142 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I14",
+      "group_id": "G9",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S084",
+      "course_code": "LRG142",
+      "course_name": "Course 142 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I19",
+      "group_id": "G19",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S085",
+      "course_code": "LRG143",
+      "course_name": "Course 143 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I25",
+      "group_id": "G9",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S086",
+      "course_code": "LRG143",
+      "course_name": "Course 143 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I5",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S087",
+      "course_code": "LRG144",
+      "course_name": "Course 144 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I15",
+      "group_id": "G20",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S088",
+      "course_code": "LRG144",
+      "course_name": "Course 144 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I2",
+      "group_id": "G15",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S089",
+      "course_code": "LRG145",
+      "course_name": "Course 145 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I13",
+      "group_id": "G16",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S090",
+      "course_code": "LRG145",
+      "course_name": "Course 145 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I12",
+      "group_id": "G1",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S091",
+      "course_code": "LRG146",
+      "course_name": "Course 146 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I23",
+      "group_id": "G11",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S092",
+      "course_code": "LRG146",
+      "course_name": "Course 146 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I7",
+      "group_id": "G19",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S093",
+      "course_code": "LRG147",
+      "course_name": "Course 147 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I12",
+      "group_id": "G1",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S094",
+      "course_code": "LRG147",
+      "course_name": "Course 147 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I23",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S095",
+      "course_code": "LRG148",
+      "course_name": "Course 148 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I15",
+      "group_id": "G18",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S096",
+      "course_code": "LRG148",
+      "course_name": "Course 148 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I5",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S097",
+      "course_code": "LRG149",
+      "course_name": "Course 149 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I4",
+      "group_id": "G16",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S098",
+      "course_code": "LRG149",
+      "course_name": "Course 149 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I3",
+      "group_id": "G3",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S099",
+      "course_code": "LRG150",
+      "course_name": "Course 150 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I14",
+      "group_id": "G5",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S100",
+      "course_code": "LRG150",
+      "course_name": "Course 150 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I4",
+      "group_id": "G11",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S101",
+      "course_code": "LRG151",
+      "course_name": "Course 151 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I21",
+      "group_id": "G14",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S102",
+      "course_code": "LRG151",
+      "course_name": "Course 151 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I22",
+      "group_id": "G13",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S103",
+      "course_code": "LRG152",
+      "course_name": "Course 152 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I13",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S104",
+      "course_code": "LRG152",
+      "course_name": "Course 152 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I24",
+      "group_id": "G6",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S105",
+      "course_code": "LRG153",
+      "course_name": "Course 153 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I17",
+      "group_id": "G10",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S106",
+      "course_code": "LRG153",
+      "course_name": "Course 153 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I8",
+      "group_id": "G16",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S107",
+      "course_code": "LRG154",
+      "course_name": "Course 154 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I13",
+      "group_id": "G1",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S108",
+      "course_code": "LRG154",
+      "course_name": "Course 154 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G6",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S109",
+      "course_code": "LRG155",
+      "course_name": "Course 155 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I14",
+      "group_id": "G9",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S110",
+      "course_code": "LRG155",
+      "course_name": "Course 155 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I14",
+      "group_id": "G19",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S111",
+      "course_code": "LRG156",
+      "course_name": "Course 156 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I13",
+      "group_id": "G13",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S112",
+      "course_code": "LRG156",
+      "course_name": "Course 156 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I7",
+      "group_id": "G3",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S113",
+      "course_code": "LRG157",
+      "course_name": "Course 157 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I10",
+      "group_id": "G4",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S114",
+      "course_code": "LRG157",
+      "course_name": "Course 157 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I2",
+      "group_id": "G7",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S115",
+      "course_code": "LRG158",
+      "course_name": "Course 158 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I22",
+      "group_id": "G12",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S116",
+      "course_code": "LRG158",
+      "course_name": "Course 158 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I20",
+      "group_id": "G4",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S117",
+      "course_code": "LRG159",
+      "course_name": "Course 159 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I12",
+      "group_id": "G1",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S118",
+      "course_code": "LRG159",
+      "course_name": "Course 159 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I21",
+      "group_id": "G3",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S119",
+      "course_code": "LRG160",
+      "course_name": "Course 160 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I9",
+      "group_id": "G17",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S120",
+      "course_code": "LRG160",
+      "course_name": "Course 160 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I12",
+      "group_id": "G7",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S121",
+      "course_code": "LRG161",
+      "course_name": "Course 161 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I12",
+      "group_id": "G17",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S122",
+      "course_code": "LRG161",
+      "course_name": "Course 161 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I2",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S123",
+      "course_code": "LRG162",
+      "course_name": "Course 162 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I16",
+      "group_id": "G13",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S124",
+      "course_code": "LRG162",
+      "course_name": "Course 162 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I13",
+      "group_id": "G9",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S125",
+      "course_code": "LRG163",
+      "course_name": "Course 163 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I15",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S126",
+      "course_code": "LRG163",
+      "course_name": "Course 163 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I19",
+      "group_id": "G1",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S127",
+      "course_code": "LRG164",
+      "course_name": "Course 164 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I2",
+      "group_id": "G3",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S128",
+      "course_code": "LRG164",
+      "course_name": "Course 164 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I19",
+      "group_id": "G19",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S129",
+      "course_code": "LRG165",
+      "course_name": "Course 165 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I2",
+      "group_id": "G18",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S130",
+      "course_code": "LRG165",
+      "course_name": "Course 165 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I2",
+      "group_id": "G13",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S131",
+      "course_code": "LRG166",
+      "course_name": "Course 166 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I24",
+      "group_id": "G2",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S132",
+      "course_code": "LRG166",
+      "course_name": "Course 166 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I19",
+      "group_id": "G19",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S133",
+      "course_code": "LRG167",
+      "course_name": "Course 167 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I24",
+      "group_id": "G14",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S134",
+      "course_code": "LRG167",
+      "course_name": "Course 167 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I11",
+      "group_id": "G18",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S135",
+      "course_code": "LRG168",
+      "course_name": "Course 168 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I2",
+      "group_id": "G18",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S136",
+      "course_code": "LRG168",
+      "course_name": "Course 168 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G17",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S137",
+      "course_code": "LRG169",
+      "course_name": "Course 169 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I8",
+      "group_id": "G8",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S138",
+      "course_code": "LRG169",
+      "course_name": "Course 169 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I14",
+      "group_id": "G11",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S139",
+      "course_code": "LRG170",
+      "course_name": "Course 170 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I9",
+      "group_id": "G6",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S140",
+      "course_code": "LRG170",
+      "course_name": "Course 170 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I11",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S141",
+      "course_code": "LRG171",
+      "course_name": "Course 171 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I25",
+      "group_id": "G1",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S142",
+      "course_code": "LRG171",
+      "course_name": "Course 171 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G11",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S143",
+      "course_code": "LRG172",
+      "course_name": "Course 172 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I22",
+      "group_id": "G16",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S144",
+      "course_code": "LRG172",
+      "course_name": "Course 172 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I19",
+      "group_id": "G3",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S145",
+      "course_code": "LRG173",
+      "course_name": "Course 173 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I4",
+      "group_id": "G13",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S146",
+      "course_code": "LRG173",
+      "course_name": "Course 173 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I21",
+      "group_id": "G1",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S147",
+      "course_code": "LRG174",
+      "course_name": "Course 174 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I12",
+      "group_id": "G6",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S148",
+      "course_code": "LRG174",
+      "course_name": "Course 174 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I21",
+      "group_id": "G15",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S149",
+      "course_code": "LRG175",
+      "course_name": "Course 175 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S150",
+      "course_code": "LRG175",
+      "course_name": "Course 175 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I7",
+      "group_id": "G6",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S151",
+      "course_code": "LRG176",
+      "course_name": "Course 176 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I6",
+      "group_id": "G14",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S152",
+      "course_code": "LRG176",
+      "course_name": "Course 176 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I9",
+      "group_id": "G15",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S153",
+      "course_code": "LRG177",
+      "course_name": "Course 177 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I25",
+      "group_id": "G1",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S154",
+      "course_code": "LRG177",
+      "course_name": "Course 177 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I13",
+      "group_id": "G17",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S155",
+      "course_code": "LRG178",
+      "course_name": "Course 178 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I20",
+      "group_id": "G11",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S156",
+      "course_code": "LRG178",
+      "course_name": "Course 178 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I19",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S157",
+      "course_code": "LRG179",
+      "course_name": "Course 179 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I12",
+      "group_id": "G20",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S158",
+      "course_code": "LRG179",
+      "course_name": "Course 179 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I5",
+      "group_id": "G19",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S159",
+      "course_code": "LRG180",
+      "course_name": "Course 180 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I1",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S160",
+      "course_code": "LRG180",
+      "course_name": "Course 180 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I18",
+      "group_id": "G11",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S161",
+      "course_code": "LRG181",
+      "course_name": "Course 181 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I1",
+      "group_id": "G17",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S162",
+      "course_code": "LRG181",
+      "course_name": "Course 181 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I15",
+      "group_id": "G4",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S163",
+      "course_code": "LRG182",
+      "course_name": "Course 182 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I23",
+      "group_id": "G19",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S164",
+      "course_code": "LRG182",
+      "course_name": "Course 182 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I23",
+      "group_id": "G2",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S165",
+      "course_code": "LRG183",
+      "course_name": "Course 183 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I12",
+      "group_id": "G3",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S166",
+      "course_code": "LRG183",
+      "course_name": "Course 183 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I17",
+      "group_id": "G4",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S167",
+      "course_code": "LRG184",
+      "course_name": "Course 184 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I23",
+      "group_id": "G3",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S168",
+      "course_code": "LRG184",
+      "course_name": "Course 184 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I15",
+      "group_id": "G5",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S169",
+      "course_code": "LRG185",
+      "course_name": "Course 185 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I23",
+      "group_id": "G5",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S170",
+      "course_code": "LRG185",
+      "course_name": "Course 185 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I19",
+      "group_id": "G4",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S171",
+      "course_code": "LRG186",
+      "course_name": "Course 186 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I24",
+      "group_id": "G6",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S172",
+      "course_code": "LRG186",
+      "course_name": "Course 186 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I20",
+      "group_id": "G9",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S173",
+      "course_code": "LRG187",
+      "course_name": "Course 187 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I19",
+      "group_id": "G12",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S174",
+      "course_code": "LRG187",
+      "course_name": "Course 187 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G2",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S175",
+      "course_code": "LRG188",
+      "course_name": "Course 188 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I8",
+      "group_id": "G13",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S176",
+      "course_code": "LRG188",
+      "course_name": "Course 188 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G11",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S177",
+      "course_code": "LRG189",
+      "course_name": "Course 189 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I5",
+      "group_id": "G9",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S178",
+      "course_code": "LRG189",
+      "course_name": "Course 189 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I23",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S179",
+      "course_code": "LRG190",
+      "course_name": "Course 190 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I23",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S180",
+      "course_code": "LRG190",
+      "course_name": "Course 190 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I16",
+      "group_id": "G15",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S181",
+      "course_code": "LRG191",
+      "course_name": "Course 191 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I18",
+      "group_id": "G9",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S182",
+      "course_code": "LRG191",
+      "course_name": "Course 191 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I4",
+      "group_id": "G17",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S183",
+      "course_code": "LRG192",
+      "course_name": "Course 192 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I13",
+      "group_id": "G2",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S184",
+      "course_code": "LRG192",
+      "course_name": "Course 192 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I15",
+      "group_id": "G14",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S185",
+      "course_code": "LRG193",
+      "course_name": "Course 193 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I23",
+      "group_id": "G18",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S186",
+      "course_code": "LRG193",
+      "course_name": "Course 193 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I15",
+      "group_id": "G1",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S187",
+      "course_code": "LRG194",
+      "course_name": "Course 194 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I1",
+      "group_id": "G7",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S188",
+      "course_code": "LRG194",
+      "course_name": "Course 194 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I11",
+      "group_id": "G14",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S189",
+      "course_code": "LRG195",
+      "course_name": "Course 195 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I14",
+      "group_id": "G9",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S190",
+      "course_code": "LRG195",
+      "course_name": "Course 195 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I22",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S191",
+      "course_code": "LRG196",
+      "course_name": "Course 196 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I23",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S192",
+      "course_code": "LRG196",
+      "course_name": "Course 196 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I21",
+      "group_id": "G9",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S193",
+      "course_code": "LRG197",
+      "course_name": "Course 197 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I15",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S194",
+      "course_code": "LRG197",
+      "course_name": "Course 197 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G10",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S195",
+      "course_code": "LRG198",
+      "course_name": "Course 198 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I1",
+      "group_id": "G18",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S196",
+      "course_code": "LRG198",
+      "course_name": "Course 198 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I17",
+      "group_id": "G18",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S197",
+      "course_code": "LRG199",
+      "course_name": "Course 199 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I18",
+      "group_id": "G2",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S198",
+      "course_code": "LRG199",
+      "course_name": "Course 199 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I4",
+      "group_id": "G17",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S199",
+      "course_code": "LRG200",
+      "course_name": "Course 200 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I21",
+      "group_id": "G11",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S200",
+      "course_code": "LRG200",
+      "course_name": "Course 200 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I15",
+      "group_id": "G10",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S201",
+      "course_code": "LRG201",
+      "course_name": "Course 201 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I19",
+      "group_id": "G6",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S202",
+      "course_code": "LRG201",
+      "course_name": "Course 201 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I16",
+      "group_id": "G20",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S203",
+      "course_code": "LRG202",
+      "course_name": "Course 202 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I14",
+      "group_id": "G14",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S204",
+      "course_code": "LRG202",
+      "course_name": "Course 202 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I8",
+      "group_id": "G10",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S205",
+      "course_code": "LRG203",
+      "course_name": "Course 203 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I14",
+      "group_id": "G7",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S206",
+      "course_code": "LRG203",
+      "course_name": "Course 203 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I1",
+      "group_id": "G4",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S207",
+      "course_code": "LRG204",
+      "course_name": "Course 204 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I17",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S208",
+      "course_code": "LRG204",
+      "course_name": "Course 204 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I14",
+      "group_id": "G1",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S209",
+      "course_code": "LRG205",
+      "course_name": "Course 205 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I1",
+      "group_id": "G3",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S210",
+      "course_code": "LRG205",
+      "course_name": "Course 205 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I18",
+      "group_id": "G6",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S211",
+      "course_code": "LRG206",
+      "course_name": "Course 206 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I18",
+      "group_id": "G11",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S212",
+      "course_code": "LRG206",
+      "course_name": "Course 206 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S213",
+      "course_code": "LRG207",
+      "course_name": "Course 207 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I6",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S214",
+      "course_code": "LRG207",
+      "course_name": "Course 207 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I1",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S215",
+      "course_code": "LRG208",
+      "course_name": "Course 208 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I4",
+      "group_id": "G6",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S216",
+      "course_code": "LRG208",
+      "course_name": "Course 208 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I25",
+      "group_id": "G11",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S217",
+      "course_code": "LRG209",
+      "course_name": "Course 209 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I6",
+      "group_id": "G20",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S218",
+      "course_code": "LRG209",
+      "course_name": "Course 209 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I19",
+      "group_id": "G10",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S219",
+      "course_code": "LRG210",
+      "course_name": "Course 210 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I2",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S220",
+      "course_code": "LRG210",
+      "course_name": "Course 210 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I1",
+      "group_id": "G13",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S221",
+      "course_code": "LRG211",
+      "course_name": "Course 211 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I4",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S222",
+      "course_code": "LRG211",
+      "course_name": "Course 211 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I4",
+      "group_id": "G5",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S223",
+      "course_code": "LRG212",
+      "course_name": "Course 212 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I23",
+      "group_id": "G14",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S224",
+      "course_code": "LRG212",
+      "course_name": "Course 212 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G14",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S225",
+      "course_code": "LRG213",
+      "course_name": "Course 213 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I10",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S226",
+      "course_code": "LRG213",
+      "course_name": "Course 213 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I13",
+      "group_id": "G11",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S227",
+      "course_code": "LRG214",
+      "course_name": "Course 214 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I7",
+      "group_id": "G19",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S228",
+      "course_code": "LRG214",
+      "course_name": "Course 214 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I18",
+      "group_id": "G15",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S229",
+      "course_code": "LRG215",
+      "course_name": "Course 215 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I21",
+      "group_id": "G7",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S230",
+      "course_code": "LRG215",
+      "course_name": "Course 215 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I10",
+      "group_id": "G16",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S231",
+      "course_code": "LRG216",
+      "course_name": "Course 216 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I17",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S232",
+      "course_code": "LRG216",
+      "course_name": "Course 216 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I11",
+      "group_id": "G13",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S233",
+      "course_code": "LRG217",
+      "course_name": "Course 217 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I14",
+      "group_id": "G11",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S234",
+      "course_code": "LRG217",
+      "course_name": "Course 217 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I16",
+      "group_id": "G19",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S235",
+      "course_code": "LRG218",
+      "course_name": "Course 218 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I17",
+      "group_id": "G18",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S236",
+      "course_code": "LRG218",
+      "course_name": "Course 218 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I9",
+      "group_id": "G3",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S237",
+      "course_code": "LRG219",
+      "course_name": "Course 219 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I10",
+      "group_id": "G17",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S238",
+      "course_code": "LRG219",
+      "course_name": "Course 219 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I18",
+      "group_id": "G1",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S239",
+      "course_code": "LRG220",
+      "course_name": "Course 220 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I23",
+      "group_id": "G14",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S240",
+      "course_code": "LRG220",
+      "course_name": "Course 220 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I11",
+      "group_id": "G17",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S241",
+      "course_code": "LRG221",
+      "course_name": "Course 221 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I1",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S242",
+      "course_code": "LRG221",
+      "course_name": "Course 221 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I13",
+      "group_id": "G9",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S243",
+      "course_code": "LRG222",
+      "course_name": "Course 222 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I12",
+      "group_id": "G20",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S244",
+      "course_code": "LRG222",
+      "course_name": "Course 222 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I11",
+      "group_id": "G19",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S245",
+      "course_code": "LRG223",
+      "course_name": "Course 223 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I5",
+      "group_id": "G9",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S246",
+      "course_code": "LRG223",
+      "course_name": "Course 223 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I1",
+      "group_id": "G4",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S247",
+      "course_code": "LRG224",
+      "course_name": "Course 224 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I20",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S248",
+      "course_code": "LRG224",
+      "course_name": "Course 224 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I3",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S249",
+      "course_code": "LRG225",
+      "course_name": "Course 225 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I2",
+      "group_id": "G8",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S250",
+      "course_code": "LRG225",
+      "course_name": "Course 225 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I17",
+      "group_id": "G17",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S251",
+      "course_code": "LRG226",
+      "course_name": "Course 226 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I18",
+      "group_id": "G7",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S252",
+      "course_code": "LRG226",
+      "course_name": "Course 226 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I7",
+      "group_id": "G15",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S253",
+      "course_code": "LRG227",
+      "course_name": "Course 227 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I17",
+      "group_id": "G16",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S254",
+      "course_code": "LRG227",
+      "course_name": "Course 227 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I10",
+      "group_id": "G20",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S255",
+      "course_code": "LRG228",
+      "course_name": "Course 228 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I18",
+      "group_id": "G6",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S256",
+      "course_code": "LRG228",
+      "course_name": "Course 228 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I13",
+      "group_id": "G16",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S257",
+      "course_code": "LRG229",
+      "course_name": "Course 229 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I8",
+      "group_id": "G11",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S258",
+      "course_code": "LRG229",
+      "course_name": "Course 229 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I3",
+      "group_id": "G18",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S259",
+      "course_code": "LRG230",
+      "course_name": "Course 230 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I16",
+      "group_id": "G1",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S260",
+      "course_code": "LRG230",
+      "course_name": "Course 230 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S261",
+      "course_code": "LRG231",
+      "course_name": "Course 231 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I3",
+      "group_id": "G19",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S262",
+      "course_code": "LRG231",
+      "course_name": "Course 231 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I9",
+      "group_id": "G12",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S263",
+      "course_code": "LRG232",
+      "course_name": "Course 232 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I14",
+      "group_id": "G5",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S264",
+      "course_code": "LRG232",
+      "course_name": "Course 232 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I8",
+      "group_id": "G15",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S265",
+      "course_code": "LRG233",
+      "course_name": "Course 233 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I1",
+      "group_id": "G7",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S266",
+      "course_code": "LRG233",
+      "course_name": "Course 233 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I13",
+      "group_id": "G2",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S267",
+      "course_code": "LRG234",
+      "course_name": "Course 234 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S268",
+      "course_code": "LRG234",
+      "course_name": "Course 234 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I15",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S269",
+      "course_code": "LRG235",
+      "course_name": "Course 235 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I15",
+      "group_id": "G10",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S270",
+      "course_code": "LRG235",
+      "course_name": "Course 235 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G20",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S271",
+      "course_code": "LRG236",
+      "course_name": "Course 236 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I24",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S272",
+      "course_code": "LRG236",
+      "course_name": "Course 236 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I17",
+      "group_id": "G10",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S273",
+      "course_code": "LRG237",
+      "course_name": "Course 237 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I4",
+      "group_id": "G15",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S274",
+      "course_code": "LRG237",
+      "course_name": "Course 237 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I11",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S275",
+      "course_code": "LRG238",
+      "course_name": "Course 238 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I17",
+      "group_id": "G16",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S276",
+      "course_code": "LRG238",
+      "course_name": "Course 238 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I23",
+      "group_id": "G3",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S277",
+      "course_code": "LRG239",
+      "course_name": "Course 239 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I25",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S278",
+      "course_code": "LRG239",
+      "course_name": "Course 239 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I10",
+      "group_id": "G9",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S279",
+      "course_code": "LRG240",
+      "course_name": "Course 240 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I1",
+      "group_id": "G10",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S280",
+      "course_code": "LRG240",
+      "course_name": "Course 240 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I24",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S281",
+      "course_code": "LRG241",
+      "course_name": "Course 241 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I22",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S282",
+      "course_code": "LRG241",
+      "course_name": "Course 241 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I6",
+      "group_id": "G8",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S283",
+      "course_code": "LRG242",
+      "course_name": "Course 242 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I5",
+      "group_id": "G4",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S284",
+      "course_code": "LRG242",
+      "course_name": "Course 242 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I1",
+      "group_id": "G18",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S285",
+      "course_code": "LRG243",
+      "course_name": "Course 243 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I5",
+      "group_id": "G2",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S286",
+      "course_code": "LRG243",
+      "course_name": "Course 243 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I6",
+      "group_id": "G18",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S287",
+      "course_code": "LRG244",
+      "course_name": "Course 244 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I19",
+      "group_id": "G1",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S288",
+      "course_code": "LRG244",
+      "course_name": "Course 244 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I24",
+      "group_id": "G17",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S289",
+      "course_code": "LRG245",
+      "course_name": "Course 245 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I14",
+      "group_id": "G19",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S290",
+      "course_code": "LRG245",
+      "course_name": "Course 245 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I7",
+      "group_id": "G6",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S291",
+      "course_code": "LRG246",
+      "course_name": "Course 246 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I19",
+      "group_id": "G20",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S292",
+      "course_code": "LRG246",
+      "course_name": "Course 246 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I22",
+      "group_id": "G5",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S293",
+      "course_code": "LRG247",
+      "course_name": "Course 247 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I5",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S294",
+      "course_code": "LRG247",
+      "course_name": "Course 247 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I15",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S295",
+      "course_code": "LRG248",
+      "course_name": "Course 248 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I5",
+      "group_id": "G20",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S296",
+      "course_code": "LRG248",
+      "course_name": "Course 248 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I9",
+      "group_id": "G11",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S297",
+      "course_code": "LRG249",
+      "course_name": "Course 249 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I20",
+      "group_id": "G6",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S298",
+      "course_code": "LRG249",
+      "course_name": "Course 249 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I14",
+      "group_id": "G20",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S299",
+      "course_code": "LRG250",
+      "course_name": "Course 250 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I15",
+      "group_id": "G9",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S300",
+      "course_code": "LRG250",
+      "course_name": "Course 250 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I10",
+      "group_id": "G14",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S301",
+      "course_code": "LRG251",
+      "course_name": "Course 251 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I2",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S302",
+      "course_code": "LRG251",
+      "course_name": "Course 251 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I9",
+      "group_id": "G20",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S303",
+      "course_code": "LRG252",
+      "course_name": "Course 252 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I5",
+      "group_id": "G17",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S304",
+      "course_code": "LRG252",
+      "course_name": "Course 252 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I10",
+      "group_id": "G1",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S305",
+      "course_code": "LRG253",
+      "course_name": "Course 253 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I21",
+      "group_id": "G14",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S306",
+      "course_code": "LRG253",
+      "course_name": "Course 253 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I5",
+      "group_id": "G14",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S307",
+      "course_code": "LRG254",
+      "course_name": "Course 254 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I1",
+      "group_id": "G18",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S308",
+      "course_code": "LRG254",
+      "course_name": "Course 254 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I24",
+      "group_id": "G18",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S309",
+      "course_code": "LRG255",
+      "course_name": "Course 255 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I9",
+      "group_id": "G19",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S310",
+      "course_code": "LRG255",
+      "course_name": "Course 255 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I9",
+      "group_id": "G5",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S311",
+      "course_code": "LRG256",
+      "course_name": "Course 256 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I14",
+      "group_id": "G4",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S312",
+      "course_code": "LRG256",
+      "course_name": "Course 256 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I20",
+      "group_id": "G4",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S313",
+      "course_code": "LRG257",
+      "course_name": "Course 257 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I11",
+      "group_id": "G20",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S314",
+      "course_code": "LRG257",
+      "course_name": "Course 257 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I5",
+      "group_id": "G15",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S315",
+      "course_code": "LRG258",
+      "course_name": "Course 258 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I24",
+      "group_id": "G6",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S316",
+      "course_code": "LRG258",
+      "course_name": "Course 258 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I19",
+      "group_id": "G20",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S317",
+      "course_code": "LRG259",
+      "course_name": "Course 259 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I25",
+      "group_id": "G9",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S318",
+      "course_code": "LRG259",
+      "course_name": "Course 259 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I13",
+      "group_id": "G14",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S319",
+      "course_code": "LRG260",
+      "course_name": "Course 260 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I4",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S320",
+      "course_code": "LRG260",
+      "course_name": "Course 260 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I12",
+      "group_id": "G10",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S321",
+      "course_code": "LRG261",
+      "course_name": "Course 261 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I9",
+      "group_id": "G17",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S322",
+      "course_code": "LRG261",
+      "course_name": "Course 261 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I15",
+      "group_id": "G2",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S323",
+      "course_code": "LRG262",
+      "course_name": "Course 262 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I23",
+      "group_id": "G15",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S324",
+      "course_code": "LRG262",
+      "course_name": "Course 262 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I20",
+      "group_id": "G8",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S325",
+      "course_code": "LRG263",
+      "course_name": "Course 263 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I20",
+      "group_id": "G17",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S326",
+      "course_code": "LRG263",
+      "course_name": "Course 263 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I17",
+      "group_id": "G2",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S327",
+      "course_code": "LRG264",
+      "course_name": "Course 264 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G1",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S328",
+      "course_code": "LRG264",
+      "course_name": "Course 264 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I4",
+      "group_id": "G3",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S329",
+      "course_code": "LRG265",
+      "course_name": "Course 265 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I17",
+      "group_id": "G14",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S330",
+      "course_code": "LRG265",
+      "course_name": "Course 265 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I7",
+      "group_id": "G5",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S331",
+      "course_code": "LRG266",
+      "course_name": "Course 266 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I9",
+      "group_id": "G18",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S332",
+      "course_code": "LRG266",
+      "course_name": "Course 266 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I6",
+      "group_id": "G13",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S333",
+      "course_code": "LRG267",
+      "course_name": "Course 267 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I22",
+      "group_id": "G9",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S334",
+      "course_code": "LRG267",
+      "course_name": "Course 267 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I1",
+      "group_id": "G4",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S335",
+      "course_code": "LRG268",
+      "course_name": "Course 268 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I10",
+      "group_id": "G1",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S336",
+      "course_code": "LRG268",
+      "course_name": "Course 268 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I25",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S337",
+      "course_code": "LRG269",
+      "course_name": "Course 269 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I1",
+      "group_id": "G19",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S338",
+      "course_code": "LRG269",
+      "course_name": "Course 269 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I16",
+      "group_id": "G15",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S339",
+      "course_code": "LRG270",
+      "course_name": "Course 270 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I18",
+      "group_id": "G10",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S340",
+      "course_code": "LRG270",
+      "course_name": "Course 270 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I7",
+      "group_id": "G9",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S341",
+      "course_code": "LRG271",
+      "course_name": "Course 271 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I9",
+      "group_id": "G4",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S342",
+      "course_code": "LRG271",
+      "course_name": "Course 271 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I22",
+      "group_id": "G19",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S343",
+      "course_code": "LRG272",
+      "course_name": "Course 272 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I2",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S344",
+      "course_code": "LRG272",
+      "course_name": "Course 272 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I25",
+      "group_id": "G3",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S345",
+      "course_code": "LRG273",
+      "course_name": "Course 273 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I21",
+      "group_id": "G18",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S346",
+      "course_code": "LRG273",
+      "course_name": "Course 273 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I25",
+      "group_id": "G5",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S347",
+      "course_code": "LRG274",
+      "course_name": "Course 274 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I1",
+      "group_id": "G2",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S348",
+      "course_code": "LRG274",
+      "course_name": "Course 274 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I18",
+      "group_id": "G2",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S349",
+      "course_code": "LRG275",
+      "course_name": "Course 275 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I13",
+      "group_id": "G7",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S350",
+      "course_code": "LRG275",
+      "course_name": "Course 275 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I9",
+      "group_id": "G19",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S351",
+      "course_code": "LRG276",
+      "course_name": "Course 276 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I6",
+      "group_id": "G17",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S352",
+      "course_code": "LRG276",
+      "course_name": "Course 276 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I24",
+      "group_id": "G18",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S353",
+      "course_code": "LRG277",
+      "course_name": "Course 277 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I2",
+      "group_id": "G19",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S354",
+      "course_code": "LRG277",
+      "course_name": "Course 277 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I24",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S355",
+      "course_code": "LRG278",
+      "course_name": "Course 278 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I15",
+      "group_id": "G16",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S356",
+      "course_code": "LRG278",
+      "course_name": "Course 278 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I11",
+      "group_id": "G1",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S357",
+      "course_code": "LRG279",
+      "course_name": "Course 279 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I9",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S358",
+      "course_code": "LRG279",
+      "course_name": "Course 279 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I22",
+      "group_id": "G11",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S359",
+      "course_code": "LRG280",
+      "course_name": "Course 280 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I21",
+      "group_id": "G11",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S360",
+      "course_code": "LRG280",
+      "course_name": "Course 280 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I2",
+      "group_id": "G9",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S361",
+      "course_code": "LRG281",
+      "course_name": "Course 281 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I4",
+      "group_id": "G3",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S362",
+      "course_code": "LRG281",
+      "course_name": "Course 281 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I3",
+      "group_id": "G4",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S363",
+      "course_code": "LRG282",
+      "course_name": "Course 282 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I9",
+      "group_id": "G1",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S364",
+      "course_code": "LRG282",
+      "course_name": "Course 282 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I22",
+      "group_id": "G9",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S365",
+      "course_code": "LRG283",
+      "course_name": "Course 283 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I11",
+      "group_id": "G4",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S366",
+      "course_code": "LRG283",
+      "course_name": "Course 283 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I12",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S367",
+      "course_code": "LRG284",
+      "course_name": "Course 284 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I6",
+      "group_id": "G6",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S368",
+      "course_code": "LRG284",
+      "course_name": "Course 284 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I24",
+      "group_id": "G10",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S369",
+      "course_code": "LRG285",
+      "course_name": "Course 285 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I7",
+      "group_id": "G12",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S370",
+      "course_code": "LRG285",
+      "course_name": "Course 285 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I24",
+      "group_id": "G7",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S371",
+      "course_code": "LRG286",
+      "course_name": "Course 286 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I10",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S372",
+      "course_code": "LRG286",
+      "course_name": "Course 286 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I10",
+      "group_id": "G10",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S373",
+      "course_code": "LRG287",
+      "course_name": "Course 287 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I20",
+      "group_id": "G6",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S374",
+      "course_code": "LRG287",
+      "course_name": "Course 287 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I12",
+      "group_id": "G9",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "S375",
+      "course_code": "LRG288",
+      "course_name": "Course 288 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I21",
+      "group_id": "G16",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S376",
+      "course_code": "LRG288",
+      "course_name": "Course 288 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I21",
+      "group_id": "G15",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LinuxWorkstations"
+      ]
+    },
+    {
+      "id": "S377",
+      "course_code": "LRG289",
+      "course_name": "Course 289 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I12",
+      "group_id": "G20",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S378",
+      "course_code": "LRG289",
+      "course_name": "Course 289 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I3",
+      "group_id": "G8",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S379",
+      "course_code": "LRG290",
+      "course_name": "Course 290 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I5",
+      "group_id": "G10",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S380",
+      "course_code": "LRG290",
+      "course_name": "Course 290 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I21",
+      "group_id": "G16",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "NetworkingRack"
+      ]
+    },
+    {
+      "id": "S381",
+      "course_code": "LRG291",
+      "course_name": "Course 291 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I13",
+      "group_id": "G14",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S382",
+      "course_code": "LRG291",
+      "course_name": "Course 291 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I20",
+      "group_id": "G4",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S383",
+      "course_code": "LRG292",
+      "course_name": "Course 292 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I20",
+      "group_id": "G1",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S384",
+      "course_code": "LRG292",
+      "course_name": "Course 292 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I22",
+      "group_id": "G6",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S385",
+      "course_code": "LRG293",
+      "course_name": "Course 293 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I12",
+      "group_id": "G14",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "SmartBoard"
+      ]
+    },
+    {
+      "id": "S386",
+      "course_code": "LRG293",
+      "course_name": "Course 293 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I5",
+      "group_id": "G7",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S387",
+      "course_code": "LRG294",
+      "course_name": "Course 294 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I24",
+      "group_id": "G13",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S388",
+      "course_code": "LRG294",
+      "course_name": "Course 294 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I8",
+      "group_id": "G14",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S389",
+      "course_code": "LRG295",
+      "course_name": "Course 295 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I16",
+      "group_id": "G9",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "ElectronicsBench"
+      ]
+    },
+    {
+      "id": "S390",
+      "course_code": "LRG295",
+      "course_name": "Course 295 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I9",
+      "group_id": "G17",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S391",
+      "course_code": "LRG296",
+      "course_name": "Course 296 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I3",
+      "group_id": "G15",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S392",
+      "course_code": "LRG296",
+      "course_name": "Course 296 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I2",
+      "group_id": "G18",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S393",
+      "course_code": "LRG297",
+      "course_name": "Course 297 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I15",
+      "group_id": "G10",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S394",
+      "course_code": "LRG297",
+      "course_name": "Course 297 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I13",
+      "group_id": "G11",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    },
+    {
+      "id": "S395",
+      "course_code": "LRG298",
+      "course_name": "Course 298 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I19",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "RoboticsKit"
+      ]
+    },
+    {
+      "id": "S396",
+      "course_code": "LRG298",
+      "course_name": "Course 298 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I23",
+      "group_id": "G8",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "Whiteboard"
+      ]
+    },
+    {
+      "id": "S397",
+      "course_code": "LRG299",
+      "course_name": "Course 299 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I16",
+      "group_id": "G19",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "VideoConferencing"
+      ]
+    },
+    {
+      "id": "S398",
+      "course_code": "LRG299",
+      "course_name": "Course 299 (Lecture)",
+      "session_type": "Lecture",
+      "instructor_id": "I22",
+      "group_id": "G7",
+      "required_room_type": "Lecture Hall",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S399",
+      "course_code": "LRG300",
+      "course_name": "Course 300 (Tutorial)",
+      "session_type": "Tutorial",
+      "instructor_id": "I4",
+      "group_id": "G12",
+      "required_room_type": "Tutorial Room",
+      "required_equipment": [
+        "AudioSystem"
+      ]
+    },
+    {
+      "id": "S400",
+      "course_code": "LRG300",
+      "course_name": "Course 300 (Lab)",
+      "session_type": "Lab",
+      "instructor_id": "I15",
+      "group_id": "G2",
+      "required_room_type": "Computer Lab",
+      "required_equipment": [
+        "LabPCs"
+      ]
+    }
+  ],
+  "weights": {
+    "student_gap_weight": 1.0,
+    "workload_variance_weight": 1.0,
+    "preference_penalty_weight": 0.5
+  }
+}

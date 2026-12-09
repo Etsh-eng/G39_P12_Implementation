@@ -1,0 +1,5 @@
+instance,sessions,timeslots,rooms,instructors,groups,min_Ds,mean_Ds,max_Ds,log10_search_space
+Socha_Small_100,100,45,5,12,8,41,65.19,82,179.04
+BUE_Faculty_120,120,30,15,20,10,130,130,130,253.67
+Socha_Medium_400,400,45,10,25,16,42,84.42,126,754.92
+Socha_Large_400,400,45,10,25,20,39,81.51,117,747.06

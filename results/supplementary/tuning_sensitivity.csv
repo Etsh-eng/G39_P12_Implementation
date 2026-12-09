@@ -1,0 +1,11 @@
+study,instance,algorithm,N,E_max,Pc,Pm,I_max,mean_h,best_h,mean_q,mean_ms
+GA_Pm_sweep,BUE_Faculty_120,GA,30,2000,0.8,0.02,0,2.67,1,84.57,5336.5
+GA_Pm_sweep,BUE_Faculty_120,GA,30,2000,0.8,0.05,0,10,9,88.13,5379.7
+GA_Pm_sweep,BUE_Faculty_120,GA,30,2000,0.8,0.1,0,17.33,15,90.43,5409.8
+GA_N_sweep,BUE_Faculty_120,GA,20,2000,0.8,0.05,0,8,7,95.9,5256.6
+GA_N_sweep,BUE_Faculty_120,GA,30,2000,0.8,0.05,0,10,9,88.13,5512.5
+GA_N_sweep,BUE_Faculty_120,GA,50,2000,0.8,0.05,0,12.67,10,90.9,5357.2
+MA_Imax_sweep,BUE_Faculty_120,MA,30,2000,0.8,0.05,1,10.67,7,92.13,5812.2
+MA_Imax_sweep,BUE_Faculty_120,MA,30,2000,0.8,0.05,3,14,12,90.3,5721.3
+MA_Imax_sweep,BUE_Faculty_120,MA,30,2000,0.8,0.05,5,11,8,97.2,5703.3
+MA_Imax_sweep,BUE_Faculty_120,MA,30,2000,0.8,0.05,10,7.67,3,94.23,5846.7

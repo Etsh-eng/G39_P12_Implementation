@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="35" text-anchor="middle" font-size="22" font-family="Arial">Runtime vs. Problem Instance</text>
+<line x1="100" y1="420.00" x2="860" y2="420.00" stroke="#dddddd"/>
+<text x="88" y="425.00" text-anchor="end" font-size="12" font-family="Arial">0.00</text>
+<line x1="100" y1="352.00" x2="860" y2="352.00" stroke="#dddddd"/>
+<text x="88" y="357.00" text-anchor="end" font-size="12" font-family="Arial">3615.92</text>
+<line x1="100" y1="284.00" x2="860" y2="284.00" stroke="#dddddd"/>
+<text x="88" y="289.00" text-anchor="end" font-size="12" font-family="Arial">7231.83</text>
+<line x1="100" y1="216.00" x2="860" y2="216.00" stroke="#dddddd"/>
+<text x="88" y="221.00" text-anchor="end" font-size="12" font-family="Arial">10847.75</text>
+<line x1="100" y1="148.00" x2="860" y2="148.00" stroke="#dddddd"/>
+<text x="88" y="153.00" text-anchor="end" font-size="12" font-family="Arial">14463.67</text>
+<line x1="100" y1="80.00" x2="860" y2="80.00" stroke="#dddddd"/>
+<text x="88" y="85.00" text-anchor="end" font-size="12" font-family="Arial">18079.59</text>
+<text x="25" y="260.0" transform="rotate(-90 25 260.0)" text-anchor="middle" font-size="14" font-family="Arial">Mean Runtime (ms)</text>
+<text x="195.00" y="465" text-anchor="middle" font-size="12" font-family="Arial">Socha Small 100</text>
+<text x="385.00" y="465" text-anchor="middle" font-size="12" font-family="Arial">BUE Faculty 120</text>
+<text x="575.00" y="465" text-anchor="middle" font-size="12" font-family="Arial">Socha Medium 400</text>
+<text x="765.00" y="465" text-anchor="middle" font-size="12" font-family="Arial">Socha Large 400</text>
+<polyline points="183.00,345.97 373.00,324.86 563.00,150.32 753.00,166.79" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="183.00" cy="345.97" r="5" fill="#2563eb"/>
+<circle cx="373.00" cy="324.86" r="5" fill="#2563eb"/>
+<circle cx="563.00" cy="150.32" r="5" fill="#2563eb"/>
+<circle cx="753.00" cy="166.79" r="5" fill="#2563eb"/>
+<polyline points="207.00,337.05 397.00,317.46 587.00,124.35 777.00,129.74" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="207.00" cy="337.05" r="5" fill="#dc2626"/>
+<circle cx="397.00" cy="317.46" r="5" fill="#dc2626"/>
+<circle cx="587.00" cy="124.35" r="5" fill="#dc2626"/>
+<circle cx="777.00" cy="129.74" r="5" fill="#dc2626"/>
+<line x1="300" y1="495" x2="330" y2="495" stroke="#2563eb" stroke-width="3"/>
+<text x="338" y="500" font-size="13" font-family="Arial">GA</text>
+<line x1="440" y1="495" x2="470" y2="495" stroke="#dc2626" stroke-width="3"/>
+<text x="478" y="500" font-size="13" font-family="Arial">MA</text>
+</svg>
