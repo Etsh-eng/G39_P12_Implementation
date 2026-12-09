@@ -107,3 +107,16 @@ All commands below must be executed from the `G39_P12_Implementation/` root dire
   ```bash
   python -m unittest discover -s tests -v
   ```
+
+---
+
+## Git History & Individual Contributions
+
+- **Preserved Git Repository:** The `.git/` directory is preserved inside the implementation archive (`G39_P12_Implementation.zip`) on branch `main`.
+- **Hosted Repository (Optional):** If hosted online, add the repository link here and ensure Teaching Assistant **Omar Khaled** has at least Read/Reporter access.
+- **Individual Module Ownership:**
+  - **Omar Hashem (253790):** Integration (`src/main.py`), Statistical Analysis (`src/statistical_analysis.py`), Summary Rebuild (`src/rebuild_summary.py`)
+  - **Mohammed Magdy (259231):** Domain Models & SQLite (`src/models.py`), Domain Filtering, Evaluator, Clash Interception & MRV Auto-Repair (`src/evaluator.py`)
+  - **Mohammed Amr (256823):** Genetic Algorithm (`src/ga.py`) & Memetic Algorithm (`src/ma.py`)
+  - **Karieem Moataz (253447):** Dataset Generators (`src/dataset_generator.py`) & Benchmark Runner (`src/experiments.py`)
+  - **Sama Zakaria (252739):** 5-Tab Tkinter GUI (`src/gui.py`), Exporters (`src/exporter.py`), `UserManual.pdf`, Unit Tests (`tests/test_timetabling.py`)
