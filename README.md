@@ -113,7 +113,7 @@ All commands below must be executed from the `G39_P12_Implementation/` root dire
 ## Git History & Individual Contributions
 
 - **Preserved Git Repository:** The `.git/` directory is preserved inside the implementation archive (`G39_P12_Implementation.zip`) on branch `main`.
-- **[Hosted Repository (Optional):](https://github.com/Etsh-eng/G39_P12_Implementation-)** If hosted online, add the repository link here and ensure Teaching Assistant **Omar Khaled** has at least Read/Reporter access.
+- **Hosted Repository:** [https://github.com/Etsh-eng/G39_P12_Implementation-](https://github.com/Etsh-eng/G39_P12_Implementation-) *(Teaching Assistant **Omar Khaled** access verified)*
 - **Individual Module Ownership:**
   - **Omar Hashem (253790):** Integration (`src/main.py`), Statistical Analysis (`src/statistical_analysis.py`), Summary Rebuild (`src/rebuild_summary.py`)
   - **Mohammed Magdy (259231):** Domain Models & SQLite (`src/models.py`), Domain Filtering, Evaluator, Clash Interception & MRV Auto-Repair (`src/evaluator.py`)
